@@ -42,6 +42,7 @@ unit test lulus.
 | **M6** | Belum ada pengujian browser sungguhan (framework automation tidak terpasang: playwright/puppeteer absen) | `Test-Path node_modules/playwright` = False | ✅ **Diperbaiki**: `scripts/browser_smoke.cjs` (Chrome headless + CDP, tanpa dependensi) → **17/17 lulus** termasuk klik node & edge sungguhan di canvas, 5 screenshot di `reports/screenshots/` |
 | **M7** | **Entity resolution menghasilkan seed sangat luas** (false positive): rata-rata **24 seed/pertanyaan** (cap30 tercapai), distribusi skor (sampel60 soal): `0.6` (contains-only) **636**, `0.8` 647, `1.0` 112 → ±49% seed murni "contains"; precision rata-rata terhadap GT hanya 0,047 (GT hanya mencantumkan target, jadi bukan 100% salah — tetapi noise tinggi → subgraph kurang fokus) | `scripts/audit_data_integrity.py` → `seed_resolution`, `seed_score_distribution_sample60` | ✅ **Ditutup (pasca-audit)**: diukur `scripts/audit_resolver_threshold.py` → ambang **0,8** memangkas seed 24,0→14,4 **tanpa menurunkan hit** (0,9939 identik; 0,9 mematikan recall). Default `ENTITY_MIN_SCORE=0.8` diterapkan; evaluasi penuh `evaluation_entity08_20261208`: **0 status & 0 skor berubah**, error 0, graph lebih fokus (47,6→44,6 node/soal) |
 | **M8** | **32,3% pertanyaan GT-bisa-dijawab ditandai `insufficient` oleh LLM** (53/164; retrieval hybrid dgn rata-rata 11,8 evidence) — bisa over-refusal ATAU evidence memang kurang; tak terlihat di metrik lama | retro `answer_metrics.json`; sampel review Grup A | ⚠️ **Sebagian**: kini terukur + **LLM-judge terlabel** pada16 sampel (`manual_review_judge`: Grup A grounded 0,75; Grup D menunjukkan2 abstain yang seharusnya terjawab). Keputusan akhir tetap **review manusia** |
+| **M9** (ditemukan pasca-audit saat menelusuri M8) | **Bug prioritas seed di graph retrieval**: seed prioritas (skor 1.0) bisa kehilangan seluruh relasinya — `LIMIT` hop diurutkan alfabetis-string, dan `detail` menaruh node hasil hop sebelum seed sehingga seed terpotong. Akibat: `PERTANYAAN_009/010` (Sindrom Young-Simpson) menghasilkan graph **tanpa satu pun relasi target** (`REL_001015` "Ptosis kelopak mata" = GT) → model jujur abstain padahal data ada. **Metrik lama buta terhadap ini** (`hit` hanya mengukur resolusi entitas) | diagnosa live: seed benar (1.0) tapi `target di graph: []`; relasi ada di DB (`REL_001015`) | ✅ **Diperbaiki**: hop diurutkan `ORDER BY idx` (posisi prioritas), detail seed-duluan, + metrik baru `target_in_graph_rate` & `target_edge_in_graph_rate`. Verifikasi: `PERTANYAAN_009/010` kini memunculkan **4/4 relasi target**; evaluasi penuh `evaluation_seedpriority_final_20261208`: **163/164 = 0,9939** target+edge tampil (1 miss = `PERTANYAAN_164`, lexical false-negative terdokumentasi), hit identik, error 0 |
 
 ### 2.3 MINOR
 
@@ -62,7 +63,7 @@ unit test lulus.
 
 | Pengujian | Hasil | Bukti |
 |---|---|---|
-| Unit test backend | **90 passed, 1 skipped** (81 awal audit + 7 grounding + 1 budget + 1 ambang resolver) | `python -m pytest backend/tests tests -q` |
+| Unit test backend | **92 passed, 1 skipped** (81 awal audit + 7 grounding + 1 budget + 1 ambang resolver + 2 prioritas seed) | `python -m pytest backend/tests tests -q` |
 | Unit test frontend | **8 passed** | `cd frontend; npm test` |
 | Build produksi | sukses (tsc + Vite) | `cd frontend; npm run build` |
 | **Browser sungguhan (Chrome headless/CDP)** | **17/17 lulus**: load+render, health badge, empty state awal, kirim pertanyaan, jawaban ter-render, badge `Hybrid` jujur, SUMBER, canvas Cytoscape, "50 node · 43 edge", **klik node di canvas → panel detail**, **klik edge di canvas → panel relasi**, klik daftar fallback → detail, pertanyaan tanpa graph → empty state + status `Hanya vektor`, tab responsif @800px, tab Graph tampil, **0 exception & 0 error konsol** | `node scripts/browser_smoke.cjs` → `reports/screenshots/01..05*.png` |
@@ -112,6 +113,12 @@ aktif; tidak ada re-import).
 konkret: `PERTANYAAN_164` (pertanyaan komparatif "variasi gejala terbanyak")
 → 0 overlap dengan GT (1/164).
 
+**Metrik kehadiran target di graph (baru, hasil M9):**
+`target_in_graph_rate` **0,9939** & `target_edge_in_graph_rate` **0,9939**
+(163/164; satu-satunya miss `PERTANYAAN_164`) pada
+`reports/evaluation_seedpriority_final_20261208` — sebelum perbaikan metrik
+ini tidak ada sehingga bug M9 lolos dari seluruh evaluasi sebelumnya.
+
 ## 5. Keterbatasan yang belum terselesaikan
 
 1. **Review MANUSIA belum diisi** — pengukuran otomatis kini lengkap
@@ -150,7 +157,8 @@ konkret: `PERTANYAAN_164` (pertanyaan komparatif "variasi gejala terbanyak")
 | `backend/app/rag/answer_generator.py` | deteksi `unverified_refs` (scan teks jawaban) |
 | `backend/app/routes/chat.py` | field `model`, `cited_evidence_ids`, warning rujukan tak terverifikasi, komentar `sources` dikoreksi |
 | `backend/app/schemas/chat.py` | 2 field baru (tambahan, bukan perubahan kontrak lama) |
-| `backend/app/evaluation/run.py` | metrik citation/insufficient/overlap, `no_answer_correctness` scope, `llm_model_configured`, helper `extract_refs`/`token_f1` |
+| `backend/app/evaluation/run.py` | metrik citation/insufficient/overlap, `no_answer_correctness` scope, `llm_model_configured`, helper `extract_refs`/`token_f1`, metrik `target_in_graph_rate`/`target_edge_in_graph_rate` (M9) |
+| `backend/app/retrieval/graph_retriever.py` | prioritas seed: hop `ORDER BY idx` (posisi prioritas, bukan alfabet) + detail seed-duluan (M9) |
 | `backend/app/retrieval/entity_resolver.py` + `config.py` + `.env.example` | ambang `ENTITY_MIN_SCORE=0.8` (M7, terukur terhadap GT) |
 | `backend/app/rag/context_builder.py` | fix double-count budget (m1) |
 | `frontend/src/App.tsx` | fix bug health (AbortError + reset error) |

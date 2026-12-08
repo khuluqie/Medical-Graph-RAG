@@ -114,6 +114,19 @@ def evaluate_row(row: dict, outcome, used_entity_ids: set[str],
         hit = found > 0                 # minimal satu target ter-resolve
         recall = found / len(targets)   # fraksi target yang ter-resolve
 
+    # Kehadiran target di GRAPH hasil (berbeda dengan hit yang hanya mengukur
+    # resolusi entitas) — menangkap bug seed terpotong (PERTANYAAN_009).
+    target_in_graph: bool | None = None
+    target_edge_in_graph: bool | None = None
+    if targets:
+        graph_ids = {n.id for n in outcome.graph.nodes}
+        target_in_graph = any(t in graph_ids for t in targets)
+        # Node target saja tidak cukup — relasinya (bukti jalur GT) juga
+        # harus tampil; inilah yang gagal pada PERTANYAAN_009/010.
+        target_edge_in_graph = any(
+            t in (e.source, e.target)
+            for e in outcome.graph.edges for t in targets)
+
     vector_scores = [c.score for c in outcome.chunks
                      if c.origin in ("vector", "both") and c.score is not None]
 
@@ -126,6 +139,8 @@ def evaluate_row(row: dict, outcome, used_entity_ids: set[str],
         "target_entity": target_raw or None,
         "entity_hit": hit,
         "entity_recall": recall,
+        "target_in_graph": target_in_graph,
+        "target_edge_in_graph": target_edge_in_graph,
         "resolved_entity_count": len(used_entity_ids),
         "retrieval_status": outcome.status,
         "graph_status": outcome.graph_status,
@@ -153,6 +168,13 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
 
     hits = [r for r in results if r["entity_hit"] is not None]
     hit_at_k = (sum(1 for r in hits if r["entity_hit"]) / len(hits)) if hits else None
+    tig = [r for r in results if r.get("target_in_graph") is not None]
+    target_in_graph_rate = (
+        sum(1 for r in tig if r["target_in_graph"]) / len(tig)) if tig else None
+    tej = [r for r in results if r.get("target_edge_in_graph") is not None]
+    target_edge_in_graph_rate = (
+        sum(1 for r in tej if r["target_edge_in_graph"]) / len(tej)
+    ) if tej else None
     recalls = [r["entity_recall"] for r in results if r.get("entity_recall") is not None]
     mean_entity_recall = (sum(recalls) / len(recalls)) if recalls else None
 
@@ -199,6 +221,8 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
         "error_rate": len(errors) / n,
         "hit_at_k_entity": hit_at_k,
         "entity_hit_n": len(hits),
+        "target_in_graph_rate": target_in_graph_rate,
+        "target_edge_in_graph_rate": target_edge_in_graph_rate,
         "mean_entity_recall": mean_entity_recall,
         "no_answer_correctness": (no_answer_correct if with_llm else None),
         "no_answer_detection_rate": no_answer_detection,

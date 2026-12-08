@@ -48,11 +48,17 @@ class GraphResult:
 
 
 # BFS satu hop: diperluas dari $ids, dibatasi $batch baris (relasi).
+# UNWIND range + ORDER BY idx: baris diurutkan menurut POSISI seed dalam
+# $ids (urutan prioritas resolver — skor tertinggi dulu), BUKAN alfabetis
+# string id. Tanpa ini, seed prioritas terlempar keluar LIMIT saat jumlah
+# seed besar (bug PERTANYAAN_009: seed benar tapi relasinya tak terambil).
 _HOP_CYPHER = """
-MATCH (a) WHERE a.id_node IN $ids
+UNWIND range(0, size($ids) - 1) AS idx
+MATCH (a) WHERE a.id_node = $ids[idx]
 MATCH (a)-[r]-(m)
 WHERE NOT m:DokumenMedis AND NOT m:PotonganDokumen AND NOT m:Pertanyaan
-WITH r, m
+WITH r, m, idx
+ORDER BY idx
 LIMIT $batch
 RETURN DISTINCT startNode(r).id_node AS src, endNode(r).id_node AS tgt,
        type(r) AS type, coalesce(r.id_relasi, '') AS rel_id,
@@ -143,9 +149,9 @@ class GraphRetriever:
                 break
             frontier = new_frontier
 
-        # Detail lengkap (nama/deskripsi) untuk semua node terkumpul, termasuk
-        # seed yang belum tersentuh hop.
-        all_ids = list(dict.fromkeys([*nodes.keys(), *seeds]))[:max_nodes]
+        # Detail lengkap: seed DIDAHULUKAN agar tidak terpotong saat batas
+        # node tercapai (seed = prioritas resolver; bug PERTANYAAN_009/010).
+        all_ids = list(dict.fromkeys([*seeds, *nodes.keys()]))[:max_nodes]
         try:
             detail = self._conn.run_read(_NODE_DETAIL_CYPHER, {"ids": all_ids})
         except Exception:  # noqa: BLE001
@@ -162,7 +168,10 @@ class GraphRetriever:
                 description=d.get("description"),
             )
 
-        result.nodes = list(nodes.values())
+        # Urutan hasil: seed dulu, lalu node hasil hop; hormati max_nodes.
+        ordered = {nid: nodes[nid]
+                   for nid in (*seeds, *nodes.keys()) if nid in nodes}
+        result.nodes = list(ordered.values())[:max_nodes]
         result.edges = list(edges.values())
         if len(result.nodes) >= max_nodes or len(result.edges) >= max_edges:
             result.truncated = True

@@ -49,6 +49,12 @@ data, dan keputusan desain. Semua fakta database mengacu ke
 2. **Graph retrieval** (`retrieval/graph_retriever.py`)
    - BFS berbatas: `GRAPH_MAX_HOPS`, `GRAPH_MAX_NODES`, `GRAPH_MAX_EDGES`,
      timeout `GRAPH_QUERY_TIMEOUT_SECONDS`;
+   - **prioritas seed**: baris hop diurutkan posisi seed dalam daftar
+     (skor resolver tertinggi dulu) sebelum `LIMIT`, dan detail node menaruh
+     seed lebih dulu — seed prioritas tidak pernah terpotong oleh batas
+     (perbaikan bug PERTANYAAN_009/010);
+   - ambang seed `ENTITY_MIN_SCORE` (default 0.8) memangkas kandidat
+     "contains"-murni (terukur terhadap GT: hit tidak turun, seed −40%);
    - edge hanya dibawa bila punya `id_relasi` aktual — tidak ada ID karangan;
    - penanda `truncated` bila batas tercapai.
 3. **Evidence chunks** (`retrieval/evidence_fetcher.py`)

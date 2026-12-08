@@ -1535,6 +1535,6 @@ Legenda: [x] terverifikasi buktinya, [~] sebagian/terblokir, [ ] belum.
 - [x] Fase 9 — Evaluasi retrieval 180 pertanyaan (reports/evaluation_20261208: error 0, hit@1-entity 0.9939)
 - [x] Fase 9 — Evaluasi generation dengan LLM (laporan utama reports/evaluation_llm_full: 180/180 soal, 0 error, hit@1 0,9939, no_answer_correctness 1,0; subset answerable 20/20 & no-answer 16/16)
 - [x] Dokumentasi: README.md, docs/{database-discovery,architecture,setup,api,evaluation,implementation-status}.md, .env.example, .gitignore
-- [x] Final technical audit (2026-12-08): read-only → temuan → perbaikan → verifikasi; laporan `docs/final-audit-report.md` (0 kritikal;8 mayor diperbaiki termasuk ambang `ENTITY_MIN_SCORE=0.8` & fix budget konteks;1 mayor tersisa terukur menunggu review manusia;90+8 test;browser CDP (klik node+edge canvas);0 kutipan karangan;LLM-judge terlabel `reports/manual_review_judge.md`)
+- [x] Final technical audit (2026-12-08): read-only → temuan → perbaikan → verifikasi; laporan `docs/final-audit-report.md` (0 kritikal;9 mayor diperbaiki termasuk ambang `ENTITY_MIN_SCORE=0.8`, fix budget konteks & bug prioritas seed graph M9 dengan metrik `target_edge_in_graph_rate` 0,9939;1 mayor tersisa terukur menunggu review manusia;92+8 test;browser CDP 17/17 termasuk klik node+edge canvas;0 kutipan karangan;LLM-judge terlabel `reports/manual_review_judge.md`)
 
 Bukti tiap butir: lihat docs/implementation-status.md.

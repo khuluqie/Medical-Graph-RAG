@@ -129,7 +129,7 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 
 | Suite | Perintah | Hasil (2026-12-08) |
 |---|---|---|
-| Backend (unit + API + guard read-only + grounding + ambang) | `python -m pytest backend/tests tests -q` | **90 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
+| Backend (unit + API + guard read-only + grounding + ambang + prioritas seed) | `python -m pytest backend/tests tests -q` | **92 passed, 1 skipped** (81 awal audit + 7 grounding + 1 budget + 1 ambang + 2 prioritas seed) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
 | **Browser sungguhan (Chrome headless + CDP)** | `node scripts/browser_smoke.cjs` | **17/17 lulus** — load, health, kirim pertanyaan, jawaban+sumber, canvas graph, **klik node & edge sungguhan di canvas** (koordinat render), klik daftar fallback, empty state, tab responsif, 0 error konsol; screenshot di `reports/screenshots/` |
@@ -137,6 +137,7 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |
 | Smoke LLM | `python scripts/smoke_llm.py` | 403 model paused (lihat bagian 2) |
 | Ambang entity resolver (`ENTITY_MIN_SCORE`) | `python scripts/audit_resolver_threshold.py` lalu evaluasi `--out ../reports/evaluation_entity08_20261208` + `compare_eval_runs` | Ukuran GT (164 soal): skor 0,6 → hit 0,9939 / 24,0 seed · **0,8 → hit 0,9939 / 14,4 seed** · 0,9 → hit 0,60. Terapkan **0,8** (default baru): hit **identik**, **0 status & 0 skor vektor berubah**, graph 47,6→44,6 node/soal, error 0 |
+| **Prioritas seed graph (bug PERTANYAAN_009/010)** | evaluasi `--out ../reports/evaluation_seedpriority_final_20261208` + metrik baru `target_in_graph_rate` / `target_edge_in_graph_rate` | **163/164 = 0,9939** target GT tampil **beserta relasinya**; satu-satunya miss = `PERTANYAAN_164` (pertanyaan komparatif — target tak pernah disebut leksikal, false-negative terdokumentasi). Sebelum perbaikan: `PERTANYAAN_009/010` kehilangan seluruh relasi target (`REL_001015` dst.) padahal datanya ada |
 | Metrik jawaban retro | `python scripts/compute_answer_metrics.py reports/evaluation_llm_full` | citation/insufficient/overlap → `answer_metrics.json` |
 | Audit integritas data | `python scripts/audit_data_integrity.py` | count/embedding/provenance/constraint (read-only) |
 | Audit referensi jawaban | `python scripts/audit_answer_citations.py` | 118 penyebutan `REL_*` → 0 tidak ada di DB |

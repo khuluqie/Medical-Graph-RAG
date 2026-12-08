@@ -195,3 +195,37 @@ def test_evidence_fetcher_no_ids_no_query():
     ev = EvidenceFetcher(conn, make_settings()).fetch([], limit=10)
     assert ev.chunks == []
     assert conn.calls == []
+
+
+def test_graph_retriever_seed_has_priority_in_detail_params():
+    """Bug PERTANYAAN_009: seed prioritas tidak boleh terpotong saat batas
+    node tercapai — detail diurutkan seed dulu."""
+    hop1 = {"src": "SEED_A", "tgt": "X", "type": "T", "rel_id": "R1",
+            "new_id": "X", "new_label": "L", "new_name": "nx",
+            "new_desc": None}
+    detail = [
+        {"id": "SEED_A", "label": "Penyakit", "name": "A", "description": None},
+        {"id": "X", "label": "L", "name": "nx", "description": None},
+    ]
+    conn = FakeConn(hop_rows=[[hop1]], detail_rows=detail)
+    retriever = GraphRetriever(conn, make_settings())
+    result = retriever.retrieve(["SEED_A"])
+
+    # param detail: seed pertama, lalu node hasil hop
+    detail_calls = [c for c in conn.calls if "labels(n)" in c[0]]
+    assert detail_calls, "query detail tidak terpanggil"
+    assert detail_calls[0][1]["ids"][0] == "SEED_A"
+    # seed selalu tampil sebagai node hasil
+    assert result.nodes[0].id == "SEED_A"
+    assert result.nodes[0].name == "A"
+
+
+def test_graph_retriever_seed_visible_even_without_relations():
+    """Seed tanpa relasi tetap muncul (detail mengisi nama/labelnya)."""
+    conn = FakeConn(hop_rows=[[]], detail_rows=[
+        {"id": "SEED_B", "label": "Gejala", "name": "B", "description": None},
+    ])
+    retriever = GraphRetriever(conn, make_settings())
+    result = retriever.retrieve(["SEED_B"])
+    assert [n.id for n in result.nodes] == ["SEED_B"]
+    assert result.nodes[0].name == "B"
