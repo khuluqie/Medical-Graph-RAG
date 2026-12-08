@@ -38,16 +38,16 @@ unit test lulus.
 | **M2** | Metrik sisi **jawaban** absen: groundedness, citation correctness, factual/relevance; **`no_answer_correctness` dihitung tanpa LLM → 0.0 menyesatkan** pada run retrieval-only; angka tersembunyi: **53/164 (32,3%) pertanyaan GT-bisa-dijawab ditandai `insufficient` oleh model** padahal tidak masuk metrik mana pun | hitung ulang dari `evaluation_llm_full`: `answerable_marked_no_evidence_rate`=0.0 (hanya cek status retrieval) | ✅ **Diperbaiki**: `citation_compliance_rate`, `citation_correctness_rate_among_cited`, `answers_with_fabricated_refs`, `answerable_marked_insufficient_rate`, `reference_overlap_mean` (proxy berlabel), `no_answer_correctness` = `null` tanpa LLM + `no_answer_detection_rate`; metrik retro untuk run lama di `reports/evaluation_llm_full/answer_metrics.json` |
 | **M3** | PRD 10.3 "jangan izinkan model menambah URL/node baru" hanya dijaga pada field `evidence_ids`; **teks jawaban tidak dipindai** untuk `REL_*`/URL karangan | kode lama `answer_generator.py` tanpa scan teks | ✅ **Diperbaiki**: `find_unverified_refs()` memindai teks jawaban → `unverified_refs` + warning API (teks tidak diedit). Audit retro run180: **0 fabrikasi** (lihat §4) |
 | **M4** | Komentar kode mengklaim `sources` = "evidence yang benar-benar dipakai", padahal = seluruh konteks prompt; ID yang dikutip model **tidak diekspos** ke klien | `chat.py` lama: `evidence_ids` dihitung lalu dibuang | ✅ **Diperbaiki**: field `cited_evidence_ids` (subset `sources`) + komentar dikoreksi; diverifikasi live: `cited_evidence_ids: ["E1"]` |
-| **M5** | **Bug UI nyata**: header menampilkan "status: tidak terjangkau" walau backend sehat — disebabkan StrictMode (dev) membatalkan fetch pertama, `healthError` tidak pernah di-reset, `AbortError` tidak difilter | Teramati langsung pada run pertama browser test (kondisi pra-perbaikan; screenshot run itu tertimpa oleh run verifikasi). **Bukti pascaperbaikan:** `reports/screenshots/01-initial-desktop.png` kini menampilkan `Neo4j connected · Ollama available · LLM configured` | ✅ **Diperbaiki** (`App.tsx`) & diverifikasi browser ulang (15/15) |
-| **M6** | Belum ada pengujian browser sungguhan (framework automation tidak terpasang: playwright/puppeteer absen) | `Test-Path node_modules/playwright` = False | ✅ **Diperbaiki**: `scripts/browser_smoke.cjs` (Chrome headless + CDP, tanpa dependensi) → **15/15 lulus**, 5 screenshot di `reports/screenshots/` |
-| **M7** | **Entity resolution menghasilkan seed sangat luas** (false positive): rata-rata **24 seed/pertanyaan** (cap30 tercapai), distribusi skor (sampel60 soal): `0.6` (contains-only) **636**, `0.8` 647, `1.0` 112 → ±49% seed murni "contains"; precision rata-rata terhadap GT hanya 0,047 (GT hanya mencantumkan target, jadi bukan 100% salah — tetapi noise tinggi → subgraph kurang fokus) | `scripts/audit_data_integrity.py` → `seed_resolution`, `seed_score_distribution_sample60` | ⚠️ **Terbuka (rekomendasi)**: threshold/tuning resolver. Sengaja TIDAK diubah agar parity evaluasi tidak batal dan tanpa data tuning |
-| **M8** | **32,3% pertanyaan GT-bisa-dijawab ditandai `insufficient` oleh LLM** (53/164; retrieval hybrid dgn rata-rata 11,8 evidence) — bisa over-refusal ATAU evidence memang kurang; tak terlihat di metrik lama | retro `answer_metrics.json`; sampel review Grup A | ⚠️ **Terbuka**: kini terukur; butuh review manual (16 sampel disiapkan) untuk memutuskan |
+| **M5** | **Bug UI nyata**: header menampilkan "status: tidak terjangkau" walau backend sehat — disebabkan StrictMode (dev) membatalkan fetch pertama, `healthError` tidak pernah di-reset, `AbortError` tidak difilter | Teramati langsung pada run pertama browser test (kondisi pra-perbaikan; screenshot run itu tertimpa oleh run verifikasi). **Bukti pascaperbaikan:** `reports/screenshots/01-initial-desktop.png` kini menampilkan `Neo4j connected · Ollama available · LLM configured` | ✅ **Diperbaiki** (`App.tsx`) & diverifikasi browser ulang (17/17) |
+| **M6** | Belum ada pengujian browser sungguhan (framework automation tidak terpasang: playwright/puppeteer absen) | `Test-Path node_modules/playwright` = False | ✅ **Diperbaiki**: `scripts/browser_smoke.cjs` (Chrome headless + CDP, tanpa dependensi) → **17/17 lulus** termasuk klik node & edge sungguhan di canvas, 5 screenshot di `reports/screenshots/` |
+| **M7** | **Entity resolution menghasilkan seed sangat luas** (false positive): rata-rata **24 seed/pertanyaan** (cap30 tercapai), distribusi skor (sampel60 soal): `0.6` (contains-only) **636**, `0.8` 647, `1.0` 112 → ±49% seed murni "contains"; precision rata-rata terhadap GT hanya 0,047 (GT hanya mencantumkan target, jadi bukan 100% salah — tetapi noise tinggi → subgraph kurang fokus) | `scripts/audit_data_integrity.py` → `seed_resolution`, `seed_score_distribution_sample60` | ✅ **Ditutup (pasca-audit)**: diukur `scripts/audit_resolver_threshold.py` → ambang **0,8** memangkas seed 24,0→14,4 **tanpa menurunkan hit** (0,9939 identik; 0,9 mematikan recall). Default `ENTITY_MIN_SCORE=0.8` diterapkan; evaluasi penuh `evaluation_entity08_20261208`: **0 status & 0 skor berubah**, error 0, graph lebih fokus (47,6→44,6 node/soal) |
+| **M8** | **32,3% pertanyaan GT-bisa-dijawab ditandai `insufficient` oleh LLM** (53/164; retrieval hybrid dgn rata-rata 11,8 evidence) — bisa over-refusal ATAU evidence memang kurang; tak terlihat di metrik lama | retro `answer_metrics.json`; sampel review Grup A | ⚠️ **Sebagian**: kini terukur + **LLM-judge terlabel** pada16 sampel (`manual_review_judge`: Grup A grounded 0,75; Grup D menunjukkan2 abstain yang seharusnya terjawab). Keputusan akhir tetap **review manusia** |
 
 ### 2.3 MINOR
 
 | ID | Temuan | Status |
 |---|---|---|
-| m1 | Double-count pada loop budget `context_builder` (dikoreksi setelahnya) → konteks bisa terpotong lebih awal; bukti: rata-rata **4,59 chunk masuk prompt** vs **11,13 diretrieve** | Terdokumentasi; penghematan konservatif, tidak merusak |
+| m1 | Double-count pada loop budget `context_builder` (dikoreksi setelahnya) → konteks bisa terpotong lebih awal; bukti: rata-rata **4,59 chunk masuk prompt** vs **11,13 diretrieve** | ✅ **Diperbaiki**: biaya dihitung sekali per item + unit test (`test_context_builder_budget_counts_each_item_once`) |
 | m2 | Jika output LLM bukan JSON sama sekali, teks mentah dipakai sebagai jawaban (`insufficient=False`) — masih berbasis prompt, tanpa struktur | Terdokumentasi |
 | m3 | Artefak lama `no_answer_correctness=0.0` pada run tanpa LLM (salah interpretasi) | ✅ Kode baru → `null`; catatan di `docs/evaluation.md` |
 | m4 | Vite dev terikat hanya `::1` → `http://127.0.0.1:5173` tidak merespons (localhost tetap jalan) | Terdokumentasi |
@@ -62,10 +62,10 @@ unit test lulus.
 
 | Pengujian | Hasil | Bukti |
 |---|---|---|
-| Unit test backend | **88 passed, 1 skipped** (81 + 7 test grounding baru) | `python -m pytest backend/tests tests -q` |
+| Unit test backend | **90 passed, 1 skipped** (81 awal audit + 7 grounding + 1 budget + 1 ambang resolver) | `python -m pytest backend/tests tests -q` |
 | Unit test frontend | **8 passed** | `cd frontend; npm test` |
 | Build produksi | sukses (tsc + Vite) | `cd frontend; npm run build` |
-| **Browser sungguhan (Chrome headless/CDP)** | **15/15 lulus**: load+render, health badge, empty state awal, kirim pertanyaan, jawaban ter-render, badge `Hybrid` jujur, SUMBER(4), canvas Cytoscape, "50 node · 42 edge", klik node → panel detail memuat data nyata, pertanyaan tanpa graph → empty state + status `Hanya vektor`, tab responsif @800px, tab Graph tampil, **0 exception & 0 error konsol** | `node scripts/browser_smoke.cjs` → `reports/screenshots/01..05*.png` |
+| **Browser sungguhan (Chrome headless/CDP)** | **17/17 lulus**: load+render, health badge, empty state awal, kirim pertanyaan, jawaban ter-render, badge `Hybrid` jujur, SUMBER, canvas Cytoscape, "50 node · 43 edge", **klik node di canvas → panel detail**, **klik edge di canvas → panel relasi**, klik daftar fallback → detail, pertanyaan tanpa graph → empty state + status `Hanya vektor`, tab responsif @800px, tab Graph tampil, **0 exception & 0 error konsol** | `node scripts/browser_smoke.cjs` → `reports/screenshots/01..05*.png` |
 | API live (kode baru) | `model: deepseek-v4-flash`, `cited_evidence_ids: ["E1"]`, `retrieval=hybrid`, sources=4 | `POST /api/v1/chat` |
 | Status health semantik | `ok` bila neo4j+ollama+llm sehat; **`degraded`** bila Ollama mati (Test D) | instansi port8001 (sekarang dimatikan) + 3 unit test |
 | Parity migrasi `SEARCH` | **180/180, 0 metrik/status/skor berubah**, 0 warning deprecation | `scripts/compare_eval_runs.py` |
@@ -114,19 +114,20 @@ konkret: `PERTANYAAN_164` (pertanyaan komparatif "variasi gejala terbanyak")
 
 ## 5. Keterbatasan yang belum terselesaikan
 
-1. **Groundedness & kebenaran fakta sejati belum dinilai otomatis** — yang
-   ada: validasi rujukan (objektif) + proxy leksikal. Penilaian sejati butuh
-   **manusia/LLM-judge**; sampel siap diisi di
-   `reports/manual_review_sample.md` (16 sampel,4 grup). **Tidak ada angka
-   groundedness/factual yang dikarang.**
-2. **M7 (seed noise)** belum dituning — sengaja, agar parity tidak batal
-   tanpa data tuning.
-3. **M8 (32% over-refusal?)** belum diputuskan — menunggu review manual.
-4. Klik **edge** di canvas belum diekspos browser test (handler ada).
-5. Neo4j/Ollama tidak auto-start setelah restart Windows.
-6. Model `deepseek-v4.1-flash:free` bisa kembali aktif kapan saja (risiko
+1. **Review MANUSIA belum diisi** — pengukuran otomatis kini lengkap
+   (validasi rujukan objektif, proxy leksikal, **LLM-judge terlabel**
+   `reports/manual_review_judge.md`: grounded 0,625 · factual 0,455 ·
+   relevance 3,56 pada16 sampel), tetapi **bias diri** (model sama dengan
+   generator). Sampel siap isi: `reports/manual_review_sample.md`.
+   **Tidak ada angka groundedness/factual manusia yang dikarang.**
+2. **M8 (32% penandaan insufficient)** belum diputuskan — indikasi awal
+   LLM-judge: Grup A grounded 0,75; Grup D ada2 abstain yang seharusnya
+   terjawab. Menunggu review manusia.
+3. Neo4j/Ollama tidak auto-start setelah restart Windows.
+4. Model `deepseek-v4.1-flash:free` bisa kembali aktif kapan saja (risiko
    perubahan perilaku bila dikembalikan tanpa uji ulang).
-7. Probe misterius `GET /v1/models` (404) tiap32s dari luar aplikasi.
+5. Probe misterius `GET /v1/models` (404) tiap32s dari luar aplikasi.
+6. Vite dev terikat `::1` (localhost jalan; `127.0.0.1:5173` tidak).
 
 ## 6. Rekomendasi akhir
 
@@ -134,10 +135,11 @@ konkret: `PERTANYAAN_164` (pertanyaan komparatif "variasi gejala terbanyak")
    kualitas jawaban final — khususnya Grup A (kemungkinan over-refusal).
 2. Jika review menunjukkan over-refusal nyata: pertimbangkan instruksi prompt
    "bedakan evidence terbatas vs tidak ada" + evaluasi ulang subset.
-3. Threshold entity resolver (M7) setelah ada tuning set; jalankan ulang
-   evaluasi retrieval (55 dtk) + `compare_eval_runs.py`.
-4. Pertimbangkan LLM-as-judge opsional (`--judge`) untuk groundedness —
-   dengan pencatatan model/judge di summary.
+3. ~~Threshold entity resolver~~ — **sudah diterapkan** (`ENTITY_MIN_SCORE=0.8`,
+   terukur terhadap GT; lihat M7). Bila ingin evaluasi ulang: jalankan
+   `evaluation_entity08_20261208` + `compare_eval_runs.py`.
+4. ~~LLM-as-judge~~ — **sudah dijalankan** (`scripts/judge_answers.py`,
+   terlabel + catatan bias); pertahankan review manusia sebagai penengah.
 5. Kembalikan `LLM_MODEL=deepseek-v4.1-flash:free` hanya jika sudah aktif
    dan setelah uji ulang generation.
 
@@ -149,10 +151,13 @@ konkret: `PERTANYAAN_164` (pertanyaan komparatif "variasi gejala terbanyak")
 | `backend/app/routes/chat.py` | field `model`, `cited_evidence_ids`, warning rujukan tak terverifikasi, komentar `sources` dikoreksi |
 | `backend/app/schemas/chat.py` | 2 field baru (tambahan, bukan perubahan kontrak lama) |
 | `backend/app/evaluation/run.py` | metrik citation/insufficient/overlap, `no_answer_correctness` scope, `llm_model_configured`, helper `extract_refs`/`token_f1` |
+| `backend/app/retrieval/entity_resolver.py` + `config.py` + `.env.example` | ambang `ENTITY_MIN_SCORE=0.8` (M7, terukur terhadap GT) |
+| `backend/app/rag/context_builder.py` | fix double-count budget (m1) |
 | `frontend/src/App.tsx` | fix bug health (AbortError + reset error) |
-| `backend/tests/test_grounding.py` | 7 unit test baru |
-| `scripts/` | `audit_data_integrity.py`, `audit_answer_citations.py`, `compute_answer_metrics.py`, `make_manual_review_sample.py`, `browser_smoke.cjs`, `compare_eval_runs.py` |
-| Dokumen | `docs/api.md`, `docs/evaluation.md`, `docs/implementation-status.md`, `README.md`, `PRD.md` (lihat commit) |
+| `frontend/src/components/KnowledgeGraph.tsx` | hook `window.__cy` khusus dev (untuk uji klik canvas; hilang di build produksi) |
+| `backend/tests/` | `test_grounding.py` (8 test) + update `test_retrieval.py` (ambang) |
+| `scripts/` | `audit_data_integrity.py`, `audit_answer_citations.py`, `audit_resolver_threshold.py`, `compute_answer_metrics.py`, `make_manual_review_sample.py`, `judge_answers.py`, `browser_smoke.cjs`, `compare_eval_runs.py` |
+| Dokumen | `docs/api.md`, `docs/evaluation.md`, `docs/implementation-status.md`, `docs/final-audit-report.md`, `README.md`, `PRD.md` (lihat commit) |
 
 **Tidak diubah:** arsitektur, skema Neo4j, data, batas traversal, model
 default (tetap `deepseek-v4-flash:free` sesuai persetujuan pengguna).

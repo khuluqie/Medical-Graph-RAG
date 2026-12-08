@@ -71,12 +71,34 @@ def test_entity_resolver_maps_and_dedupes():
     ])
     resolver = EntityResolver(conn, make_settings())
     matches = resolver.resolve("gejala x dan y")
-    assert [m.id for m in matches] == ["PENYAKIT_x", "GEJALA_y"]
+    # Dedupe id per kandidat; kandidat "contains"-murni (skor 0.6) dibuang
+    # oleh ambang default 0.8 (keputusan audit M7 — terukur terhadap GT di
+    # scripts/audit_resolver_threshold.py: hit tidak turun, seed −40%).
+    assert [m.id for m in matches] == ["PENYAKIT_x"]
+    assert all(m.score >= 0.8 for m in matches)
     # Parameterisasi: teks pengguna tidak pernah muncul sebagai Cypher mentah.
     cypher, params = conn.calls[0]
     assert "$terms" in cypher and isinstance(params["terms"], list)
     assert params["max_results"] == entity_resolver.MAX_RESULTS
     assert entity_resolver.MAX_RESULTS >= 20  # batas aman untuk seed panjang
+
+
+def test_entity_resolver_min_score_threshold_configurable():
+    """Ambang bisa dilonggarkan lewat konfigurasi (audit M7)."""
+    rows = [
+        {"id": "A", "label": "Penyakit", "name": "alpha", "description": None,
+         "score": 0.6, "matched_term": "alpha"},
+        {"id": "B", "label": "Penyakit", "name": "bravo", "description": None,
+         "score": 0.8, "matched_term": "bravo"},
+    ]
+    # ambang nonaktif (0.0) → semua kandidat lolos
+    loose = EntityResolver(FakeConn(entity_rows=[dict(r) for r in rows]),
+                           make_settings(entity_min_score=0.0))
+    assert [m.id for m in loose.resolve("alpha bravo")] == ["A", "B"]
+    # ambang default 0.8 → hanya starts-with/exact yang lolos
+    strict = EntityResolver(FakeConn(entity_rows=[dict(r) for r in rows]),
+                            make_settings())
+    assert [m.id for m in strict.resolve("alpha bravo")] == ["B"]
 
 
 def test_entity_resolver_empty_text_no_query():

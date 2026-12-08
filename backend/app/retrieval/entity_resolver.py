@@ -131,4 +131,11 @@ class EntityResolver:
                     matched_term=r.get("matched_term") or "",
                 )
             )
+        # Ambang skor (audit M7): buang kandidat "contains"-murni yang terlalu
+        # generik. Default 0.8 = dipilih dari pengukuran terhadap GT
+        # (scripts/audit_resolver_threshold.py): hit tidak turun, seed −40%.
+        min_score = float(getattr(self._settings, "entity_min_score", 0.0)
+                          or 0.0)
+        if min_score > 0:
+            matches = [m for m in matches if m.score >= min_score]
         return matches

@@ -41,6 +41,13 @@ class Settings(BaseSettings):
     vector_top_k: int = 5
     vector_min_score: float | None = None
 
+    # Entity resolution (seed graph)
+    # Ambang skor: 1.0 exact, 0.8 starts-with, 0.6 contains.
+    # Diukur pada 164 pertanyaan ber-GT (scripts/audit_resolver_threshold.py):
+    #   0.6 → hit 0,9939 / 24,0 seed · 0.8 → hit 0,9939 / 14,4 seed · 0.9 → 0,60
+    # Jadi 0.8 memangkas ±40% seed TANPA menurunkan hit.
+    entity_min_score: float = 0.8
+
     # Graph retrieval
     graph_max_hops: int = 2
     graph_max_nodes: int = 50
@@ -121,6 +128,7 @@ def safe_config(settings: Settings | None = None) -> dict:
             "max_nodes": s.graph_max_nodes,
             "max_edges": s.graph_max_edges,
             "query_timeout_seconds": s.graph_query_timeout_seconds,
+            "entity_min_score": s.entity_min_score,
         },
         "llm": {
             "provider": s.llm_provider,

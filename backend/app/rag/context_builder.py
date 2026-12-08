@@ -69,21 +69,19 @@ class ContextBuilder:
             ctx.graph_facts.append(f"{src} -[{e.type}]-> {tgt} ({e.id})")
 
         budget = self._max_tokens
-        used = 0
-        used += sum(_estimate_tokens(f) for f in ctx.graph_facts)
+        used = sum(_estimate_tokens(f) for f in ctx.graph_facts)
         for idx, chunk in enumerate(outcome.chunks, start=1):
             item = self._to_item(idx, chunk)
             cost = item.tokens
+            # Catatan audit (m1): biaya dihitung TEPAT SATU KALI per item —
+            # versi lama menghitung ganda sehingga konteks terpotong terlalu
+            # awal dari budget.
             if used + cost > budget:
                 ctx.truncated = True
                 break
             used += cost
             ctx.items.append(item)
-            used += cost  # (dihitung ganda? tidak — lihat di bawah)
 
-        # koreksi: item.tokens sudah dihitung sebagai cost
-        used = sum(_estimate_tokens(f) for f in ctx.graph_facts) + \
-            sum(i.tokens for i in ctx.items)
         ctx.used_tokens = used
         if not ctx.items:
             ctx.truncated = ctx.truncated or bool(outcome.chunks)

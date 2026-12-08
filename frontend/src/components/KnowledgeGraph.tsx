@@ -142,6 +142,11 @@ export default function KnowledgeGraph({
           setSelected(null)
         })
         cyRef.current = cy
+        // Hook uji browser (hanya dev; hilang di build produksi): memungkinkan
+        // skrip CDP mengklik node/edge sungguhan pada koordinat render.
+        if (import.meta.env.DEV) {
+          ;(window as unknown as { __cy?: unknown }).__cy = cy
+        }
       } catch (err) {
         setCytoscapeError(err instanceof Error ? err.message : 'Gagal memuat graph')
       }
@@ -150,6 +155,9 @@ export default function KnowledgeGraph({
     return () => {
       cancelled = true
       cyRef.current = null
+      if (import.meta.env.DEV) {
+        delete (window as unknown as { __cy?: unknown }).__cy
+      }
       cy?.destroy()
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

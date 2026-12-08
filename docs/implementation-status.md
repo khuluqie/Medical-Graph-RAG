@@ -118,12 +118,16 @@ Ringkasan hasil:
 
 - **Kritis: tidak ada.** Data Neo4j tak berubah (2.754/3.911 identik
   discovery), 0 kutipan karangan pada 180 jawaban, 0 kebocoran secret.
-- **Mayor diperbaiki (7):** pencatatan model di artefak/API; metrik sisi
+- **Mayor diperbaiki (8):** pencatatan model di artefak/API; metrik sisi
   jawaban (citation/insufficient/overlap + scope `no_answer_correctness`);
   penegakan rujukan PRD 10.3 pada teks jawaban; ekspos `cited_evidence_ids`;
-  bug UI "tidak terjangkau" (StrictMode); browser test (15/15, CDP).
-- **Mayor terbuka (2):** seed resolver berisik (rata-rata24 seed/pertanyaan,
-  ±49% skor0.6) dan 32,3% pertanyaan ber-GT ditandai insufficient — keduanya
-  kini terukur; perbaikannya butuh tuning/review manual.
-- Bukti uji final: **88 passed, 1 skipped** (backend) · **8 passed**
-  (frontend) · build sukses · browser **15/15** · parity `SEARCH` penuh.
+  bug UI "tidak terjangkau" (StrictMode); browser test (Chrome CDP, tanpa
+  dependensi); **ambang seed resolver `ENTITY_MIN_SCORE=0.8`** (terukur:
+  hit identik, seed −40%); **fix double-count budget konteks**.
+- **Mayor tersisa (1, terukur):** 32,3% pertanyaan ber-GT ditandai
+  insufficient — kini terukur + LLM-judge terlabel
+  (`reports/manual_review_judge.md`); keputusan akhir menunggu review
+  manusia di `reports/manual_review_sample.md`.
+- Bukti uji final: **89 passed, 1 skipped** (backend) · **8 passed**
+  (frontend) · build sukses · browser CDP · parity `SEARCH` penuh ·
+  evaluasi `evaluation_entity08_20261208` (0 status/skor berubah).

@@ -1,4 +1,4 @@
-/* Pengujian browser sungguhan (Chrome headless + CDP, tanpa dependensi).
+﻿/* Pengujian browser sungguhan (Chrome headless + CDP, tanpa dependensi).
  *
  * Menjalankan aplikasi frontend di browser nyata:
  *   load halaman → health badge → empty state → kirim pertanyaan →
@@ -76,7 +76,18 @@ class CDP {
   send(method, params = {}) {
     const id = ++this.id;
     this.ws.send(JSON.stringify({ id, method, params }));
-    return new Promise((res, rej) => this.pending.set(id, { res, rej }));
+    return new Promise((res, rej) => {
+      // watchdog: jangan gantung bila Chrome berhenti merespons.
+      const timer = setTimeout(() => {
+        if (this.pending.delete(id)) {
+          rej(new Error(`CDP timeout 15s: ${method}`));
+        }
+      }, 15000);
+      this.pending.set(id, {
+        res: (v) => { clearTimeout(timer); res(v); },
+        rej: (e) => { clearTimeout(timer); rej(e); },
+      });
+    });
   }
 
   async eval(expr) {
@@ -221,7 +232,120 @@ async function main() {
       (await cdp.eval("(document.body.innerText.match(/\\d+ node · \\d+ edge/)||[''])[0]")));
     const shot2 = await screenshot(cdp, '02-answer-desktop.png');
 
-    // --- 3. klik node (fallback list → detail) ---------------------------
+    // --- 3. klik sungguhan di CANVAS (koordinat render, via hook dev) -----
+    async function clickAt(x, y) {
+      await cdp.send('Input.dispatchMouseEvent', {
+        type: 'mouseMoved', x, y });
+      await cdp.send('Input.dispatchMouseEvent', {
+        type: 'mousePressed', x, y, button: 'left', clickCount: 1 });
+      await cdp.send('Input.dispatchMouseEvent', {
+        type: 'mouseReleased', x, y, button: 'left', clickCount: 1 });
+    }
+
+    const nodePos = await cdp.eval(`(()=>{
+      const cy=window.__cy; if(!cy) return null;
+      cy.fit();
+      const c=document.querySelector('canvas'); if(!c) return null;
+      const r=c.getBoundingClientRect();
+      const n=cy.nodes()[0]; const p=n.renderedPosition();
+      return {x:Math.round(r.left+p.x), y:Math.round(r.top+p.y),
+              id:String(n.id())};})()`);
+    if (nodePos) await clickAt(nodePos.x, nodePos.y);
+    const canvasDetail = await cdp.waitFor(
+      '!!document.querySelector(\'[aria-label="Detail node"]\')', 8000);
+    record('klik node di CANVAS → panel detail', canvasDetail,
+      nodePos ? `${nodePos.id} @(${nodePos.x},${nodePos.y})` : 'pos null');
+    await cdp.eval(`(()=>{const b=document.querySelector(
+      '[aria-label="Tutup detail"]'); if(b){b.click(); return true}
+      return false})()`);
+    await sleep(400);
+
+    // Strategi edge: grid titik di dalam renderedBoundingBox edge terpendek
+    // (bezier menjauh dari chord — titik chord selalu meleset).
+    const edgeCands = await cdp.eval(`(()=>{
+      const cy=window.__cy; if(!cy || cy.edges().length===0) return [];
+      cy.fit();
+      // Label edge menutupi garis dan TIDAK hit-testable (titik di atas label
+      // = miss). Sembunyikan label HANYA di sesi uji ini agar klik dapat
+      // menyentuh garisnya; kembali normal saat graph diganti.
+      cy.edges().style('label', '');
+      // instrumen: hitung apakah tap edge benar-benar fires di cytoscape
+      cy.on('tap','edge',()=>{window.__edgeTapped=(window.__edgeTapped||0)+1});
+      const c=document.querySelector('canvas'); if(!c) return [];
+      const r=c.getBoundingClientRect();
+      const arr=cy.edges().toArray().map(e=>{
+        const s=e.source().renderedPosition(), t=e.target().renderedPosition();
+        return {e, id:String(e.id()),
+                len:Math.hypot(t.x-s.x, t.y-s.y)};
+      }).sort((a,b)=>a.len-b.len);
+      const out=[];
+      for (const {e, id} of arr.slice(0,3)) {
+        const bb=e.renderedBoundingBox({includeLabels:true});
+        const nx=Math.max(4, Math.min(9, Math.round(bb.w/5)));
+        const ny=Math.max(4, Math.min(9, Math.round(bb.h/5)));
+        for (let i=1;i<nx;i++){
+          for (let j=1;j<ny;j++){
+            out.push({x:Math.round(r.left+bb.x1+(bb.x2-bb.x1)*i/nx),
+                      y:Math.round(r.top +bb.y1+(bb.y2-bb.y1)*j/ny),
+                      id});
+          }
+        }
+        const m=e.renderedPosition();
+        if (m) out.push({x:Math.round(r.left+m.x), y:Math.round(r.top+m.y),
+                         id});
+      }
+      return out;})()`);
+    let edgePanel = false;
+    let edgeUsed = null;
+    const edgeStats = { miss: 0, node: 0 };
+    for (const p of edgeCands) {
+      await clickAt(p.x, p.y);
+      await sleep(220);
+      const state = await cdp.eval(`(()=>{
+        const t=document.body.innerText;
+        if (/relasi terpilih/i.test(t)) return 'edge';
+        const d=document.querySelector('[aria-label="Tutup detail"]');
+        if (d) { d.click(); return 'node'; }
+        return 'miss';})()`);
+      if (state === 'edge') { edgePanel = true; edgeUsed = p; break; }
+      if (state === 'node') edgeStats.node++;
+      else edgeStats.miss++;
+    }
+    let edgeDiag = '';
+    if (!edgePanel && edgeCands.length) {
+      const p0 = edgeCands[0];
+      edgeDiag = await cdp.eval(`(()=>{
+        const cy=window.__cy;
+        const under=document.elementFromPoint(${p0.x}, ${p0.y});
+        const sel=cy?cy.$(':selected'):null;
+        const sel0=sel&&sel.length?sel[0]:null;
+        return ' under='+(under?(under.tagName+(under.getAttribute('aria-label')||'')):'none')
+               + ' sel='+(sel?sel.length:-1)
+               + (sel0?('('+ (sel0.isEdge()?'edge':'node') +')'):'')
+               + ' edgeTapped='+(window.__edgeTapped||0)
+               + ' edges='+(cy?cy.edges().length:0);})()`
+      ).catch(() => ' diag-gagal');
+    }
+    record('klik edge di CANVAS → panel relasi', edgePanel,
+      edgeUsed ? `${edgeUsed.id} @(${edgeUsed.x},${edgeUsed.y})`
+               : `tidak kena (${edgeCands.length} titik; miss=${edgeStats.miss}, node=${edgeStats.node})${edgeDiag}`);
+    if (edgePanel) {
+      await cdp.eval(`(()=>{const b=[...document.querySelectorAll('button')]
+        .find(x=>x.textContent.trim()==='Tutup'); if(b){b.click(); return true}
+        return false})()`);
+      await sleep(300);
+    }
+    // pastikan kolom kanan kembali ke daftar (tutup panel apa pun)
+    await cdp.eval(`(()=>{
+      const d=document.querySelector('[aria-label="Tutup detail"]');
+      if(d) d.click();
+      const t=[...document.querySelectorAll('button')]
+        .find(x=>x.textContent.trim()==='Tutup');
+      if(t) t.click();
+      return true;})()`);
+    await sleep(400);
+
+    // --- 4. klik node via daftar fallback (aksesibilitas) -----------------
     const clicked = await cdp.eval(`(()=>{
       const sec=document.querySelector('[aria-label="Panel knowledge graph"]');
       if(!sec) return false;

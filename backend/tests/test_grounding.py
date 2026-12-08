@@ -77,6 +77,32 @@ def test_answer_generator_reports_unverified_refs_in_text():
 # --- helper metrik evaluasi ----------------------------------------------
 
 
+def test_context_builder_budget_counts_each_item_once():
+    """Audit m1: biaya token dihitung sekali per item (bukan ganda)."""
+    from types import SimpleNamespace
+
+    from app.rag.context_builder import ContextBuilder
+    from app.rag.query_processor import ProcessedQuery
+    from app.retrieval.hybrid_retriever import FusedChunk, RetrievalOutcome
+
+    chunks = [
+        FusedChunk(chunk_id=f"C{i}", document_id="D", title="t",
+                   url="https://a.example/x", text="x" * 400,
+                   origin="vector", score=0.9)
+        for i in range(10)
+    ]
+    outcome = RetrievalOutcome(
+        query=ProcessedQuery(original_question="q", normalized_question="q"),
+        status="vector_only", graph_status="disabled",
+        vector_status="ok", chunks=chunks)
+    # 400 karakter ≈ 100 token/item; budget 250 → 2 item (200) lalu break.
+    ctx = ContextBuilder(SimpleNamespace(context_max_tokens=250)).build(outcome)
+    assert len(ctx.items) == 2
+    assert ctx.used_tokens == sum(i.tokens for i in ctx.items) == 200
+    assert ctx.used_tokens <= 250
+    assert ctx.truncated is True
+
+
 def test_extract_refs_categories():
     refs = extract_refs("E1 dan REL_000123 di https://x.example/a")
     assert refs["e"] == {"E1"}

@@ -129,14 +129,16 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 
 | Suite | Perintah | Hasil (2026-12-08) |
 |---|---|---|
-| Backend (unit + API + guard read-only + grounding) | `python -m pytest backend/tests tests -q` | **88 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
+| Backend (unit + API + guard read-only + grounding + ambang) | `python -m pytest backend/tests tests -q` | **90 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
-| **Browser sungguhan (Chrome headless + CDP)** | `node scripts/browser_smoke.cjs` | **15/15 lulus** — load, health, kirim pertanyaan, jawaban+sumber, canvas graph, klik node→detail, empty state, tab responsif, 0 error konsol; screenshot di `reports/screenshots/` |
+| **Browser sungguhan (Chrome headless + CDP)** | `node scripts/browser_smoke.cjs` | **17/17 lulus** — load, health, kirim pertanyaan, jawaban+sumber, canvas graph, **klik node & edge sungguhan di canvas** (koordinat render), klik daftar fallback, empty state, tab responsif, 0 error konsol; screenshot di `reports/screenshots/` |
 | Migrasi `SEARCH` (regresi skor) | `python -m app.evaluation.run ... --out ../reports/evaluation_search_migration` (10 soal) lalu **penuh**: `--out ../reports/evaluation_search_full_20261208` (180 soal) + `python scripts/compare_eval_runs.py reports/evaluation_20261208 reports/evaluation_search_full_20261208` | Subset: 10/10 hit, 0 error. **Penuh: PARITY PENUH** — hit 0,9939 identik, `mean_vector_score_max` identik (0,791659164428711), **0 status berubah, 0 skor berubah** pada 180 pertanyaan, 0 error, tanpa warning deprecation |
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |
 | Smoke LLM | `python scripts/smoke_llm.py` | 403 model paused (lihat bagian 2) |
+| Ambang entity resolver (`ENTITY_MIN_SCORE`) | `python scripts/audit_resolver_threshold.py` lalu evaluasi `--out ../reports/evaluation_entity08_20261208` + `compare_eval_runs` | Ukuran GT (164 soal): skor 0,6 → hit 0,9939 / 24,0 seed · **0,8 → hit 0,9939 / 14,4 seed** · 0,9 → hit 0,60. Terapkan **0,8** (default baru): hit **identik**, **0 status & 0 skor vektor berubah**, graph 47,6→44,6 node/soal, error 0 |
 | Metrik jawaban retro | `python scripts/compute_answer_metrics.py reports/evaluation_llm_full` | citation/insufficient/overlap → `answer_metrics.json` |
 | Audit integritas data | `python scripts/audit_data_integrity.py` | count/embedding/provenance/constraint (read-only) |
 | Audit referensi jawaban | `python scripts/audit_answer_citations.py` | 118 penyebutan `REL_*` → 0 tidak ada di DB |
 | Review manual | isi `reports/manual_review_sample.md` | 16 sampel ×4 grup — penilaian manusia |
+| LLM-judge (bukan manusia) | `python scripts/judge_answers.py` | `reports/manual_review_judge.{md,json}`: grounded 0,625 · factual 0,455 · relevance 3,56 (n=16; **bias diri** — model sama dengan generator) |
