@@ -1401,7 +1401,7 @@ Produk dianggap selesai jika seluruh kriteria berikut terpenuhi:
 - [x] Tidak ada fitur utama yang hanya berupa mock/demo.
 
 Bukti ringkas (diverifikasi 2026-12-08): `python -m pytest backend/tests tests -q`
-→ 81 passed, 1 skipped; `cd frontend; npm test` → 8 passed;
+→ 88 passed, 1 skipped; `cd frontend; npm test` → 8 passed;
 `GET /api/v1/health` → `neo4j connected / ollama available / llm configured`;
 evaluasi `reports/evaluation_llm_full/summary.json` (180/180 soal, 0 error,
 `no_answer_correctness` 1,0); `.env` di-`.gitignore` (`.env.example` hanya
@@ -1535,5 +1535,6 @@ Legenda: [x] terverifikasi buktinya, [~] sebagian/terblokir, [ ] belum.
 - [x] Fase 9 — Evaluasi retrieval 180 pertanyaan (reports/evaluation_20261208: error 0, hit@1-entity 0.9939)
 - [x] Fase 9 — Evaluasi generation dengan LLM (laporan utama reports/evaluation_llm_full: 180/180 soal, 0 error, hit@1 0,9939, no_answer_correctness 1,0; subset answerable 20/20 & no-answer 16/16)
 - [x] Dokumentasi: README.md, docs/{database-discovery,architecture,setup,api,evaluation,implementation-status}.md, .env.example, .gitignore
+- [x] Final technical audit (2026-12-08): read-only → temuan → perbaikan → verifikasi; laporan `docs/final-audit-report.md` (0 kritikal;7 mayor diperbaiki;2 mayor terbuka terukur;88+8 test;browser 15/15;0 kutipan karangan)
 
 Bukti tiap butir: lihat docs/implementation-status.md.

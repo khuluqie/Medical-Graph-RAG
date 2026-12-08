@@ -1,0 +1,39 @@
+{
+  "total": 1,
+  "retrieval_status_distribution": {
+    "hybrid": 1
+  },
+  "error_count": 0,
+  "error_rate": 0.0,
+  "hit_at_k_entity": 1.0,
+  "entity_hit_n": 1,
+  "mean_entity_recall": 1.0,
+  "no_answer_correctness": null,
+  "no_answer_detection_rate": null,
+  "answerable_marked_no_evidence_rate": 0.0,
+  "mean_evidence_count": 5.0,
+  "mean_graph_nodes": 44.0,
+  "mean_graph_edges": 36.0,
+  "mean_vector_score_max": 0.7811464071273804,
+  "latency_mean_ms": {
+    "understanding_ms": 2125.0,
+    "graph_ms": 79.0,
+    "vector_ms": 7811.0,
+    "total_ms": 10016.0,
+    "generation_ms": 10391.0
+  },
+  "with_llm": true,
+  "llm_used_count": 1,
+  "answer_origin_distribution": {
+    "llm": 1
+  },
+  "citation_compliance_rate": 1.0,
+  "citation_correctness_rate_among_cited": 1.0,
+  "answers_with_fabricated_refs": 0,
+  "answerable_marked_insufficient_rate": 1.0,
+  "reference_overlap_mean": 0.04545454545454545,
+  "reference_overlap_scope": "token-F1 leksikal vs jawaban_referensi — proxy kesamaan kata, BUKAN penilaian kebenaran fakta",
+  "llm_model_configured": "deepseek-v4-flash:free",
+  "dataset": "../data/processed/pertanyaan.csv",
+  "generated_at": "2026-12-08T14:29:16+0700"
+}

@@ -64,7 +64,9 @@ Response 200 (contoh nyata, dipendekkan):
   "answer": "Berdasarkan E1, gejala demam berdarah yang disebutkan mencakup …",
   "retrieval_status": "hybrid",
   "insufficient_evidence": false,
-  "disclaimer": "Informasi ini hanya untuk tujuan edukasi …",
+  "disclaimer": "Informasi ini bersifat edukatif dan bukan pengganti konsultasi tenaga medis.",
+  "model": "deepseek-v4-flash",
+  "cited_evidence_ids": ["E1"],
   "sources": [
     {
       "chunk_id": "DOKUMENMEDIS_dengue_C002",
@@ -101,6 +103,14 @@ Catatan integritas:
 - `graph` berasal dari query Neo4j — edge selalu memiliki ujung di dalam
   `nodes`; `properties` hanya berisi properti yang benar-benar ada.
 - `evidence_id` = `E1…En`, ID stabil yang dipakai sitasi LLM di `answer`.
+- `model` = nama model **yang benar-benar menghasilkan jawaban** (dari
+  respons provider; `null` bila fallback tanpa LLM) — memungkinkan verifikasi
+  konfigurasi tanpa membuka `.env`. Bukan secret.
+- `cited_evidence_ids` = subset `sources` yang dikutip di dalam `answer`
+  (divalidasi backend; ID asing dibuang). `sources` sendiri = seluruh
+  evidence yang masuk ke prompt.
+- Bila teks jawaban memuat rujukan (`E*`/`REL_*`/URL) yang tidak ada di
+  prompt, `warnings` memperingatkan — teks tidak diedit (PRD 10.3).
 - Bila LLM tidak dikonfigurasi/gagal: `answer` berisi daftar evidence nyata
   (bukan jawaban karangan) dan `warnings` menjelaskan alasannya.
 

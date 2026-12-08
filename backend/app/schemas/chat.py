@@ -61,6 +61,11 @@ class ChatResponse(BaseModel):
     retrieval_status: str              # hybrid|graph_only|vector_only|no_evidence
     insufficient_evidence: bool = False
     disclaimer: str | None = None
+    # Model yang BENAR-BENAR menghasilkan jawaban (null bila fallback);
+    # memungkinkan verifikasi konfigurasi tanpa membuka .env.
+    model: str | None = None
+    # evidence id (E1..) yang dikutip jawaban — subset dari sources.
+    cited_evidence_ids: list[str] = Field(default_factory=list)
     sources: list[Source] = Field(default_factory=list)
     graph: GraphPayload = Field(default_factory=GraphPayload)
     timings: Timings = Field(default_factory=Timings)

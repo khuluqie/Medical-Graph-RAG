@@ -107,3 +107,23 @@ dan 3 unit test baru di `backend/tests/test_health.py`.
 - Batas traversal/timeout/top-k terkonfigurasi (`GRAPH_MAX_*`,
   `GRAPH_QUERY_TIMEOUT_SECONDS`, `VECTOR_TOP_K`).
 - Tidak ada mock data di jalur produksi (mock hanya di unit test).
+
+## Final Technical Audit (2026-12-08)
+
+Audit menyeluruh read-only → perbaikan → verifikasi ulang. Laporan lengkap
+(bukti, metrik, temuan kritikal/mayor/minor, keterbatasan, rekomendasi):
+**docs/final-audit-report.md**.
+
+Ringkasan hasil:
+
+- **Kritis: tidak ada.** Data Neo4j tak berubah (2.754/3.911 identik
+  discovery), 0 kutipan karangan pada 180 jawaban, 0 kebocoran secret.
+- **Mayor diperbaiki (7):** pencatatan model di artefak/API; metrik sisi
+  jawaban (citation/insufficient/overlap + scope `no_answer_correctness`);
+  penegakan rujukan PRD 10.3 pada teks jawaban; ekspos `cited_evidence_ids`;
+  bug UI "tidak terjangkau" (StrictMode); browser test (15/15, CDP).
+- **Mayor terbuka (2):** seed resolver berisik (rata-rata24 seed/pertanyaan,
+  ±49% skor0.6) dan 32,3% pertanyaan ber-GT ditandai insufficient — keduanya
+  kini terukur; perbaikannya butuh tuning/review manual.
+- Bukti uji final: **88 passed, 1 skipped** (backend) · **8 passed**
+  (frontend) · build sukses · browser **15/15** · parity `SEARCH` penuh.

@@ -74,12 +74,19 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
             "LLM tidak dapat dijawab saat ini — menampilkan ringkasan evidence "
             "tanpa jawaban model."
         )
+    if answer is not None and answer.unverified_refs:
+        # PRD 10.3: rujukan di luar prompt dilaporkan (teks tidak diedit).
+        warnings.append(
+            "Rujukan berikut dalam jawaban tidak dapat diverifikasi terhadap "
+            "evidence prompt: " + ", ".join(answer.unverified_refs[:5])
+        )
 
     if answer is not None:
         answer_text = answer.answer
         insufficient = answer.insufficient_evidence
         disclaimer = answer.disclaimer
-        evidence_ids = set(answer.evidence_ids)
+        cited_ids = list(answer.evidence_ids)
+        model_used = answer.model
     else:
         # Fallback jujur: rangkum evidence tanpa LLM (bukan jawaban karangan).
         if context.items:
@@ -92,9 +99,12 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
                            "memadai untuk menjawab pertanyaan ini.")
         insufficient = not context.items
         disclaimer = None
-        evidence_ids = set()
+        cited_ids = []
+        model_used = None
 
-    # --- sources: hanya evidence yang benar-benar dipakai ------------------
+    # --- sources: seluruh evidence yang masuk ke prompt (E1..En) ----------
+    # (bukan hanya yang dikutip jawaban — kutipan terlihat di
+    #  `cited_evidence_ids`).
     sources: list[Source] = []
     for i in context.items:
         sources.append(Source(
@@ -118,6 +128,8 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
         retrieval_status=outcome.status,
         insufficient_evidence=insufficient,
         disclaimer=disclaimer,
+        model=model_used,
+        cited_evidence_ids=cited_ids,
         sources=sources,
         graph=graph_payload,
         timings=Timings(

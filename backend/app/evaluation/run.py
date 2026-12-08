@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 import sys
 import time
 from collections import Counter
@@ -38,6 +39,38 @@ REQUIRED_COLUMNS = (
 
 ANSWERABLE = "dapat_dijawab"
 NOT_ANSWERABLE = "tidak_dapat_dijawab"
+
+# --- rujukan dalam jawaban (PRD 10.3) -------------------------------------
+_REF_E_RE = re.compile(r"\bE\d+\b")
+_REF_REL_RE = re.compile(r"\bREL_\d{6}\b")
+_REF_URL_RE = re.compile(r"https?://[^\s\)\]\},;\"']+")
+_TOKEN_RE = re.compile(r"[a-z0-9]+")
+
+
+def extract_refs(text: str) -> dict[str, set[str]]:
+    """Ekstrak rujukan E-id / REL / URL dari teks jawaban."""
+    t = text or ""
+    return {"e": set(_REF_E_RE.findall(t)),
+            "rel": set(_REF_REL_RE.findall(t)),
+            "url": set(_REF_URL_RE.findall(t))}
+
+
+def token_f1(a: str, b: str) -> float | None:
+    """Token-F1 leksikal antara jawaban dan referensi GT.
+
+    PROXY transparan untuk kesamaan kata — BUKAN penilaian kebenaran fakta.
+    """
+    from collections import Counter
+    ta, tb = _TOKEN_RE.findall((a or "").lower()), \
+        _TOKEN_RE.findall((b or "").lower())
+    if not ta or not tb:
+        return None
+    ca, cb = Counter(ta), Counter(tb)
+    overlap = sum((ca & cb).values())
+    if overlap == 0:
+        return 0.0
+    prec, rec = overlap / sum(ca.values()), overlap / sum(cb.values())
+    return 2 * prec * rec / (prec + rec)
 
 
 class DatasetError(RuntimeError):
@@ -125,8 +158,13 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
 
     gt_answerable = [r for r in results if r["answerable_gt"]]
     gt_not = [r for r in results if not r["answerable_gt"]]
-    # no-answer correctness: pertanyaan tak terjawab GT → sistem harus
-    # menandai no_evidence / insufficient.
+    # Deteksi no-evidence murni sisi RETRIEVAL (berlaku tanpa LLM).
+    no_answer_detection = (
+        sum(1 for r in gt_not
+            if r["retrieval_status"] == "no_evidence") / len(gt_not)
+    ) if gt_not else None
+    # no-answer correctness = sisi JAWABAN (butuh generation); tanpa LLM
+    # jangan mengklaim angka ini (dulu terisi 0.0 → menyesatkan).
     no_answer_correct = (
         sum(1 for r in gt_not
             if r["retrieval_status"] == "no_evidence"
@@ -162,7 +200,8 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
         "hit_at_k_entity": hit_at_k,
         "entity_hit_n": len(hits),
         "mean_entity_recall": mean_entity_recall,
-        "no_answer_correctness": no_answer_correct,
+        "no_answer_correctness": (no_answer_correct if with_llm else None),
+        "no_answer_detection_rate": no_answer_detection,
         "answerable_marked_no_evidence_rate": answerable_no_evidence_rate,
         "mean_evidence_count": mean([r["evidence_count"] for r in results]),
         "mean_graph_nodes": mean([r["graph_nodes"] for r in results]),
@@ -172,8 +211,43 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
         "with_llm": with_llm,
     }
     if with_llm:
+        llm_rows = [r for r in results if r.get("answer")]
         summary["llm_used_count"] = sum(
-            1 for r in results if r.get("answer"))
+            1 for r in llm_rows
+            if (r.get("answer_origin") or "llm") == "llm")
+        summary["answer_origin_distribution"] = dict(
+            Counter(r.get("answer_origin") or "unknown" for r in llm_rows))
+
+        # --- kualitas jawaban (PRD 10.3): citation & grounding proxy ------
+        with_refs = [r for r in llm_rows
+                     if r.get("citation_compliance") is not None]
+        if with_refs:
+            summary["citation_compliance_rate"] = (
+                sum(1 for r in with_refs if r["citation_compliance"])
+                / len(with_refs))
+            cited = [r for r in with_refs if r["citation_compliance"]]
+            if cited:
+                summary["citation_correctness_rate_among_cited"] = (
+                    sum(1 for r in cited if r.get("citation_correctness"))
+                    / len(cited))
+            summary["answers_with_fabricated_refs"] = sum(
+                1 for r in llm_rows if r.get("fabricated_refs"))
+
+        # Jawaban GT-tersedia yang justru ditandai kurang bukti oleh model.
+        marked = [r for r in gt_answerable
+                  if r.get("insufficient_evidence") is not None]
+        if marked:
+            summary["answerable_marked_insufficient_rate"] = (
+                sum(1 for r in marked if r["insufficient_evidence"])
+                / len(marked))
+
+        overlaps = [r["reference_overlap"] for r in llm_rows
+                    if r.get("reference_overlap") is not None]
+        if overlaps:
+            summary["reference_overlap_mean"] = sum(overlaps) / len(overlaps)
+            summary["reference_overlap_scope"] = (
+                "token-F1 leksikal vs jawaban_referensi — proxy kesamaan "
+                "kata, BUKAN penilaian kebenaran fakta")
     return summary
 
 
@@ -279,6 +353,31 @@ def main(argv: list[str] | None = None) -> int:
                             ans.insufficient_evidence
                         record["evidence_ids_used"] = ans.evidence_ids
                         record["answer_origin"] = ans.origin
+                        # --- metrik grounding/citation (PRD 10.3) --------
+                        allowed_e = set(ctx.evidence_ids)
+                        allowed_rel: set[str] = set()
+                        for fact in ctx.graph_facts:
+                            allowed_rel.update(_REF_REL_RE.findall(fact))
+                        allowed_urls = {i.url for i in ctx.items if i.url}
+                        refs = extract_refs(ans.answer)
+                        all_refs = refs["e"] | refs["rel"] | refs["url"]
+                        fabricated = sorted(
+                            (refs["e"] - allowed_e)
+                            | (refs["rel"] - allowed_rel)
+                            | (refs["url"] - allowed_urls))
+                        record["model"] = ans.model
+                        record["prompt_evidence_ids"] = list(ctx.evidence_ids)
+                        record["graph_fact_rel_ids"] = sorted(allowed_rel)
+                        record["refs_in_answer"] = sorted(all_refs)
+                        record["fabricated_refs"] = fabricated
+                        record["citation_compliance"] = bool(all_refs)
+                        record["citation_correctness"] = (
+                            bool(all_refs) and not fabricated)
+                        record["unverified_refs"] = list(
+                            ans.unverified_refs)
+                        record["reference_overlap"] = token_f1(
+                            ans.answer,
+                            (row.get("jawaban_referensi") or ""))
                     except Exception as exc:  # noqa: BLE001 — dicatat, bukan gagal total
                         record["llm_error"] = type(exc).__name__
                 results.append(record)
@@ -310,6 +409,10 @@ def main(argv: list[str] | None = None) -> int:
                     continue
     summary = summarize([r for r in all_results if "retrieval_status" in r],
                         with_llm=args.with_llm)
+    if args.with_llm:
+        # Jejak konfigurasi: model yang dikonfigurasi saat run (per-baris
+        # menyimpan model aktual dari respons provider).
+        summary["llm_model_configured"] = settings.llm_model
     summary["dataset"] = str(args.dataset)
     summary["generated_at"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
     summary_path.write_text(

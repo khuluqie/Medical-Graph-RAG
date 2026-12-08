@@ -21,6 +21,12 @@ DEFAULT_DISCLAIMER = (
     "Informasi ini bersifat edukatif dan bukan pengganti konsultasi tenaga medis."
 )
 
+# Pola rujukan dalam teks jawaban — dipakai untuk menegakkan PRD 10.3:
+# model TIDAK boleh menambah URL/ID relasi yang tidak berasal dari prompt.
+_REF_E_RE = re.compile(r"\bE\d+\b")
+_REF_REL_RE = re.compile(r"\bREL_\d{6}\b")
+_REF_URL_RE = re.compile(r"https?://[^\s\)\]\},;\"']+")
+
 NO_EVIDENCE_TEXT = {
     "id": "Maaf, dataset tidak menyediakan informasi yang memadai untuk "
           "menjawab pertanyaan ini.",
@@ -69,6 +75,30 @@ class GeneratedAnswer:
     disclaimer: str = DEFAULT_DISCLAIMER
     origin: str = "llm"          # llm | fallback_no_evidence
     model: str | None = None
+    # Rujukan dalam TEKS jawaban yang tidak dapat diverifikasi terhadap
+    # prompt (PRD 10.3). Teks jawaban tidak diedit — hanya dilaporkan
+    # agar caller dapat memperingatkan pengguna.
+    unverified_refs: list[str] = field(default_factory=list)
+
+
+def find_unverified_refs(answer: str, allowed_e: set[str],
+                         allowed_rel: set[str],
+                         allowed_urls: set[str]) -> list[str]:
+    """Kumpulkan rujukan (E-id/REL/URL) di teks jawaban di luar prompt.
+
+    Read-only terhadap jawaban; tidak mengubah teks.
+    """
+    bad: list[str] = []
+    for e in _REF_E_RE.findall(answer or ""):
+        if e not in allowed_e and e not in bad:
+            bad.append(e)
+    for rel in _REF_REL_RE.findall(answer or ""):
+        if rel not in allowed_rel and rel not in bad:
+            bad.append(rel)
+    for u in _REF_URL_RE.findall(answer or ""):
+        if u not in allowed_urls and u not in bad:
+            bad.append(u)
+    return bad
 
 
 def _build_user_prompt(question: str, context_items, graph_facts) -> str:
@@ -198,6 +228,19 @@ class AnswerGenerator:
 
         insufficient = bool(data.get("insufficient_evidence"))
 
+        # --- tegakkan PRD 10.3: deteksi rujukan di luar prompt -----------
+        allowed_e = {i.evidence_id for i in context.items}
+        allowed_rel: set[str] = set()
+        for fact in graph_facts or []:
+            allowed_rel.update(_REF_REL_RE.findall(fact))
+        allowed_urls = {i.url for i in context.items if i.url}
+        unverified = find_unverified_refs(answer, allowed_e, allowed_rel,
+                                          allowed_urls)
+        if unverified:
+            logger.warning(
+                "Rujukan tak terverifikasi dalam jawaban (%d): %s",
+                len(unverified), ", ".join(unverified[:5]))
+
         # --- panduan darurat (PRD 10.5) -----------------------------------
         low = question.lower()
         if any(k in low for k in EMERGENCY_KEYWORDS):
@@ -212,4 +255,5 @@ class AnswerGenerator:
             disclaimer=disclaimer,
             origin="llm",
             model=completion.model,
+            unverified_refs=unverified,
         )

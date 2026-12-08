@@ -1,0 +1,35 @@
+{
+  "total": 8,
+  "retrieval_status_distribution": {
+    "hybrid": 8
+  },
+  "error_count": 0,
+  "error_rate": 0.0,
+  "hit_at_k_entity": null,
+  "entity_hit_n": 0,
+  "mean_entity_recall": null,
+  "no_answer_correctness": 1.0,
+  "no_answer_detection_rate": 0.0,
+  "answerable_marked_no_evidence_rate": null,
+  "mean_evidence_count": 10.625,
+  "mean_graph_nodes": 48.0,
+  "mean_graph_edges": 45.125,
+  "mean_vector_score_max": 0.7297238931059837,
+  "latency_mean_ms": {
+    "understanding_ms": 286.875,
+    "graph_ms": 17.375,
+    "vector_ms": 1958.5,
+    "total_ms": 2263.375,
+    "generation_ms": 6972.125
+  },
+  "with_llm": true,
+  "llm_used_count": 8,
+  "answer_origin_distribution": {
+    "llm": 8
+  },
+  "citation_compliance_rate": 0.5,
+  "citation_correctness_rate_among_cited": 1.0,
+  "answers_with_fabricated_refs": 0,
+  "dataset": "../data/processed/pertanyaan.csv",
+  "generated_at": "2026-12-08T14:12:47+0700"
+}

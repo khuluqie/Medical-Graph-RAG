@@ -29,10 +29,15 @@ export default function App() {
   useEffect(() => {
     const ac = new AbortController()
     fetchHealth(ac.signal)
-      .then(setHealth)
-      .catch((e: unknown) =>
-        setHealthError(e instanceof ApiError ? e.message : 'tidak terjangkau'),
-      )
+      .then((h) => {
+        setHealth(h)
+        setHealthError(null) // reset bila sebelumnya pernah gagal
+      })
+      .catch((e: unknown) => {
+        // Abort (mis. StrictMode dev double-mount) bukan kegagalan nyata.
+        if (e instanceof DOMException && e.name === 'AbortError') return
+        setHealthError(e instanceof ApiError ? e.message : 'tidak terjangkau')
+      })
     return () => ac.abort()
   }, [])
 

@@ -70,3 +70,9 @@ src/,tests/ pipeline dataset asli (bukan bagian aplikasi serve)
 - Status retrieval jujur: `hybrid` | `graph_only` | `vector_only` | `no_evidence`.
 - Discovery & retrieval bersifat read-only (dijaga guard uji
   `tests/test_discovery_guard.py`).
+
+## Audit
+
+Laporan audit teknis final (temuan, bukti, metrik, keterbatasan, rekomendasi):
+**docs/final-audit-report.md**. Pengujian browser sungguhan:
+`node scripts/browser_smoke.cjs` (Chrome headless, tanpa dependensi).

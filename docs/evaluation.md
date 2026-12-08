@@ -79,6 +79,40 @@ Catatan jujur:
   (2026-12-07, model lama sempat berfungsi) sebagai pembanding historis.
 - `reports/evaluation_smoke_llm/` = smoke 2 soal saat verifikasi model baru.
 
+### 2c. Metrik kualitas jawaban (hasil Final Audit, 2026-12-08)
+
+**Pembedaan retrieval vs jawaban:** `hit@1`, `entity_recall`,
+`no_answer_detection_rate` = **sisi retrieval**; `no_answer_correctness`,
+`citation_*`, `answerable_marked_insufficient_rate`, `reference_overlap` =
+**sisi jawaban** (hanya dihitung pada run `--with-llm`).
+
+Metrik kini dihasilkan **native** oleh `app.evaluation.run` (run
+`reports/evaluation_metrics_smoke*` membuktikannya, termasuk `model` per
+baris + `llm_model_configured` di summary). Untuk run lama
+(`evaluation_llm_full`), metrik dihitung ulang secara retro dengan
+`scripts/compute_answer_metrics.py` → `reports/evaluation_llm_full/answer_metrics.json`:
+
+| Metrik | Nilai (180 jawaban) | Definisi jujur |
+|---|---|---|
+| `citation_compliance_rate` | 0,65 | jawaban menyertakan ≥1 rujukan (E-id/REL/URL) |
+| `citation_correctness_rate_among_cited` | 1,00 | semua rujukan ada di prompt/DB — **0 fabrikasi** |
+| `answers_with_fabricated_refs` | 0 | rujukan di luar prompt |
+| `answerable_marked_insufficient_rate` | **0,323 (53/164)** | GT bisa dijawab, model bilang kurang bukti (potensi over-refusal — perlu review manual) |
+| `not_answerable_marked_insufficient_rate` | 1,00 (16/16) | penolakan benar |
+| `reference_overlap_mean` | 0,161 (n=164) | **proxy token-F1 leksikal vs `jawaban_referensi` — BUKAN kebenaran fakta** |
+
+Catatan kejujuran:
+
+- **Groundedness & factual correctness sejati TIDAK diklaim otomatis** —
+  penilaian manusia memakai sampel siap isi
+  `reports/manual_review_sample.md` (16 sampel,4 grup deterministik).
+- `no_answer_correctness` pada run **tanpa** LLM kini `null` (run lama
+  `evaluation_20261208` menyimpan `0.0` dengan definisi lama — jangan
+  ditafsirkan sebagai kegagalan jawaban).
+- Bukti tambahan audit: pemindai `scripts/audit_answer_citations.py`
+  (118 penyebutan `REL_*` pada180 jawaban → **0 tidak ada di DB**).
+- Laporan lengkap: **`docs/final-audit-report.md`**.
+
 ## 3. Cara reproduksi
 
 ```powershell
@@ -95,9 +129,14 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 
 | Suite | Perintah | Hasil (2026-12-08) |
 |---|---|---|
-| Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **81 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
+| Backend (unit + API + guard read-only + grounding) | `python -m pytest backend/tests tests -q` | **88 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
+| **Browser sungguhan (Chrome headless + CDP)** | `node scripts/browser_smoke.cjs` | **15/15 lulus** — load, health, kirim pertanyaan, jawaban+sumber, canvas graph, klik node→detail, empty state, tab responsif, 0 error konsol; screenshot di `reports/screenshots/` |
 | Migrasi `SEARCH` (regresi skor) | `python -m app.evaluation.run ... --out ../reports/evaluation_search_migration` (10 soal) lalu **penuh**: `--out ../reports/evaluation_search_full_20261208` (180 soal) + `python scripts/compare_eval_runs.py reports/evaluation_20261208 reports/evaluation_search_full_20261208` | Subset: 10/10 hit, 0 error. **Penuh: PARITY PENUH** — hit 0,9939 identik, `mean_vector_score_max` identik (0,791659164428711), **0 status berubah, 0 skor berubah** pada 180 pertanyaan, 0 error, tanpa warning deprecation |
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |
 | Smoke LLM | `python scripts/smoke_llm.py` | 403 model paused (lihat bagian 2) |
+| Metrik jawaban retro | `python scripts/compute_answer_metrics.py reports/evaluation_llm_full` | citation/insufficient/overlap → `answer_metrics.json` |
+| Audit integritas data | `python scripts/audit_data_integrity.py` | count/embedding/provenance/constraint (read-only) |
+| Audit referensi jawaban | `python scripts/audit_answer_citations.py` | 118 penyebutan `REL_*` → 0 tidak ada di DB |
+| Review manual | isi `reports/manual_review_sample.md` | 16 sampel ×4 grup — penilaian manusia |
