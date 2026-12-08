@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"37418","name":"sumatriptan","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

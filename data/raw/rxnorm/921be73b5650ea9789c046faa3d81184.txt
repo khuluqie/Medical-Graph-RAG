@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"9344","name":"ribavirin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

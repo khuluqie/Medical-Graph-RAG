@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"72965","name":"letrozole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

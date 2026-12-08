@@ -1,0 +1,139 @@
+id_relasi,id_sumber,id_target,sumber_referensi,tingkat_verifikasi,catatan
+REL_000086,PENYAKIT_penyakit_arteri_koroner,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000087,PENYAKIT_serangan_jantung,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000088,PENYAKIT_tekanan_darah_tinggi,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000089,PENYAKIT_congestive_heart_failure,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000090,PENYAKIT_fibrilasi_atrial,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000091,PENYAKIT_stroke,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000092,PENYAKIT_aterosklerosis,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000093,PENYAKIT_angina_pektoris,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000094,PENYAKIT_kardiomiopati_hipertrofi,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000095,PENYAKIT_perikarditis,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000096,PENYAKIT_sindrom_kelas_ekonomi,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000097,PENYAKIT_hipertensi_paru_tromboemboli_kronis,SISTEMTUBUH_sistem_kardiovaskular,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kardiovaskular.
+REL_000098,PENYAKIT_asma_akibat_kerja,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000099,PENYAKIT_penyakit_paru_obstruktif_kronik,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000100,PENYAKIT_pneumonia_eosinofilik,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000101,PENYAKIT_meningitis_tuberkulosis,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000102,PENYAKIT_flu_babi,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000103,PENYAKIT_covid_19,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000104,PENYAKIT_bronkitis,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000105,PENYAKIT_edema_paru,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000106,PENYAKIT_apnea_tidur,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000107,PENYAKIT_bronkientasis,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000108,PENYAKIT_pleuritis,SISTEMTUBUH_sistem_pernapasan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pernapasan.
+REL_000109,PENYAKIT_penyakit_refluks_gastroesofagus,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000110,PENYAKIT_penyakit_tukak_lambung_aktif,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000111,PENYAKIT_penyakit_crohn,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000112,PENYAKIT_kolitis_ulseratif,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000113,PENYAKIT_sindrom_iritasi_usus,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000114,PENYAKIT_hepatitis_a,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000115,PENYAKIT_sirosis,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000116,PENYAKIT_pankreatitis,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000117,PENYAKIT_kolesistitis,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000118,PENYAKIT_kanker_usus_besar,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000119,PENYAKIT_penyakit_seliak,SISTEMTUBUH_sistem_pencernaan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit pencernaan.
+REL_000120,PENYAKIT_migrain,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000121,PENYAKIT_epilepsi,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000122,PENYAKIT_penyakit_alzheimer,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000123,PENYAKIT_penyakit_parkinson,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000124,PENYAKIT_sklerosis_multipel,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000125,PENYAKIT_meningitis_bakterial,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000126,PENYAKIT_adrenoleukodistrofi,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000127,PENYAKIT_kerusakan_saraf_tepi,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000128,PENYAKIT_sklerosis_lateral_amiotrofik,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000129,PENYAKIT_neuralgia_trigeminal,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000130,PENYAKIT_penyakit_huntington,SISTEMTUBUH_sistem_saraf,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit saraf.
+REL_000131,PENYAKIT_diabetes_melitus_tipe_2,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000132,PENYAKIT_diabetes_melitus_tipe_1,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000133,PENYAKIT_sindrom_young_simpson,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000134,PENYAKIT_hipertiroidisme,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000135,PENYAKIT_obesitas,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000136,PENYAKIT_sindrom_resistansi_insulin,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000137,PENYAKIT_hiperlipoproteinemia_tipe_v,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000138,PENYAKIT_pirai,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000139,PENYAKIT_sindrom_cushing,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000140,PENYAKIT_hipofungsi_korteks_adrenal,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000141,PENYAKIT_fenilketonuria_ibu,SISTEMTUBUH_sistem_endokrin,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit endokrin dan metabolik.
+REL_000142,PENYAKIT_infeksi_hiv,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000143,MIKROORGANISME_malaria_plasmodium_falciparum,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000144,PENYAKIT_demam_berdarah,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000145,MIKROORGANISME_demam_tifoid,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000146,PENYAKIT_kolera,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000147,MIKROORGANISME_campak,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000148,PENYAKIT_sindrom_rubella_kongenital,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000149,PENYAKIT_hepatitis_b_kronis,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000150,PENYAKIT_hepatitis_c,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000151,PENYAKIT_endokarditis_bakterial_subakut,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000152,MIKROORGANISME_penyakit_hansen,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000153,MIKROORGANISME_batuk_rejan,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit infeksi.
+REL_000154,PENYAKIT_dermatitis_atopik,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000155,PENYAKIT_psoriasis,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000156,PENYAKIT_jerawat,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000157,PENYAKIT_karsinoma_sel_basal_nodular,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000158,PENYAKIT_vitiligo,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000159,PENYAKIT_edema_angioneurotik,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000160,PENYAKIT_dermatitis_kontak,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000161,PENYAKIT_kudis,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000162,PENYAKIT_kurap,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000163,PENYAKIT_rosasea,SISTEMTUBUH_sistem_integumen,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit kulit.
+REL_000164,PENYAKIT_penyakit_ginjal_kronis_kelainan_mineral_dan_tulang,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000165,PENYAKIT_gagal_ginjal_akut,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000166,PENYAKIT_infeksi_saluran_kemih,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000167,PENYAKIT_penyakit_batu_ginjal,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000168,PENYAKIT_glomerulonefritis,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000169,PENYAKIT_glomerulonefritis_perubahan_minimal,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000170,PENYAKIT_pielonefritis_akut,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000171,PENYAKIT_inkontinensia,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000172,PENYAKIT_ginjal_polikistik_autosomal_dominan,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000173,ORGAN_kanker_kandung_kemih,SISTEMTUBUH_sistem_urinaria,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit ginjal dan saluran kemih.
+REL_000174,PENYAKIT_kerentanan_terhadap_osteoartritis_1,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000175,PENYAKIT_sindrom_felty,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000176,PENYAKIT_osteoporosis_pascamenopause,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000177,PENYAKIT_nyeri_pinggang,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000178,PENYAKIT_fibromyalgia,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000179,ORGAN_tendinitis,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000180,PENYAKIT_bursitis,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000181,PENYAKIT_skoliosis_idiopatik_remaja,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000182,PENYAKIT_distrofi_otot_bawaan_fukuyama,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000183,PENYAKIT_artropati_robekan_rotator_cuff,SISTEMTUBUH_sistem_muskuloskeletal,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit muskuloskeletal.
+REL_000184,PENYAKIT_lupus_eritematosus_sistemik,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000185,PENYAKIT_tiroiditis_autoimun,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000186,PENYAKIT_penyakit_graves,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000187,PENYAKIT_sindrom_sj_gren,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000188,PENYAKIT_skleroderma_progresif_familial,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000189,PENYAKIT_ankilosing_spodilitis,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000190,PENYAKIT_hepatitis_autoimun,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000191,PENYAKIT_vaskulitis,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000192,PENYAKIT_myastenia_gravis,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000193,PENYAKIT_pemfigus_vulgaris,SISTEMTUBUH_sistem_imun,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit autoimun.
+REL_000194,PENYAKIT_anemia_defisiensi_besi,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000195,PENYAKIT_penyakit_sel_sabit_yang_berhubungan_dengan_anomali_hemoglobin_lainnya,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000196,PENYAKIT_talasemia,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000197,PENYAKIT_hemofilia_a,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000198,PENYAKIT_leukemia_mieloid_akut,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000199,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000200,PENYAKIT_trombositopenia_akibat_aloimunisasi_trombosit,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000201,PENYAKIT_polisitemia_vera,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000202,PENYAKIT_von_willebrand_disease,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000203,PENYAKIT_anemia_aplastik,SISTEMTUBUH_sistem_hematopoietik,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit darah.
+REL_000204,PENYAKIT_katarak,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000205,PENYAKIT_glaukoma_sudut_tertutup,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000206,PENYAKIT_degenerasi_makula_terkait_usia,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000207,PENYAKIT_korioretinitis_toksoplasma,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000208,ORGAN_retinopati_diabetes,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000209,PENYAKIT_retinitis_pigmentosa,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000210,PENYAKIT_radang_telinga_tengah,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000211,PENYAKIT_sindrom_natalie,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000212,PENYAKIT_tinitus,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000213,PENYAKIT_rasa_pusing,SISTEMTUBUH_sistem_indra_penglihatan,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit mata dan telinga.
+REL_000214,ORGAN_kanker_payudara,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000215,PENYAKIT_klasifikasi_figo,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000216,ORGAN_kanker_prostat,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000217,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000218,PENYAKIT_endometriosis,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000219,PENYAKIT_sindrom_ovarium_polikistik,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000220,PENYAKIT_kemandulan,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000221,PENYAKIT_penyakit_radang_pelvis,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000222,PENYAKIT_bph,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.
+REL_000223,PENYAKIT_diabetes_gestasional,SISTEMTUBUH_sistem_reproduksi,https://medlineplus.gov/healthtopics.html,terverifikasi,Kategori sumber: Penyakit reproduksi.

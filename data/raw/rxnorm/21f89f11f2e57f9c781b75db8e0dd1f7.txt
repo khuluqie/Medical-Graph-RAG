@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"202462","name":"Plaquenil","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"2665276","name":"Sovuna","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

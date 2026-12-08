@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"151338","name":"AmBisome","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"81507","name":"Abelcet","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

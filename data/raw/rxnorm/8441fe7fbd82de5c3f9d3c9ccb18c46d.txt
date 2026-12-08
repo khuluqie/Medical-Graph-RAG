@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"589511","name":"Abraxane","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

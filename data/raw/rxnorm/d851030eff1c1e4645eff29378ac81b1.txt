@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"3640","name":"doxycycline","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

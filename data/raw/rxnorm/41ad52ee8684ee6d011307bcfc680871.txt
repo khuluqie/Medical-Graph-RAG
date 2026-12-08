@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"72625","name":"duloxetine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

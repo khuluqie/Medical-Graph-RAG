@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"24947","name":"ferrous sulfate","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

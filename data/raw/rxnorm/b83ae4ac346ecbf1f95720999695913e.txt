@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"10814","name":"liothyronine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

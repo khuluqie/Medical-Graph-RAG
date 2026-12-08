@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"25480","name":"gabapentin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

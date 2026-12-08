@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"1373464","name":"Invokana","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"1545151","name":"Invokamet","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

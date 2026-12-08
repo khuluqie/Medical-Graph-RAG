@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"8640","name":"prednisone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

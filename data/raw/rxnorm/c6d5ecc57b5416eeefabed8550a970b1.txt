@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"2703028","name":"Frindovyx","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

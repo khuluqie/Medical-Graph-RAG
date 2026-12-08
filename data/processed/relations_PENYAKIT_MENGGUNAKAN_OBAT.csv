@@ -1,0 +1,4 @@
+id_relasi,id_sumber,id_target,sumber_referensi,tingkat_verifikasi,catatan
+REL_000853,PENYAKIT_penyakit_crohn,FAKTORRISIKO_antibiotika,https://www.wikidata.org/wiki/Q1472,perlu_verifikasi,Wikidata P2176; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001099,MIKROORGANISME_demam_tifoid,FAKTORRISIKO_antibiotika,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P924; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001198,MIKROORGANISME_batuk_rejan,FAKTORRISIKO_antibiotika,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P924; Wikidata (pernyataan tanpa referensi tambahan).

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1596450","name":"gentamicin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

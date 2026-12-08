@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1876376","name":"dupilumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

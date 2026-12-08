@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"117466","name":"tenofovir","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

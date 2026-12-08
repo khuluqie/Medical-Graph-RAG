@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"56946","name":"paclitaxel","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

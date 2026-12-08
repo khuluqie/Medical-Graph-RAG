@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"41126","name":"fluticasone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"337525","name":"erlotinib","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

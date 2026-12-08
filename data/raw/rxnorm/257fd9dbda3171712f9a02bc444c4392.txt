@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"87636","name":"fexofenadine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

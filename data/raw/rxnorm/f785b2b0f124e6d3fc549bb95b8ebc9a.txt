@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"135447","name":"donepezil","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

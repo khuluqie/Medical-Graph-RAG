@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"2679780","name":"Docivyx","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"2697040","name":"Beizray","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

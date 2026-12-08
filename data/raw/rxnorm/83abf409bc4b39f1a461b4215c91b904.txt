@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"25025","name":"finasteride","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

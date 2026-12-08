@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1488564","name":"dapagliflozin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

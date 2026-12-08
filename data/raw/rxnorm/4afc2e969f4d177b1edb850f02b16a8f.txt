@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"67108","name":"enoxaparin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

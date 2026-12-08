@@ -1,0 +1,2006 @@
+<!DOCTYPE html>
+<html lang="en" id="health_topic" class="nojs us" data-root="https://medlineplus.gov/">
+
+    <head>
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta http-equiv="window-target" content="_top" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        
+
+        
+
+        <link rel="canonical" href="https://medlineplus.gov/glaucoma.html" />
+
+        
+
+  
+        <link rel="alternate" hreflang="en" href="https://medlineplus.gov/glaucoma.html" />
+        <link rel="alternate" hreflang="es" href="https://medlineplus.gov/spanish/glaucoma.html" />
+  
+
+
+
+        <meta name="ac-dictionary" content="medlineplus-ac-dictionary" />
+
+        <meta name="description" content="Glaucoma is a group of eye diseases that can damage the optic nerve and cause vision loss and blindness. A comprehensive eye exam can tell if you have glaucoma." />
+
+        
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set"/>
+        <meta name="DC.Title" content="Glaucoma"/>
+        
+        
+        <meta name="DC.Subject.MeSH" content="Glaucoma"/>
+        
+        
+        <meta name="DC.Relation.IsPartOf" content="Eyes and Vision"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Older Adults"/>
+        
+        <meta name="DC.Identifier.URL" content="https://medlineplus.gov/glaucoma.html"/>
+        <meta name="DC.Publisher" content="National Library of Medicine"/>
+        <meta name="DC.Language" content="eng"/>
+        <meta name="DC.Type" content="Text"/>
+        <meta name="DC.Date.Modified" content="2025-01-13"/>
+        <meta name="NLMDC.Date.Modified.Major" content=""/>
+        <meta name="DC.Date.Created" content="1999-01-01"/>
+
+
+        <link rel="shortcut icon" href="https://medlineplus.gov/images/favicon.ico" type="image/x-icon" />
+        <link rel="apple-touch-icon" href="https://medlineplus.gov/images/touch-icon.png" />
+
+        
+        <meta property="fb:app_id" content="1042245625821448" />
+        
+
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Glaucoma | Blindness | MedlinePlus" />
+        <meta property="og:url" content="https://medlineplus.gov/glaucoma.html" />
+        
+        
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/Glaucoma_share.jpg" />
+          
+        
+        
+        <meta property="og:description" content="Glaucoma is a group of eye diseases that can damage the optic nerve and cause vision loss and blindness. A comprehensive eye exam can tell if you have glaucoma." />
+
+        
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@medlineplus" />
+        <meta name="twitter:creator" content="@medlineplus" />
+        <meta name="twitter:title" content="Glaucoma | Blindness | MedlinePlus" />
+        <meta name="twitter:description" content="Glaucoma is a group of eye diseases that can damage the optic nerve and cause vision loss and blindness. A comprehensive eye exam can tell if you have glaucoma." />
+        <meta name="twitter:image" content="https://medlineplus.gov/images/Glaucoma_share.jpg" />
+		
+		<meta name="twitter:image:alt" content="Glaucoma"/>
+		<meta property="og:image:alt" content="Glaucoma" />
+        
+
+        
+
+        
+        <link rel="alternate" type="application/rss+xml" title="Glaucoma | Blindness | MedlinePlus" href="https://medlineplus.gov/feeds/topics/glaucoma.xml" />
+        
+
+        <title>Glaucoma | Blindness | MedlinePlus</title>
+
+        <link rel="stylesheet" href="https://medlineplus.gov/css/common_new.css?1795237975282" />
+        <!--[if IE 8]> <link rel="stylesheet" href="https://medlineplus.gov/css/ie8/common.css"> <![endif]-->
+        <link rel="stylesheet" href="https://medlineplus.gov/uswds/css/uswds_styles.css" />
+        
+        <link rel="stylesheet" href="https://medlineplus.gov/css/topic.css">
+
+
+        
+        <script type="text/javascript">document.getElementsByTagName('html')[0].className = document.getElementsByTagName('html')[0].className.replace( /(?:^|\s)nojs(?!\S)/g , '').trim();</script>
+        <script src="https://medlineplus.gov/uswds/js/uswds-init.min.js" type="text/javascript"></script>
+
+
+        
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MMVM77');</script>
+    </head>
+
+    <body>
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMVM77"
+        height="0" width="0" style="display:none;visibility:hidden" title="googletagmanager"></iframe></noscript>
+
+        
+
+        <a name="top" id="top"></a>
+        <a class="hide-offscreen" href="#start">Skip navigation</a>
+
+  
+                                
+<section
+  class="usa-banner"
+  aria-label="Official website of the United States government"
+>
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img
+            aria-hidden="true"
+            class="usa-banner__header-flag"
+            src="https://medlineplus.gov/uswds/img/us_flag_small.png"
+            alt=""
+          />
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+          <p class="usa-banner__header-text">
+            An official website of the United States government
+          </p>
+          <p class="usa-banner__header-action">Here’s how you know</p>
+        </div>
+        <button
+          type="button"
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner-default-default"
+        >
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div
+      class="usa-banner__content usa-accordion__content"
+      id="gov-banner-default-default"
+    >
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-dot-gov.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Official websites use .gov</strong><br />A
+              <strong>.gov</strong> website belongs to an official government
+              organization in the United States.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-https.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Secure .gov websites use HTTPS</strong><br />A
+              <strong>lock</strong> (
+              <span class="icon-lock"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-description-default"
+                  focusable="false"
+                >
+                  <title id="banner-lock-title-default">Lock</title>
+                  <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                  <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+                </svg> </span
+              >) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div id="mplus-wrap">
+            <header>
+                <div id="mplus-header">
+
+                    <div id="mplus-orgs">
+                        <a href="https://www.nih.gov/" class="nih-org" target="_blank" title="National Institutes of Health">
+                            <img class="nihlogo" src="https://medlineplus.gov/images/nihlogo.png" alt="National Institutes of Health"/>
+                        </a><a href="https://www.nlm.nih.gov/" target="_blank"> National Library of Medicine</a>
+                    </div>
+
+                    
+                    <div id="mplus-logo">
+                        <a href="https://medlineplus.gov/">
+                            <img alt="MedlinePlus Trusted Health Information for You" title="MedlinePlus Trusted Health Information for You" src="https://medlineplus.gov/images/m_logo.png"/>
+                        </a>
+                    </div>
+                    
+
+                    <div id="mplus-nav">
+
+                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                        <button id="sm-menu-btn" class="navmenu-btn" title="Menu" role="button" aria-controls="mplus-menu-list" type="submit">Menu<span class="icon icon-nav-menu"></span></button>
+                        <ul id="mplus-menu-list" class="nav-list">
+                            <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li>
+                            <li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li>
+                            <li><a href="https://medlineplus.gov/genetics/">Genetics</a></li>
+                            <li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li>
+							<li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+                        </ul><button id="sm-search-btn" class="navmenu-btn" title="Search" role="button" aria-controls="mplus-search" type="submit"><span class="hide-offscreen"></span>Search<span class="icon icon-nav-search"></span></button>
+
+				<div class="top-1">
+
+                        <form id="mplus-search" method="get" action="https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta" title="Search MedlinePlus" target="_self">
+                            
+                            <input type="hidden" name="v:project" value="medlineplus"/>
+                            <input type="hidden" name="v:sources" value="medlineplus-bundle"/>
+                            
+                            <div class="form-box text-combo">
+                                <div class="form-area"><label class="hide-offscreen" for="searchtext_primary">Search MedlinePlus</label>
+                                    <input id="searchtext_primary" class="form-text" type="text" placeholder="Search MedlinePlus" alt="#Site Search input" title="Site Search input" maxlength="400" size="40" name="query" autocomplete="off" role="textbox" aria-autocomplete="list" aria-haspopup="true"/>
+                                </div>
+                                <div class="button-area">
+                                  <button class="form-btn" title="Search MedlinePlus" alt="Search MedlinePlus" type="submit">GO</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="secondarynav">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/about/"><span>About MedlinePlus</span></a></li>
+				                <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                                <li><a href="https://medlineplus.gov/sitemap.html"><span>Site Map</span></a></li>
+                                
+                                
+                                  <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/glaucoma.html" target="_blank"><span>Customer Support</span></a></li>
+                                
+                            </ul>
+                        </div>
+
+				</div>
+                        <div id="mplus-nav-bar">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li><li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li><li><a href="https://medlineplus.gov/genetics/">Genetics</a></li><li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li><li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            </ul>
+                        </div>
+
+                        
+                            <a id="mplus-lang-toggle" href="https://medlineplus.gov/spanish/glaucoma.html" title="Español">Español</a>
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div id="mplus-content">
+            
+<div id="breadcrumbs">
+	<div itemprop="breadcrumb" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<span class="hide-offscreen">You Are Here:</span>
+		<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+			<a href="https://medlineplus.gov/" itemprop="item"><span itemprop="name">Home</span></a>
+			&rarr;
+			<meta itemprop="position" content="1"/>
+		</div>
+		
+			
+				<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+					<a href="https://medlineplus.gov/healthtopics.html" itemprop="item"><span itemprop="name">Health Topics</span></a>
+					&rarr;
+					<meta itemprop="position" content="2"/>
+				</div>
+			
+		
+			
+				<div>
+				  <span>Glaucoma</span>
+				</div>
+			
+		
+	</div>
+</div>
+<span class="page-url print-only">URL of this page: https://medlineplus.gov/glaucoma.html</span>
+
+                <div id="topic">
+                
+    
+        <article>
+            <div class="page-info">
+
+                <div class="page-title syndicate">
+                    <a id="start" name="start"></a>
+                    <h1 itemprop="name">
+                        Glaucoma
+                    </h1>
+                    
+                </div>
+
+                <div class="page-actions"></div>
+            </div>
+            <div class="main">
+
+                
+                <section id="toc-section">
+                    <div id="table-of-contents">
+                        <span class="toc-label">On this page</span>
+                        
+                        <div class="toccolumn">
+                            <h3>Basics</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                  
+                                  <li>
+                                    <a title="Go to: Summary" href="#summary">Summary</a>
+                                  </li>
+                                  
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Start Here" href="#cat_51">Start Here</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Diagnosis and Tests" href="#cat_92">Diagnosis and Tests</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Learn More" href="#cat_76">Learn More</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Treatments and Therapies" href="#cat_78">Treatments and Therapies</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Learn More</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Living With" href="#cat_77">Living With</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Related Issues" href="#cat_47">Related Issues</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Genetics" href="#cat_46">Genetics</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>See, Play and Learn</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Images" href="#cat_80">Images</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Videos and Tutorials" href="#cat_94">Videos and Tutorials</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="threecols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Research</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Statistics and Research" href="#cat_79">Statistics and Research</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Clinical Trials" href="#cat_27">Clinical Trials</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Journal Articles" href="#cat_59">Journal Articles</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Resources</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Find an Expert" href="#cat_83">Find an Expert</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>For You</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Children" href="#cat_8">Children</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Patient Handouts" href="#cat_69">Patient Handouts</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+
+                
+                    
+                        
+                            
+                            <a name="summary"></a>
+                            <section id="topsum_section">
+                                <div class="summary-title syndicate">
+                                    <h2>Summary</h2>
+                                </div>
+                                <div id="topic-summary" class="syndicate"><h3>What is glaucoma?</h3>
+<p>Glaucoma is a group of diseases that can damage the <a href="https://medlineplus.gov/opticnervedisorders.html">optic nerve</a> of one, or both, of your eyes. This can result in <a href="https://medlineplus.gov/visionimpairmentandblindness.html">vision loss</a>. There are different types of glaucoma, but the most common type is open-angle glaucoma. Other less common types include angle-closure glaucoma, and congenital glaucoma.</p>
+<p>You may not have any symptoms of glaucoma. Regular <a href="https://medlineplus.gov/eyecare.html">eye exams</a> by an eye care provider can check for glaucoma and other <a href="https://medlineplus.gov/eyediseases.html">eye problems</a> to help protect your vision. Treatments that lower eye pressure help slow the disease. Without treatment, glaucoma can eventually lead to blindness.</p>
+
+<h3>What causes glaucoma?</h3>
+<p>Medical experts aren't sure what causes glaucoma, but the most common types usually happen when the fluid pressure inside your eye slowly rises, damaging the optic nerve. Other types of glaucoma may be caused by medical conditions, or a baby may be born with it.</p> 
+<p>Not everyone with high eye pressure develops glaucoma. Some people may even get glaucoma with normal eye pressure. The amount of pressure your optic nerve can handle is different for each person. Getting regular dilated eye exams helps your provider figure out what level of eye pressure is normal for you.</p>
+
+<h3>What are the symptoms of glaucoma?</h3>
+<p>Often there are no symptoms of glaucoma at first. Or symptoms may start so slowly that you may not notice them. Without treatment, you slowly lose your peripheral (side) vision. It may seem like you're looking through a tunnel. Over time, your straight-ahead vision may decrease until no vision remains.</p>
+<p>If you have sudden symptoms of intense eye pain, blurry vision, red eyes, or an upset stomach (nausea), you need to go to your eye care provider or an emergency room right away. These could be symptoms of angle-closure glaucoma. This less common type of glaucoma causes fluid to build up quickly in your eye.</p> 
+
+<h3>How is glaucoma diagnosed?</h3>
+<p>A comprehensive eye exam can tell if you have glaucoma. This would include:</p>
+<ul>
+<li>A <strong>dilated eye exam</strong>. This involves getting eye drops that dilate (widen) your pupils. This allows more light to enter your eye. Your eye care provider examines your eyes using a special magnifying lens. This provides a clear view of important tissues at the back of your eye to check for glaucoma or other eye problems. For a few hours after the exam your vision may be blurry and sensitive to light, so you will need someone to take you home.</li>
+<li><strong>Visual field testing</strong>. This check of your peripheral (side) vision allows your eye care provider to find out how well you can see objects off to the side of your vision without moving your eyes.</li> 
+<li><strong>Tonometry</strong>. This measures the pressure inside your eye.</li> 
+</ul>
+
+<p>If you're at higher risk for glaucoma, you should get comprehensive eye exams every one to two years. You're at higher risk if you:</p>
+<ul>
+<li>Are Black or African American and over age 40</li>
+<li>Are over age 60, especially if you're Hispanic or Latino</li>
+<li>Have a family history of glaucoma</li>
+</ul>
+
+<p>You're also at higher risk if you have <a href="https://medlineplus.gov/highbloodpressure.html">high blood pressure</a> or <a href="https://medlineplus.gov/diabeticeyeproblems.html">diabetes</a> and should get a dilated eye exam at least once a year. Talk with your provider about your risk and how often you should get your eyes checked.</p>
+
+<h3>What are the treatments for glaucoma?</h3>
+<p>Early treatment can help protect your eyes against vision loss. There is no cure, but glaucoma can usually be controlled. Without treatment it can eventually cause blindness. Treatments can include:</p>
+<ul>
+<li>Prescription eye drops are the most common treatment to lower the pressure in your eye and prevent damage to your optic nerve.</li> 
+<li>Other treatments may include oral medicines, laser treatment, and/or surgery.</li>
+</ul>
+
+<p>A combination of these treatments may be used to lower eye pressure and help drain the fluid out of your eye.</p>
+
+<h3>Can glaucoma be prevented?</h3>
+<p>There is no way to prevent glaucoma. Eye exams can help find glaucoma or other eye problems before they can affect your vision. If you have glaucoma, be sure to continue with treatment to prevent your vision from getting worse.</p> 
+
+<p class="attribution">NIH: National Eye Institute</p></div>
+                                
+                            </section>
+                            
+                        
+
+                    
+                        
+                            <a name="cat_51"></a>
+                            <section id="cat_51_section">
+                                <div class="section">
+                                    <div class="section-header expanded">
+                                        <div class="section-title syndicate">
+                                            <h2>Start Here
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section51" class="section-body expanded syndicate" aria-expanded="true">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma" target="TheNewWin" data-sid="1778" data-org="NEI">Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/enfermedades-y-afecciones-de-los-ojos/glaucoma" data-sid="29803">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/glaucoma/symptoms-causes/syc-20372839?p=1" target="TheNewWin" data-sid="48088" >Glaucoma: Symptoms and Causes</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma" target="TheNewWin" data-sid="140886" data-org="NEI">Types of Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/enfermedades-y-afecciones-de-los-ojos/glaucoma/tipos-de-glaucoma" data-sid="157491">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.aao.org/eye-health/diseases/what-is-glaucoma" target="TheNewWin" data-sid="64938" >Understanding Glaucoma: Symptoms, Causes, Diagnosis, Treatment</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Academy of Ophthalmology)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.aao.org/salud-ocular/enfermedades/que-es-la-glaucoma" data-sid="101906">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_92"></a>
+                            <section id="cat_92_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Diagnosis and Tests
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section92" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.aapos.org/glossary/dilating-eye-drops" target="TheNewWin" data-sid="113227" >Dilating Eye Drops</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Association for Pediatric Ophthalmology and Strabismus)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.aao.org/eye-health/tips-prevention/eye-exams-101" target="TheNewWin" data-sid="158486" >Eye Exam and Vision Testing Basics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Academy of Ophthalmology)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.aao.org/salud-ocular/consejos/examenes-de-los-ojos-101" data-sid="158487">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.brightfocus.org/glaucoma/diagnosis/" target="TheNewWin" data-sid="59319" >Glaucoma Diagnosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (BrightFocus Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/glaucoma-tests/"  data-sid="135107" data-org="NLM">Glaucoma Tests</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/pruebas-de-glaucoma/" data-sid="135117">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/optic-nerve-imaging" target="TheNewWin" data-sid="111096" >Optic Nerve Imaging</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_76"></a>
+                            <section id="cat_76_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Learn More
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section76" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.cdc.gov/vision-health/about-eye-disorders/glaucoma.html" target="TheNewWin" data-sid="131508" >About Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Centers for Disease Control and Prevention)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_78"></a>
+                            <section id="cat_78_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Treatments and Therapies
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section78" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.aao.org/eye-health/tips-prevention/medical-marijuana-glaucoma-treament" target="TheNewWin" data-sid="102949" >Does Marijuana Help Treat Glaucoma or Other Eye Conditions?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Academy of Ophthalmology)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.aao.org/salud-ocular/consejos/marihuana-medicinal-y-glaucoma" data-sid="107353">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/generic-medications-are-they-the-same" target="TheNewWin" data-sid="97547" >Generic Medications: Are They the Same?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/treatment/alternative-therapies" target="TheNewWin" data-sid="19627" >Glaucoma Alternative Therapies</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-medicines" target="TheNewWin" data-sid="162600" data-org="NEI">Glaucoma Medicines</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/enfermedades-y-afecciones-de-los-ojos/glaucoma/medicamentos-para-el-glaucoma" data-sid="162601">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.brightfocus.org/glaucoma/treatments/" target="TheNewWin" data-sid="62168" >Treatments for Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (BrightFocus Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_77"></a>
+                            <section id="cat_77_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Living With
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section77" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/glaucoma-eye-drops-suggestions-on-use" target="TheNewWin" data-sid="62165" >Glaucoma Eye Drops: Suggestions on Use</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/understanding-glaucoma/life-with-glaucoma" target="TheNewWin" data-sid="62171" >Living with Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_47"></a>
+                            <section id="cat_47_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Related Issues
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section47" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/african-americans-and-glaucoma" target="TheNewWin" data-sid="107405" >African Americans and Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/diabetes-and-your-eyesight" target="TheNewWin" data-sid="98488" >Diabetes and Your Eyesight</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://glaucoma.org/es/articles/la-diabetes-y-la-vista" data-sid="162609">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://glaucoma.org/articles/dry-eyes-and-glaucoma-double-trouble" target="TheNewWin" data-sid="97546" >Dry Eyes and Glaucoma: Double Trouble</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Glaucoma Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://glaucoma.org/es/articles/ojos-secos-y-glaucoma-doble-problema" data-sid="162610">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/talking-your-eye-doctor" target="TheNewWin" data-sid="10595" data-org="NEI">Talking with Your Eye Doctor</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/vision-saludable/encontrar-un-oculista/como-hablar-con-su-oculista" data-sid="40984">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_46"></a>
+                            <section id="cat_46_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Genetics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section46" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/genetics/condition/early-onset-glaucoma/"  data-sid="124513" data-org="NLM">Early-onset glaucoma: MedlinePlus Genetics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/genetics/condition/nail-patella-syndrome/"  data-sid="124914" data-org="NLM">Nail-patella syndrome: MedlinePlus Genetics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_80"></a>
+                            <section id="cat_80_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Images
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section80" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.brightfocus.org/resource/how-glaucoma-may-affect-vision/" target="TheNewWin" data-sid="19085" >How Glaucoma May Affect Vision</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (BrightFocus Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.brightfocus.org/resource/how-the-build-up-of-aqueous-humor-can-damage-the-optic-nerve/" target="TheNewWin" data-sid="97568" >How the Build Up of Aqueous Humor Can Damage the Optic Nerve</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (BrightFocus Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work" target="TheNewWin" data-sid="5884" data-org="NEI">How the Eyes Work</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/informacion-sobre-la-salud-ocular/vision-saludable/como-funcionan-los-ojos" data-sid="32244">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_94"></a>
+                            <section id="cat_94_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Videos and Tutorials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section94" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/anatomyvideos/000060.htm"  data-sid="90271" >Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/anatomyvideos/000060.htm" data-sid="90387">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.youtube.com/playlist?list=PLNol8zIT_P1AfxEvxlFkYTAsX4nvP6fEv" target="TheNewWin" data-sid="118664" data-org="NEI">Glaucoma Videos</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_79"></a>
+                            <section id="cat_79_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Statistics and Research
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section79" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/about/education-and-outreach/eye-health-data-and-statistics" target="TheNewWin" data-sid="155990" data-org="NEI">Eye Health Data and Statistics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Eye Institute)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nei.nih.gov/espanol/acerca-del-NEI/educacion-y-difusion/datos-y-estadisticas-relacionadas-con-la-salud-ocular" data-sid="162172">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_27"></a>
+                            <section id="cat_27_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Clinical Trials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section27" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://clinicaltrials.gov/search?cond=%22Glaucoma%22&amp;aggFilters=status:not%20rec" target="TheNewWin" data-sid="27054" data-org="NIH">ClinicalTrials.gov: Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_59"></a>
+                            <section id="cat_59_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Journal Articles
+                                             
+                                            <span class="subheading">References and abstracts from MEDLINE/PubMed (National Library of Medicine)</span>
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section59" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42664115" target="TheNewWin" data-sid="2636" >Article: Six-Month Outcomes of Ahmed Glaucoma Valve Implantation Using a Patch Graft-Free...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42648031" target="TheNewWin" data-sid="2636" >Article: Management of glaucoma in high myopia: Guidelines from the French Glaucoma...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42333041" target="TheNewWin" data-sid="2636" >Article: A prospective randomised comparison of two different stenting sutures when using...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%22Glaucoma%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+2+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+" target="TheNewWin" data-sid="2636" >Glaucoma -- see more articles</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_83"></a>
+                            <section id="cat_83_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Find an Expert
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section83" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.afb.org/" target="TheNewWin" data-sid="22751" >American Foundation for the Blind</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://secure.aao.org/aao/find-ophthalmologist" target="TheNewWin" data-sid="32170" >Find an Ophthalmologist</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Academy of Ophthalmology)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://secure.aao.org/aao/encontrar-oftalmologo" data-sid="94128">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nei.nih.gov/" target="TheNewWin" data-sid="1164" data-org="NEI">National Eye Institute</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_8"></a>
+                            <section id="cat_8_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Children
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section8" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://kidshealth.org/en/parents/glaucoma.html" target="TheNewWin" data-sid="139334" >Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Nemours Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://kidshealth.org/es/parents/glaucoma.html" data-sid="145026">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://aapos.org/glossary/glaucoma-in-children" target="TheNewWin" data-sid="154045" >Glaucoma in Children</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American Association for Pediatric Ophthalmology and Strabismus)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_69"></a>
+                            <section id="cat_69_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Patient Handouts
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section69" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/001620.htm"  data-sid="82335" >Glaucoma</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/001620.htm" data-sid="86630">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003881.htm"  data-sid="83852" >Ophthalmoscopy</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003881.htm" data-sid="85501">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003434.htm"  data-sid="83312" >Standard eye exam</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003434.htm" data-sid="87330">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003447.htm"  data-sid="83316" >Tonometry</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003447.htm" data-sid="87445">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+
+            </div>
+
+            <div class="side">
+                <aside>
+
+                    
+                    <section id="ht-img-section">
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                 <h2>Topic Image</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                <img src="https://medlineplus.gov/images/Glaucoma3.jpg" title="Glaucoma" alt="Glaucoma" />
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="encyclopedia-box">
+                        <div class="side-section">
+                            <div class="section-header red">
+                                <h2>MEDICAL ENCYCLOPEDIA</h2>
+                            </div>
+                            <div id="more_encyclopedia" class="section-body">
+                                <ul>
+                                    
+                                    <li><a data-sid="90271" href="https://medlineplus.gov/ency/anatomyvideos/000060.htm">Glaucoma</a></li>
+                                    
+                                    
+                                    <li><a data-sid="82335" href="https://medlineplus.gov/ency/article/001620.htm">Glaucoma</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83852" href="https://medlineplus.gov/ency/article/003881.htm">Ophthalmoscopy</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83312" href="https://medlineplus.gov/ency/article/003434.htm">Standard eye exam</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83316" href="https://medlineplus.gov/ency/article/003447.htm">Tonometry</a></li>
+                                    
+                                    
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="related-topics">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>Related Health Topics</h2>
+                            </div>
+                            <div class="section-body">
+                                <ul id="related">
+                                
+                                  <li><a href="https://medlineplus.gov/eyediseases.html">Eye Diseases</a></li>
+                                
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+                    <section  id="primary-institute-section">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>National Institutes of Health</h2>
+                            </div>
+                            <div class="section-body">
+                              
+                                The primary NIH organization for research on
+                                <span class="italic">Glaucoma</span> is the
+                                <a href="https://nei.nih.gov/" target="TheNewWin">National Eye Institute</a>
+                              
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+
+                    <section>
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                <h2>Disclaimers</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                
+                                MedlinePlus links to health information from the National Institutes of Health and other federal government agencies. MedlinePlus also links to health information from non-government Web sites. See our <a href="https://medlineplus.gov/disclaimers.html">disclaimer</a> about external links and our <a href="https://medlineplus.gov/criteria.html">quality guidelines</a>.
+                                
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+
+            <div class="page-action-bottom">
+              <div class="page-actions"></div>
+            </div>
+        </article>
+
+                </div>
+			
+			<p>The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.</p>
+			
+			
+			<div id="citation-how-to">
+			<button><span>Learn how to cite this page</span></button>
+			</div>
+			
+            </div>
+
+            <footer>
+                <div id="mplus-footer">
+                    <div class="footer1">
+
+                        <ul class="secondarynav">
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+			    <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                            <li><a href="https://medlineplus.gov/sitemap.html">Site Map</a></li>
+                            
+                            
+                              <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/glaucoma.html" target="_blank"><span>Customer Support</span></a></li>
+                            
+                        </ul>
+
+
+          <ul class="follow-footer">
+                <li>
+                    <a href="https://medlineplus.gov/rss.html" class="follow-item">Subscribe to RSS<img src="https://medlineplus.gov/images/feed.png" class="social-media-toolkit-icon" alt="RSS" title="RSS"></a>
+                </li>
+                
+				<li>
+					<a href="https://www.nlm.nih.gov/socialmedia/index.html" class="follow-item" target='_blank'>Connect with NLM </a>
+				</li>
+                
+          </ul>
+                    </div>
+
+                    <div class="footer2">
+                        <ul>
+							
+							
+							<li><a href=" https://www.nlm.nih.gov/web_policies.html" target='_blank'>NLM Web Policies</a></li>
+							
+                            <li><a href="https://medlineplus.gov/about/using/usingcontent/" >Copyright</a></li>
+							
+                            <li><a href="https://medlineplus.gov/accessibility.html">Accessibility</a></li>
+                            <li><a href="https://medlineplus.gov/about/using/criteria/">Guidelines for Links</a></li>
+                            <li><a href="https://medlineplus.gov/plugins.html">Viewers & Players</a></li>
+							<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" target="_blank">HHS Vulnerability Disclosure</a></li>
+                            
+                            <li><a href="https://medlineplus.gov/medlineplus-connect/">MedlinePlus Connect for EHRs</a></li>
+                            <li><a href="https://medlineplus.gov/about/developers/">For Developers</a></li>
+                            
+                        </ul>
+
+                        <div class="address">
+                            <a href="https://www.nlm.nih.gov" target="_blank">National Library of Medicine</a>
+                            <span>8600 Rockville Pike, Bethesda, MD 20894</span>
+                            <a href="https://www.hhs.gov" target="_blank">U.S. Department of Health and Human Services</a>
+                            <a href="https://www.nih.gov" target="_blank">National Institutes of Health</a>
+                            
+                        </div>
+
+                    
+                        <div class="date">						
+														
+                            
+							
+                            <span id="lastupdate">Last updated January 13, 2025</span>
+							
+                            
+							
+                        </div>
+                    
+
+                        <div class="return-top"><a href="#top" title="Return to top"><img class="return-top-icon" alt="Return to top" src="https://medlineplus.gov/images/return-top.png"></a></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        
+        <script src="https://medlineplus.gov/jslib/jquery-3.6.0.min.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-frontend-controls-new.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-share.js?id=1112022" type="text/javascript"></script>
+        <!--[if lte IE 9]><script src="//www.nlm.nih.gov/medlineplus/jslib/jquery.placeholder.js" type="text/javascript"></script><![endif]-->
+        <script src="https://medlineplus.gov/jslib/control.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/uswds/js/uswds.min.js" type="text/javascript"></script>
+        
+
+        
+<script type='application/ld+json'>
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Glaucoma",
+    "description": "Glaucoma is a group of eye diseases that can damage the optic nerve and cause vision loss and blindness. A comprehensive eye exam can tell if you have glaucoma.",
+    "mainContentOfPage": "What is glaucoma?\u000AGlaucoma is a group of diseases that can damage the optic nerve of one, or both, of your eyes. This can result in vision loss. There are different types of glaucoma, but the most common type is open\u002Dangle glaucoma. Other less common types include angle\u002Dclosure glaucoma, and congenital glaucoma.\u000AYou may not have any symptoms of glaucoma. Regular eye exams by an eye care provider can check for glaucoma and other eye problems to help protect your vision. Treatments that lower eye pressure help slow the disease. Without treatment, glaucoma can eventually lead to blindness.\u000A\u000AWhat causes glaucoma?\u000AMedical experts aren\u0027t sure what causes glaucoma, but the most common types usually happen when the fluid pressure inside your eye slowly rises, damaging the optic nerve. Other types of glaucoma may be caused by medical conditions, or a baby may be born with it. \u000ANot everyone with high eye pressure develops glaucoma. Some people may even get glaucoma with normal eye pressure. The amount of pressure your optic nerve can handle is different for each person. Getting regular dilated eye exams helps your provider figure out what level of eye pressure is normal for you.\u000A\u000AWhat are the symptoms of glaucoma?\u000AOften there are no symptoms of glaucoma at first. Or symptoms may start so slowly that you may not notice them. Without treatment, you slowly lose your peripheral (side) vision. It may seem like you\u0027re looking through a tunnel. Over time, your straight\u002Dahead vision may decrease until no vision remains.\u000AIf you have sudden symptoms of intense eye pain, blurry vision, red eyes, or an upset stomach (nausea), you need to go to your eye care provider or an emergency room right away. These could be symptoms of angle\u002Dclosure glaucoma. This less common type of glaucoma causes fluid to build up quickly in your eye. \u000A\u000AHow is glaucoma diagnosed?\u000AA comprehensive eye exam can tell if you have glaucoma. This would include:\u000A\u000AA dilated eye exam. This involves getting eye drops that dilate (widen) your pupils. This allows more light to enter your eye. Your eye care provider examines your eyes using a special magnifying lens. This provides a clear view of important tissues at the back of your eye to check for glaucoma or other eye problems. For a few hours after the exam your vision may be blurry and sensitive to light, so you will need someone to take you home.\u000AVisual field testing. This check of your peripheral (side) vision allows your eye care provider to find out how well you can see objects off to the side of your vision without moving your eyes. \u000ATonometry. This measures the pressure inside your eye. \u000A\u000A\u000AIf you\u0027re at higher risk for glaucoma, you should get comprehensive eye exams every one to two years. You\u0027re at higher risk if you:\u000A\u000AAre Black or African American and over age 40\u000AAre over age 60, especially if you\u0027re Hispanic or Latino\u000AHave a family history of glaucoma\u000A\u000A\u000AYou\u0027re also at higher risk if you have high blood pressure or diabetes and should get a dilated eye exam at least once a year. Talk with your provider about your risk and how often you should get your eyes checked.\u000A\u000AWhat are the treatments for glaucoma?\u000AEarly treatment can help protect your eyes against vision loss. There is no cure, but glaucoma can usually be controlled. Without treatment it can eventually cause blindness. Treatments can include:\u000A\u000APrescription eye drops are the most common treatment to lower the pressure in your eye and prevent damage to your optic nerve. \u000AOther treatments may include oral medicines, laser treatment, and/or surgery.\u000A\u000A\u000AA combination of these treatments may be used to lower eye pressure and help drain the fluid out of your eye.\u000A\u000ACan glaucoma be prevented?\u000AThere is no way to prevent glaucoma. Eye exams can help find glaucoma or other eye problems before they can affect your vision. If you have glaucoma, be sure to continue with treatment to prevent your vision from getting worse. \u000A\u000ANIH: National Eye Institute",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "contentUrl": "https://medlineplus.gov/images/Glaucoma3.jpg"
+    },
+    "url": "https://medlineplus.gov/glaucoma.html"
+  }
+]
+</script>
+
+    </body>
+</html>

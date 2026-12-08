@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1721560","name":"osimertinib","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

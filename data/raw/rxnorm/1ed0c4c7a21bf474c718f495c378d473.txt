@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"46041","name":"alendronate","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

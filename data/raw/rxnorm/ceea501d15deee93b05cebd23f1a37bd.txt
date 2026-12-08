@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"190283","name":"Flomax","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"996098","name":"Jalyn","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

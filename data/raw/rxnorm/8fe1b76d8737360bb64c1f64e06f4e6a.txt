@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1597876","name":"nivolumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

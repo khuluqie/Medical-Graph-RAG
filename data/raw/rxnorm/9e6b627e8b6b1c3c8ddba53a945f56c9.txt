@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"8183","name":"phenytoin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

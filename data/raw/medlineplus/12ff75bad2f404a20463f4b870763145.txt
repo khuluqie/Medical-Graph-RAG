@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+<html lang="en" id="health_topic" class="nojs us" data-root="https://medlineplus.gov/">
+
+    <head>
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta http-equiv="window-target" content="_top" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        
+
+        
+
+        <link rel="canonical" href="https://medlineplus.gov/alzheimersdisease.html" />
+
+        
+
+  
+        <link rel="alternate" hreflang="en" href="https://medlineplus.gov/alzheimersdisease.html" />
+        <link rel="alternate" hreflang="es" href="https://medlineplus.gov/spanish/alzheimersdisease.html" />
+  
+
+
+
+        <meta name="ac-dictionary" content="medlineplus-ac-dictionary" />
+
+        <meta name="description" content="Alzheimer&#x27;s disease is a brain disorder that slowly destroys memory and thinking skills. It&#x27;s the most common cause of dementia among older adults." />
+
+        
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set"/>
+        <meta name="DC.Title" content="Alzheimer&#x27;s Disease"/>
+        
+        <meta name="DC.Title.Alternate" content="AD"/>
+        
+        
+        <meta name="DC.Subject.MeSH" content="Alzheimer Disease"/>
+        
+        <meta name="DC.Subject.MeSH" content="Alzheimer Vaccines"/>
+        
+        
+        <meta name="DC.Relation.IsPartOf" content="Brain and Nerves"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Mental Health and Behavior"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Older Adults"/>
+        
+        <meta name="DC.Identifier.URL" content="https://medlineplus.gov/alzheimersdisease.html"/>
+        <meta name="DC.Publisher" content="National Library of Medicine"/>
+        <meta name="DC.Language" content="eng"/>
+        <meta name="DC.Type" content="Text"/>
+        <meta name="DC.Date.Modified" content="2025-03-12"/>
+        <meta name="NLMDC.Date.Modified.Major" content=""/>
+        <meta name="DC.Date.Created" content="1998-10-22"/>
+
+
+        <link rel="shortcut icon" href="https://medlineplus.gov/images/favicon.ico" type="image/x-icon" />
+        <link rel="apple-touch-icon" href="https://medlineplus.gov/images/touch-icon.png" />
+
+        
+        <meta property="fb:app_id" content="1042245625821448" />
+        
+
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Alzheimer&#x27;s Disease | AD | MedlinePlus" />
+        <meta property="og:url" content="https://medlineplus.gov/alzheimersdisease.html" />
+        
+        
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/alzheimers_share.jpg" />
+          
+        
+        
+        <meta property="og:description" content="Alzheimer&#x27;s disease is a brain disorder that slowly destroys memory and thinking skills. It&#x27;s the most common cause of dementia among older adults." />
+
+        
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@medlineplus" />
+        <meta name="twitter:creator" content="@medlineplus" />
+        <meta name="twitter:title" content="Alzheimer&#x27;s Disease | AD | MedlinePlus" />
+        <meta name="twitter:description" content="Alzheimer&#x27;s disease is a brain disorder that slowly destroys memory and thinking skills. It&#x27;s the most common cause of dementia among older adults." />
+        <meta name="twitter:image" content="https://medlineplus.gov/images/alzheimers_share.jpg" />
+		
+		<meta name="twitter:image:alt" content="Alzheimer&#x27;s Disease"/>
+		<meta property="og:image:alt" content="Alzheimer&#x27;s Disease" />
+        
+
+        
+
+        
+        <link rel="alternate" type="application/rss+xml" title="Alzheimer&#x27;s Disease | AD | MedlinePlus" href="https://medlineplus.gov/feeds/topics/alzheimersdisease.xml" />
+        
+
+        <title>Alzheimer&#x27;s Disease | AD | MedlinePlus</title>
+
+        <link rel="stylesheet" href="https://medlineplus.gov/css/common_new.css?1795237958323" />
+        <!--[if IE 8]> <link rel="stylesheet" href="https://medlineplus.gov/css/ie8/common.css"> <![endif]-->
+        <link rel="stylesheet" href="https://medlineplus.gov/uswds/css/uswds_styles.css" />
+        
+        <link rel="stylesheet" href="https://medlineplus.gov/css/topic.css">
+
+
+        
+        <script type="text/javascript">document.getElementsByTagName('html')[0].className = document.getElementsByTagName('html')[0].className.replace( /(?:^|\s)nojs(?!\S)/g , '').trim();</script>
+        <script src="https://medlineplus.gov/uswds/js/uswds-init.min.js" type="text/javascript"></script>
+
+
+        
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MMVM77');</script>
+    </head>
+
+    <body>
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMVM77"
+        height="0" width="0" style="display:none;visibility:hidden" title="googletagmanager"></iframe></noscript>
+
+        
+
+        <a name="top" id="top"></a>
+        <a class="hide-offscreen" href="#start">Skip navigation</a>
+
+  
+                                
+<section
+  class="usa-banner"
+  aria-label="Official website of the United States government"
+>
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img
+            aria-hidden="true"
+            class="usa-banner__header-flag"
+            src="https://medlineplus.gov/uswds/img/us_flag_small.png"
+            alt=""
+          />
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+          <p class="usa-banner__header-text">
+            An official website of the United States government
+          </p>
+          <p class="usa-banner__header-action">Here’s how you know</p>
+        </div>
+        <button
+          type="button"
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner-default-default"
+        >
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div
+      class="usa-banner__content usa-accordion__content"
+      id="gov-banner-default-default"
+    >
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-dot-gov.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Official websites use .gov</strong><br />A
+              <strong>.gov</strong> website belongs to an official government
+              organization in the United States.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-https.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Secure .gov websites use HTTPS</strong><br />A
+              <strong>lock</strong> (
+              <span class="icon-lock"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-description-default"
+                  focusable="false"
+                >
+                  <title id="banner-lock-title-default">Lock</title>
+                  <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                  <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+                </svg> </span
+              >) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div id="mplus-wrap">
+            <header>
+                <div id="mplus-header">
+
+                    <div id="mplus-orgs">
+                        <a href="https://www.nih.gov/" class="nih-org" target="_blank" title="National Institutes of Health">
+                            <img class="nihlogo" src="https://medlineplus.gov/images/nihlogo.png" alt="National Institutes of Health"/>
+                        </a><a href="https://www.nlm.nih.gov/" target="_blank"> National Library of Medicine</a>
+                    </div>
+
+                    
+                    <div id="mplus-logo">
+                        <a href="https://medlineplus.gov/">
+                            <img alt="MedlinePlus Trusted Health Information for You" title="MedlinePlus Trusted Health Information for You" src="https://medlineplus.gov/images/m_logo.png"/>
+                        </a>
+                    </div>
+                    
+
+                    <div id="mplus-nav">
+
+                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                        <button id="sm-menu-btn" class="navmenu-btn" title="Menu" role="button" aria-controls="mplus-menu-list" type="submit">Menu<span class="icon icon-nav-menu"></span></button>
+                        <ul id="mplus-menu-list" class="nav-list">
+                            <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li>
+                            <li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li>
+                            <li><a href="https://medlineplus.gov/genetics/">Genetics</a></li>
+                            <li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li>
+							<li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+                        </ul><button id="sm-search-btn" class="navmenu-btn" title="Search" role="button" aria-controls="mplus-search" type="submit"><span class="hide-offscreen"></span>Search<span class="icon icon-nav-search"></span></button>
+
+				<div class="top-1">
+
+                        <form id="mplus-search" method="get" action="https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta" title="Search MedlinePlus" target="_self">
+                            
+                            <input type="hidden" name="v:project" value="medlineplus"/>
+                            <input type="hidden" name="v:sources" value="medlineplus-bundle"/>
+                            
+                            <div class="form-box text-combo">
+                                <div class="form-area"><label class="hide-offscreen" for="searchtext_primary">Search MedlinePlus</label>
+                                    <input id="searchtext_primary" class="form-text" type="text" placeholder="Search MedlinePlus" alt="#Site Search input" title="Site Search input" maxlength="400" size="40" name="query" autocomplete="off" role="textbox" aria-autocomplete="list" aria-haspopup="true"/>
+                                </div>
+                                <div class="button-area">
+                                  <button class="form-btn" title="Search MedlinePlus" alt="Search MedlinePlus" type="submit">GO</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="secondarynav">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/about/"><span>About MedlinePlus</span></a></li>
+				                <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                                <li><a href="https://medlineplus.gov/sitemap.html"><span>Site Map</span></a></li>
+                                
+                                
+                                  <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/alzheimersdisease.html" target="_blank"><span>Customer Support</span></a></li>
+                                
+                            </ul>
+                        </div>
+
+				</div>
+                        <div id="mplus-nav-bar">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li><li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li><li><a href="https://medlineplus.gov/genetics/">Genetics</a></li><li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li><li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            </ul>
+                        </div>
+
+                        
+                            <a id="mplus-lang-toggle" href="https://medlineplus.gov/spanish/alzheimersdisease.html" title="Español">Español</a>
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div id="mplus-content">
+            
+<div id="breadcrumbs">
+	<div itemprop="breadcrumb" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<span class="hide-offscreen">You Are Here:</span>
+		<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+			<a href="https://medlineplus.gov/" itemprop="item"><span itemprop="name">Home</span></a>
+			&rarr;
+			<meta itemprop="position" content="1"/>
+		</div>
+		
+			
+				<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+					<a href="https://medlineplus.gov/healthtopics.html" itemprop="item"><span itemprop="name">Health Topics</span></a>
+					&rarr;
+					<meta itemprop="position" content="2"/>
+				</div>
+			
+		
+			
+				<div>
+				  <span>Alzheimer&#x27;s Disease</span>
+				</div>
+			
+		
+	</div>
+</div>
+<span class="page-url print-only">URL of this page: https://medlineplus.gov/alzheimersdisease.html</span>
+
+                <div id="topic">
+                
+    
+        <article>
+            <div class="page-info">
+
+                <div class="page-title syndicate">
+                    <a id="start" name="start"></a>
+                    <h1 itemprop="name" class="with-also">
+                        Alzheimer&#x27;s Disease
+                    </h1>
+                    
+                    <span class="alsocalled">Also called: AD</span>
+                    
+                </div>
+
+                <div class="page-actions"></div>
+            </div>
+            <div class="main">
+
+                
+                <section id="toc-section">
+                    <div id="table-of-contents">
+                        <span class="toc-label">On this page</span>
+                        
+                        <div class="toccolumn">
+                            <h3>Basics</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                  
+                                  <li>
+                                    <a title="Go to: Summary" href="#summary">Summary</a>
+                                  </li>
+                                  
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Start Here" href="#cat_51">Start Here</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Symptoms" href="#cat_95">Symptoms</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Diagnosis and Tests" href="#cat_92">Diagnosis and Tests</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Prevention and Risk Factors" href="#cat_93">Prevention and Risk Factors</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Treatments and Therapies" href="#cat_78">Treatments and Therapies</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Learn More</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Living With" href="#cat_77">Living With</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Related Issues" href="#cat_47">Related Issues</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Specifics" href="#cat_42">Specifics</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Genetics" href="#cat_46">Genetics</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>See, Play and Learn</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Videos and Tutorials" href="#cat_94">Videos and Tutorials</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="threecols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Research</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Statistics and Research" href="#cat_79">Statistics and Research</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Clinical Trials" href="#cat_27">Clinical Trials</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Journal Articles" href="#cat_59">Journal Articles</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Resources</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Reference Desk" href="#cat_82">Reference Desk</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Find an Expert" href="#cat_83">Find an Expert</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>For You</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Patient Handouts" href="#cat_69">Patient Handouts</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+
+                
+                    
+                        
+                            
+                            <a name="summary"></a>
+                            <section id="topsum_section">
+                                <div class="summary-title syndicate">
+                                    <h2>Summary</h2>
+                                </div>
+                                <div id="topic-summary" class="syndicate"><h3>What is Alzheimer's disease?</h3>
+<p>Alzheimer's disease (AD) is the most common form of <a href="https://medlineplus.gov/dementia.html">dementia</a> among older people. Dementia is a brain disorder that seriously affects thinking and memory skills. If you have AD, it can impair your ability to reason or learn new skills until it becomes difficult to complete daily activities.</p>
+<p>AD begins slowly over many years. It first involves the parts of the brain that control thought, memory, and language. It may be mistaken for normal memory changes with aging. However, AD is not a normal part of aging. The brain changes from the disease lead to symptoms that get worse over time.</p> 
+
+<h3>What are the symptoms of Alzheimer's disease?</h3>
+<p>People with AD may have trouble remembering recent events or the names of people they know. Behavior may vary from person to person and day to day. AD progresses in stages. <strong>Late-onset AD</strong> occurs in adults aged 65 and older, which is when most people develop the disease. <strong>Early-onset AD</strong> happens before age 65, which is not common.</p>
+
+<p>Some symptoms of AD can include:</p>
+<ul>
+<li>Getting lost in familiar places</li>
+<li>Repeating the same question</li> 
+<li>Not recognizing family members</li>
+<li>Having trouble speaking, reading, or writing</li>
+<li>Not taking care of yourself, such as not bathing or eating poorly</li>  
+</ul>
+
+<p>In AD, over time, symptoms get worse. Later on, people with AD may become anxious or aggressive or wander away from home. Eventually, they need total care. This can cause great stress for family members who must <a href="https://medlineplus.gov/alzheimerscaregivers.html">care</a> for them.</p> 
+
+<h3>Who is more likely to develop Alzheimer's disease?</h3>
+<p>Researchers don't fully understand what causes AD. Age is the biggest risk factor. Your risk is also higher if a family member has had the disease. Although people who develop Alzheimer's don't always have a history of the disease in their families.</p> 
+
+<p>Researchers believe the causes of AD may be a combination of age-related changes in the brain, along with genetic, health, and lifestyle factors. Some medical conditions that are associated with a higher risk of AD include:</p>
+<ul>
+<li><a href="https://medlineplus.gov/hearingdisordersanddeafness.html">Hearing loss</a></li>
+<li><a href="https://medlineplus.gov/depression.html">Depression</a></li>
+<li><a href="https://medlineplus.gov/mildcognitiveimpairment.html">Mild cognitive impairment</a></li>
+<li><a href="https://medlineplus.gov/concussion.html">Concussion</a> or other <a href="https://medlineplus.gov/traumaticbraininjury.html">traumatic brain injury</a> (TBI)</li>
+</ul>
+ 
+<p>A related problem, mild cognitive impairment (MCI), causes more memory problems than normal for people of the same age.  Many, but not all, people with MCI will develop AD.</p>  
+
+<h3>How is Alzheimer's disease diagnosed?</h3>
+<p>Some health conditions can cause memory loss or symptoms like AD. Talk with your health care provider if you're having noticeable changes in your memory. To determine if your symptoms are related to AD and not normal aging or another health condition, your provider may:</p>
+<ul>
+<li>Review your medical history and any medicines you're taking</li>
+<li>Conduct tests to check your memory, thinking, and problem-solving skills</li>
+<li>Ask about changes in behavior or personality</li>
+<li>Do tests to rule out any medical or mental health conditions</li> 
+<li>Refer you to a provider that specializes in caring for older adults</li> 
+<li>Recommend a neurologist, a doctor who specializes in treating diseases of the brain and nervous system</li>
+</ul>
+
+<h3>What are the treatments for Alzheimer's disease?</h3>
+<p>No treatment can stop the disease. However, some medicines may help keep symptoms from getting worse for a limited time.</p>
+
+<h3>Can Alzheimer's disease be prevented?</h3>
+<p>You can't change some risk factors, like your age. But changing certain lifestyle factors may promote your brain health and help you live a healthier lifestyle overall. This can include to:</p>
+<ul>
+<li>Manage chronic health issues such as <a href="https://medlineplus.gov/highbloodpressure.html">high blood pressure</a> or hearing loss</li>
+<li><a href="https://medlineplus.gov/exerciseandphysicalfitness.html">Get regular physical activity</a></li>
+<li><a href="https://medlineplus.gov/nutrition.html">Eat a healthy diet</a></li>
+<li><a href="https://medlineplus.gov/quittingsmoking.html">Quit smoking</a> (or don't start)</li>
+<li><a href="https://medlineplus.gov/healthysleep.html">Get enough sleep</a></li> 
+<li>Develop strong <a href="https://medlineplus.gov/howtoimprovementalhealth.html">social connections</a></li> 
+</ul>
+<p class="attribution">NIH: National Institute on Aging</p></div>
+                                
+                            </section>
+                            
+                        
+
+                    
+                        
+                            <a name="cat_51"></a>
+                            <section id="cat_51_section">
+                                <div class="section">
+                                    <div class="section-header expanded">
+                                        <div class="section-title syndicate">
+                                            <h2>Start Here
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section51" class="section-body expanded syndicate" aria-expanded="true">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-dementia" target="TheNewWin" data-sid="21815" data-org="NIA">Alzheimer&#x27;s and Dementia</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/disorders/alzheimers-disease" target="TheNewWin" data-sid="1638" data-org="NINDS">Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet" target="TheNewWin" data-sid="101236" data-org="NIA">Alzheimer&#x27;s Disease Fact Sheet</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/enfermedad-alzheimer/enfermedad-alzheimer" data-sid="145526">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease" target="TheNewWin" data-sid="153328" >What Is Alzheimer&#x27;s Disease?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alzheimers.gov/es/alzheimer-demencias/enfermedad-alzheimer" data-sid="153345">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-dementia/what-alzheimers-disease" target="TheNewWin" data-sid="59234" data-org="NIA">What Is Alzheimer&#x27;s Disease?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_95"></a>
+                            <section id="cat_95_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Symptoms
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section95" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/10_signs" target="TheNewWin" data-sid="29563" >10 Early Signs and Symptoms of Alzheimer&#x27;s</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alz.org/alzheimer-demencia/las-10-senales" data-sid="55918">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease" target="TheNewWin" data-sid="58504" data-org="NIA">What Are the Signs of Alzheimer&#x27;s Disease?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_92"></a>
+                            <section id="cat_92_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Diagnosis and Tests
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section92" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed" target="TheNewWin" data-sid="133109" data-org="NIA">How is Alzheimer&#x27;s Disease Diagnosed?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_93"></a>
+                            <section id="cat_93_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Prevention and Risk Factors
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section93" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/help-support/brain_health" target="TheNewWin" data-sid="77764" >Brain Health</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/thinking-about-your-risk-alzheimers-disease-five" target="TheNewWin" data-sid="55177" data-org="NIA">Thinking About Your Risk for Alzheimer&#x27;s Disease? Five Questions To Consider</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/alzheimer-causas-factores-riesgo/piensa-puede-correr-riesgo-desarrollar-enfermedad" data-sid="135130">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease" target="TheNewWin" data-sid="141567" data-org="NIA">What Do We Know about Diet and Prevention of Alzheimer&#x27;s Disease?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_78"></a>
+                            <section id="cat_78_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Treatments and Therapies
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section78" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nccih.nih.gov/health/tips/things-to-know-about-dietary-supplements-for-cognitive-function-dementia-and-alzheimers-disease" target="TheNewWin" data-sid="112128" data-org="NCCIH">7 Things To Know About Dietary Supplements for Cognitive Function, Dementia, and Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Center for Complementary and Integrative Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nccih.nih.gov/health/alzheimers-disease-at-a-glance" target="TheNewWin" data-sid="112130" data-org="NCCIH">Alzheimer&#x27;s Disease at a Glance</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Center for Complementary and Integrative Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-treatment" target="TheNewWin" data-sid="101237" data-org="NIA">Alzheimer&#x27;s Treatment</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated" target="TheNewWin" data-sid="35915" data-org="NIA">How Is Alzheimer&#x27;s Disease Treated?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/cuidado-medico-enfermedad-alzheimer/como-se-trata-enfermedad-alzheimer" data-sid="44125">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/treatments/for-sleep-changes" target="TheNewWin" data-sid="76028" >Treatments for Sleep Changes</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_77"></a>
+                            <section id="cat_77_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Living With
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section77" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/alzheimerscaregivers.html"  data-sid="103937" data-org="NLM">Alzheimer&#x27;s Caregivers: MedlinePlus Health Topic</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/alzheimerscaregivers.html" data-sid="103940">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning" target="TheNewWin" data-sid="104939" data-org="NIA">Coping with Agitation, Aggression, and Sundowning in Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzinfo.org/articles/diet-exercise-health/" target="TheNewWin" data-sid="39056" >Diet, Exercise, and Health</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Fisher Center for Alzheimer&#x27;s Research Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/life-with-dementia/resources-dementia" target="TheNewWin" data-sid="153337" >Resources for People with Alzheimer&#x27;s Disease and Related Dementias</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alzheimers.gov/es/como-vivir-demencia/recursos-demencia" data-sid="153354">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/help-support/caregiving/stages-behaviors" target="TheNewWin" data-sid="29763" >Stages and Behaviors</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alz.org/ayuda-y-apoyo/cuidado/comportamientos" data-sid="79538">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/alzheimers-disease/expert-answers/sundowning/faq-20058511?p=1" target="TheNewWin" data-sid="38350" >Sundowning: Late-Day Confusion</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.mayoclinic.org/es/diseases-conditions/alzheimers-disease/expert-answers/sundowning/faq-20058511?p=1" data-sid="131289">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/help-support/i-have-alz/live-well/tips-for-daily-life" target="TheNewWin" data-sid="35497" >Tips for Daily Life</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_47"></a>
+                            <section id="cat_47_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Related Issues
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section47" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-people-down-syndrome" target="TheNewWin" data-sid="119933" data-org="NIA">Alzheimer&#x27;s Disease in People with Down Syndrome</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/what-is-alzheimers/myths" target="TheNewWin" data-sid="92126" >Alzheimer&#x27;s Myths</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/alzheimers-disease/expert-answers/alzheimers-prevention/faq-20058140?p=1" target="TheNewWin" data-sid="155911" >Alzheimer&#x27;s Prevention: Does it Exist?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.mayoclinic.org/es/diseases-conditions/alzheimers-disease/expert-answers/alzheimers-prevention/faq-20058140?p=1" data-sid="144126">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/brain-donation/brain-donation-gift-future-generations" target="TheNewWin" data-sid="146546" data-org="NIA">Brain Donation: A Gift for Future Generations</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/donacion-cerebro/donacion-cerebro-regalo-generaciones-futuras" data-sid="146566">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers" target="TheNewWin" data-sid="104986" data-org="NIA">Communicating With Someone Who Has Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/cuidar-familiar-enfermedad-alzheimer/como-comunicarse-persona-tiene-enfermedad-alzheimer" data-sid="128581">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/posterior-cortical-atrophy/symptoms-causes/syc-20376560?p=1" target="TheNewWin" data-sid="160078" >Posterior Cortical Atrophy</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.mayoclinic.org/es/diseases-conditions/posterior-cortical-atrophy/symptoms-causes/syc-20376560?p=1" data-sid="160079">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://order.nia.nih.gov/sites/default/files/2024-08/understanding-memory-loss.pdf" target="TheNewWin" data-sid="59877" data-org="NIA">Understanding Memory Loss: What to Do When You Have Trouble Remembering</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                            
+                                                                - <span class="desccode">PDF</span>
+                                                            
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/bladder-health-and-incontinence/urinary-incontinence-older-adults" target="TheNewWin" data-sid="107598" data-org="NIA">Urinary Incontinence in Older Adults</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/incontinencia/incontinencia-urinaria" data-sid="115962">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease" target="TheNewWin" data-sid="101238" data-org="NIA">What Causes Alzheimer&#x27;s Disease?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/enfermedad-alzheimer/causa-enfermedad-alzheimer" data-sid="135131">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_42"></a>
+                            <section id="cat_42_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Specifics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section42" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease" target="TheNewWin" data-sid="153008" data-org="NIA">10 Frequently Asked Questions About Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="79" height="11" alt="Easy-to-Read" title="Easy-to-Read" src="https://medlineplus.gov/images/easyreadgreen.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/stages" target="TheNewWin" data-sid="66349" >Stages of Alzheimer&#x27;s</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alz.org/alzheimer-demencia/etapas?lang=es-MX" data-sid="55919">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_46"></a>
+                            <section id="cat_46_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Genetics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section46" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/genetics/condition/alzheimers-disease"  data-sid="124250" data-org="NLM">Alzheimer disease: MedlinePlus Genetics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet" target="TheNewWin" data-sid="13088" data-org="NIA">Alzheimer&#x27;s Disease Genetics Fact Sheet</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/alzheimer-causas-factores-riesgo/genetica-enfermedad-alzheimer" data-sid="161027">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/if-my-parent-has-alzheimers-disease-will-i-have-it-too" target="TheNewWin" data-sid="125567" data-org="NIA">If My Parent Has Alzheimer&#x27;s Disease, Will I Have It, Too?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="79" height="11" alt="Easy-to-Read" title="Easy-to-Read" src="https://medlineplus.gov/images/easyreadgreen.gif" class="imgdesc">
+                                                        
+                                                            <img width="70" height="14" alt="Infographic" title="Infographic" src="https://medlineplus.gov/images/Infographic.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/alzheimer-causas-factores-riesgo/si-uno-mis-padres-tiene-enfermedad-alzheimer-yo-tambien-tendre" data-sid="162678">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_94"></a>
+                            <section id="cat_94_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Videos and Tutorials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section94" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/anatomyvideos/000003.htm"  data-sid="90239" >Alzheimer disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/anatomyvideos/000003.htm" data-sid="90356">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.youtube.com/watch?v=hEw1Yq_4PaA" target="TheNewWin" data-sid="130267" data-org="NIA">How Alzheimer&#x27;s Changes the Brain</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_79"></a>
+                            <section id="cat_79_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Statistics and Research
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section79" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://newsinhealth.nih.gov/2024/10/accurate-blood-test-alzheimer-s-disease" target="TheNewWin" data-sid="161752" data-org="NIH">Accurate Blood Test for Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://salud.nih.gov/recursos-de-salud/nih-noticias-de-salud/un-analisis-de-sangre-preciso-para-detectar-la-enfermedad" data-sid="162168">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/facts-figures" target="TheNewWin" data-sid="29445" >Alzheimer&#x27;s Disease Facts and Figures</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/alzheimers-dementia/research_progress/earlier-diagnosis" target="TheNewWin" data-sid="98451" >Earlier Diagnosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.cdc.gov/nchs/fastats/alzheimers.htm" target="TheNewWin" data-sid="548" >FastStats: Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Center for Health Statistics)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/news/gene-expression-signatures-alzheimers-disease" target="TheNewWin" data-sid="135247" data-org="NIA">Gene Expression Signatures of Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/taking-action/research-activities" target="TheNewWin" data-sid="153339" >Research on Alzheimer&#x27;s Disease and Related Dementias</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alzheimers.gov/es/acciones/investigaciones" data-sid="153356">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/news/scam-susceptibility-may-signal-risk-cognitive-decline" target="TheNewWin" data-sid="135246" data-org="NIA">Scam Susceptibility May Signal Risk for Cognitive Decline</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/help-support/i-have-alz/treatments-research" target="TheNewWin" data-sid="98450" >Treatments and Research</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_27"></a>
+                            <section id="cat_27_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Clinical Trials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section27" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://clinicaltrials.gov/search?cond=%22Alzheimer+Disease%22&amp;aggFilters=status:not%20rec" target="TheNewWin" data-sid="40642" data-org="NIH">ClinicalTrials.gov: Alzheimer Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/clinical-trials" target="TheNewWin" data-sid="153343" >Find Clinical Trials</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/clinical-trials-and-studies/participating-alzheimers-disease-and-related-dementias-research" target="TheNewWin" data-sid="133110" data-org="NIA">Participating in Alzheimer&#x27;s Disease and Related Dementias Research</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/estudios-clinicos/como-participar-estudio-clinico-sobre-enfermedad-alzheimer" data-sid="128593">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_59"></a>
+                            <section id="cat_59_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Journal Articles
+                                             
+                                            <span class="subheading">References and abstracts from MEDLINE/PubMed (National Library of Medicine)</span>
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section59" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/43000408" target="TheNewWin" data-sid="1319" >Article: A randomized, placebo-controlled, double blind Phase 1 trial of the Aβ...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42841310" target="TheNewWin" data-sid="1319" >Article: Longitudinal clinical outcomes after amyloid clearance in aducanumab phase 3 studies.</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42832237" target="TheNewWin" data-sid="1319" >Article: Earlier Disclosure of Blood-Based Biomarkers, Diagnostic Certainty, and Clinical Management: A...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%22Alzheimer+Disease%22%5Bmajr%3Anoexp%5D+OR+%22Alzheimer+Vaccines%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+" target="TheNewWin" data-sid="1319" >Alzheimer's Disease -- see more articles</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_82"></a>
+                            <section id="cat_82_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Reference Desk
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section82" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/help-support/caregiving/care-options/glossary" target="TheNewWin" data-sid="22660" >Alzheimer&#x27;s: Glossary</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Alzheimer&#x27;s Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron" target="TheNewWin" data-sid="36092" data-org="NINDS">Brain Basics: The Life and Death of a Neuron</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_83"></a>
+                            <section id="cat_83_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Find an Expert
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section83" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alz.org/" target="TheNewWin" data-sid="1231" >Alzheimer&#x27;s Association</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/taking-action/national-research-centers" target="TheNewWin" data-sid="153340" >Alzheimer&#x27;s Disease Research Centers: National Research Centers, Local Resources</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alzheimers.gov/es/acciones/centros-nacionales-investigacion" data-sid="153357">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.alzheimers.gov/" target="TheNewWin" data-sid="103328" >Alzheimers.gov</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Health and Human Services)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.alzheimers.gov/es" data-sid="153360">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/" target="TheNewWin" data-sid="401" data-org="NINDS">National Institute of Neurological Disorders and Stroke</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/" target="TheNewWin" data-sid="506" data-org="NIA">National Institute on Aging</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol" data-sid="67125">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_69"></a>
+                            <section id="cat_69_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Patient Handouts
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section69" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/000760.htm"  data-sid="81561" >Alzheimer disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/000760.htm" data-sid="84946">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/sexuality/changes-intimacy-and-sexuality-alzheimers-disease" target="TheNewWin" data-sid="107601" data-org="NIA">Changes in Intimacy and Sexuality in Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/cuidar-familiar-enfermedad-alzheimer/cambios-intimidad-sexualidad-relacionados-enfermedad" data-sid="128583">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers" target="TheNewWin" data-sid="104986" data-org="NIA">Communicating With Someone Who Has Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/cuidar-familiar-enfermedad-alzheimer/como-comunicarse-persona-tiene-enfermedad-alzheimer" data-sid="128581">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease" target="TheNewWin" data-sid="104987" data-org="NIA">Helping Family and Friends Understand Alzheimer&#x27;s Disease</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute on Aging)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.nia.nih.gov/espanol/enfermedad-alzheimer/como-ayudar-familiares-otros-entender-enfermedad-alzheimer" data-sid="128584">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003326.htm"  data-sid="83150" >Mental status testing</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003326.htm" data-sid="73402">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+
+            </div>
+
+            <div class="side">
+                <aside>
+
+                    
+                    <section id="ht-img-section">
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                 <h2>Topic Image</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                <img src="https://medlineplus.gov/images/alzheimers_topic.jpg" title="Alzheimer&#x27;s Disease" alt="Alzheimer&#x27;s Disease" />
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="encyclopedia-box">
+                        <div class="side-section">
+                            <div class="section-header red">
+                                <h2>MEDICAL ENCYCLOPEDIA</h2>
+                            </div>
+                            <div id="more_encyclopedia" class="section-body">
+                                <ul>
+                                    
+                                    <li><a data-sid="90239" href="https://medlineplus.gov/ency/anatomyvideos/000003.htm">Alzheimer disease</a></li>
+                                    
+                                    
+                                    <li><a data-sid="81561" href="https://medlineplus.gov/ency/article/000760.htm">Alzheimer disease</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83843" href="https://medlineplus.gov/ency/article/007341.htm">Brain PET scan</a></li>
+                                    
+                                    
+                                    <li><a data-sid="84083" href="https://medlineplus.gov/ency/article/007428.htm">Dementia - home care</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83150" href="https://medlineplus.gov/ency/article/003326.htm">Mental status testing</a></li>
+                                    
+                                    
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="related-topics">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>Related Health Topics</h2>
+                            </div>
+                            <div class="section-body">
+                                <ul id="related">
+                                
+                                  <li><a href="https://medlineplus.gov/alzheimerscaregivers.html">Alzheimer&#x27;s Caregivers</a></li>
+                                
+                                  <li><a href="https://medlineplus.gov/dementia.html">Dementia</a></li>
+                                
+                                  <li><a href="https://medlineplus.gov/memory.html">Memory</a></li>
+                                
+                                  <li><a href="https://medlineplus.gov/mildcognitiveimpairment.html">Mild Cognitive Impairment</a></li>
+                                
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+                    <section  id="primary-institute-section">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>National Institutes of Health</h2>
+                            </div>
+                            <div class="section-body">
+                              
+                                The primary NIH organization for research on
+                                <span class="italic">Alzheimer&#x27;s Disease</span> is the
+                                <a href="https://www.nia.nih.gov/" target="TheNewWin">National Institute on Aging</a>
+                              
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="foreign-languages">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>Other Languages</h2>
+                            </div>
+                            <div class="section-body">
+                              Find <a href="https://medlineplus.gov/languages/alzheimersdisease.html">health information in languages other than English</a> on <em>Alzheimer&#x27;s Disease</em>
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    <section>
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                <h2>Disclaimers</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                
+                                MedlinePlus links to health information from the National Institutes of Health and other federal government agencies. MedlinePlus also links to health information from non-government Web sites. See our <a href="https://medlineplus.gov/disclaimers.html">disclaimer</a> about external links and our <a href="https://medlineplus.gov/criteria.html">quality guidelines</a>.
+                                
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+
+            <div class="page-action-bottom">
+              <div class="page-actions"></div>
+            </div>
+        </article>
+
+                </div>
+			
+			<p>The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.</p>
+			
+			
+			<div id="citation-how-to">
+			<button><span>Learn how to cite this page</span></button>
+			</div>
+			
+            </div>
+
+            <footer>
+                <div id="mplus-footer">
+                    <div class="footer1">
+
+                        <ul class="secondarynav">
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+			    <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                            <li><a href="https://medlineplus.gov/sitemap.html">Site Map</a></li>
+                            
+                            
+                              <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/alzheimersdisease.html" target="_blank"><span>Customer Support</span></a></li>
+                            
+                        </ul>
+
+
+          <ul class="follow-footer">
+                <li>
+                    <a href="https://medlineplus.gov/rss.html" class="follow-item">Subscribe to RSS<img src="https://medlineplus.gov/images/feed.png" class="social-media-toolkit-icon" alt="RSS" title="RSS"></a>
+                </li>
+                
+				<li>
+					<a href="https://www.nlm.nih.gov/socialmedia/index.html" class="follow-item" target='_blank'>Connect with NLM </a>
+				</li>
+                
+          </ul>
+                    </div>
+
+                    <div class="footer2">
+                        <ul>
+							
+							
+							<li><a href=" https://www.nlm.nih.gov/web_policies.html" target='_blank'>NLM Web Policies</a></li>
+							
+                            <li><a href="https://medlineplus.gov/about/using/usingcontent/" >Copyright</a></li>
+							
+                            <li><a href="https://medlineplus.gov/accessibility.html">Accessibility</a></li>
+                            <li><a href="https://medlineplus.gov/about/using/criteria/">Guidelines for Links</a></li>
+                            <li><a href="https://medlineplus.gov/plugins.html">Viewers & Players</a></li>
+							<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" target="_blank">HHS Vulnerability Disclosure</a></li>
+                            
+                            <li><a href="https://medlineplus.gov/medlineplus-connect/">MedlinePlus Connect for EHRs</a></li>
+                            <li><a href="https://medlineplus.gov/about/developers/">For Developers</a></li>
+                            
+                        </ul>
+
+                        <div class="address">
+                            <a href="https://www.nlm.nih.gov" target="_blank">National Library of Medicine</a>
+                            <span>8600 Rockville Pike, Bethesda, MD 20894</span>
+                            <a href="https://www.hhs.gov" target="_blank">U.S. Department of Health and Human Services</a>
+                            <a href="https://www.nih.gov" target="_blank">National Institutes of Health</a>
+                            
+                        </div>
+
+                    
+                        <div class="date">						
+														
+                            
+							
+                            <span id="lastupdate">Last updated March 12, 2025</span>
+							
+                            
+							
+                        </div>
+                    
+
+                        <div class="return-top"><a href="#top" title="Return to top"><img class="return-top-icon" alt="Return to top" src="https://medlineplus.gov/images/return-top.png"></a></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        
+        <script src="https://medlineplus.gov/jslib/jquery-3.6.0.min.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-frontend-controls-new.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-share.js?id=1112022" type="text/javascript"></script>
+        <!--[if lte IE 9]><script src="//www.nlm.nih.gov/medlineplus/jslib/jquery.placeholder.js" type="text/javascript"></script><![endif]-->
+        <script src="https://medlineplus.gov/jslib/control.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/uswds/js/uswds.min.js" type="text/javascript"></script>
+        
+
+        
+<script type='application/ld+json'>
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Alzheimer\u0027s Disease",
+    "description": "Alzheimer\u0027s disease is a brain disorder that slowly destroys memory and thinking skills. It\u0027s the most common cause of dementia among older adults.",
+    "mainContentOfPage": "What is Alzheimer\u0027s disease?\u000AAlzheimer\u0027s disease (AD) is the most common form of dementia among older people. Dementia is a brain disorder that seriously affects thinking and memory skills. If you have AD, it can impair your ability to reason or learn new skills until it becomes difficult to complete daily activities.\u000AAD begins slowly over many years. It first involves the parts of the brain that control thought, memory, and language. It may be mistaken for normal memory changes with aging. However, AD is not a normal part of aging. The brain changes from the disease lead to symptoms that get worse over time. \u000A\u000AWhat are the symptoms of Alzheimer\u0027s disease?\u000APeople with AD may have trouble remembering recent events or the names of people they know. Behavior may vary from person to person and day to day. AD progresses in stages. Late\u002Donset AD occurs in adults aged 65 and older, which is when most people develop the disease. Early\u002Donset AD happens before age 65, which is not common.\u000A\u000ASome symptoms of AD can include:\u000A\u000AGetting lost in familiar places\u000ARepeating the same question \u000ANot recognizing family members\u000AHaving trouble speaking, reading, or writing\u000ANot taking care of yourself, such as not bathing or eating poorly  \u000A\u000A\u000AIn AD, over time, symptoms get worse. Later on, people with AD may become anxious or aggressive or wander away from home. Eventually, they need total care. This can cause great stress for family members who must care for them. \u000A\u000AWho is more likely to develop Alzheimer\u0027s disease?\u000AResearchers don\u0027t fully understand what causes AD. Age is the biggest risk factor. Your risk is also higher if a family member has had the disease. Although people who develop Alzheimer\u0027s don\u0027t always have a history of the disease in their families. \u000A\u000AResearchers believe the causes of AD may be a combination of age\u002Drelated changes in the brain, along with genetic, health, and lifestyle factors. Some medical conditions that are associated with a higher risk of AD include:\u000A\u000AHearing loss\u000ADepression\u000AMild cognitive impairment\u000AConcussion or other traumatic brain injury (TBI)\u000A\u000A \u000AA related problem, mild cognitive impairment (MCI), causes more memory problems than normal for people of the same age.  Many, but not all, people with MCI will develop AD.  \u000A\u000AHow is Alzheimer\u0027s disease diagnosed?\u000ASome health conditions can cause memory loss or symptoms like AD. Talk with your health care provider if you\u0027re having noticeable changes in your memory. To determine if your symptoms are related to AD and not normal aging or another health condition, your provider may:\u000A\u000AReview your medical history and any medicines you\u0027re taking\u000AConduct tests to check your memory, thinking, and problem\u002Dsolving skills\u000AAsk about changes in behavior or personality\u000ADo tests to rule out any medical or mental health conditions \u000ARefer you to a provider that specializes in caring for older adults \u000ARecommend a neurologist, a doctor who specializes in treating diseases of the brain and nervous system\u000A\u000A\u000AWhat are the treatments for Alzheimer\u0027s disease?\u000ANo treatment can stop the disease. However, some medicines may help keep symptoms from getting worse for a limited time.\u000A\u000ACan Alzheimer\u0027s disease be prevented?\u000AYou can\u0027t change some risk factors, like your age. But changing certain lifestyle factors may promote your brain health and help you live a healthier lifestyle overall. This can include to:\u000A\u000AManage chronic health issues such as high blood pressure or hearing loss\u000AGet regular physical activity\u000AEat a healthy diet\u000AQuit smoking (or don\u0027t start)\u000AGet enough sleep \u000ADevelop strong social connections \u000A\u000ANIH: National Institute on Aging",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "contentUrl": "https://medlineplus.gov/images/alzheimers_topic.jpg"
+    },
+    "url": "https://medlineplus.gov/alzheimersdisease.html"
+  }
+]
+</script>
+
+    </body>
+</html>

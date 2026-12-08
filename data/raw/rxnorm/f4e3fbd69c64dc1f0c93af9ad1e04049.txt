@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"5470","name":"hydralazine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

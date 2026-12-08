@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"19831","name":"budesonide","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"53654","name":"nevirapine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

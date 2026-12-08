@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"3002","name":"cyclophosphamide","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

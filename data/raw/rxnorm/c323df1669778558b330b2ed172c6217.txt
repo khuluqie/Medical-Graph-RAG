@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"1303126","name":"Rayos","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"227730","name":"Deltasone","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

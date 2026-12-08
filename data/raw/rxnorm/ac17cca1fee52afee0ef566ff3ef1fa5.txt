@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"9997","name":"spironolactone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

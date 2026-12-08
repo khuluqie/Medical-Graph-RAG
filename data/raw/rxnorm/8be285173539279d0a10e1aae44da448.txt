@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"2002","name":"carbamazepine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"82122","name":"levofloxacin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

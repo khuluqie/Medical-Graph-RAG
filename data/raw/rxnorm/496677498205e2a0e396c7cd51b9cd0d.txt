@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"2193","name":"ceftriaxone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

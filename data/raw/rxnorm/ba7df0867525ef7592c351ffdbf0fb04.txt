@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"6918","name":"metoprolol","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

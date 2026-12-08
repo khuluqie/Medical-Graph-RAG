@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"42316","name":"tacrolimus","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

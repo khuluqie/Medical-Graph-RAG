@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"190521","name":"abacavir","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

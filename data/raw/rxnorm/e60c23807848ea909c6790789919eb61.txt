@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1256","name":"azathioprine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1347","name":"beclomethasone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1092437","name":"belimumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

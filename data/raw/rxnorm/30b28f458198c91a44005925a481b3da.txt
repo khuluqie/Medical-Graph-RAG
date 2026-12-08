@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"321988","name":"escitalopram","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

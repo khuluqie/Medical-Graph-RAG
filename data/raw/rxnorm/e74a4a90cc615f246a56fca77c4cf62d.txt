@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"274783","name":"insulin glargine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

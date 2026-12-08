@@ -1,0 +1,163 @@
+{
+  "status": "perlu_perhatian",
+  "ringkasan": {
+    "node_pengetahuan": 1869,
+    "node_total": 2754,
+    "relasi": 4020,
+    "dokumen": 160,
+    "potongan": 545,
+    "pertanyaan": 180
+  },
+  "distribusi_node": {
+    "SistemTubuh": 14,
+    "Organ": 96,
+    "Mikroorganisme": 114,
+    "Penyakit": 128,
+    "ZatAktif": 150,
+    "Obat": 200,
+    "Penyebab": 150,
+    "FaktorRisiko": 183,
+    "Komplikasi": 24,
+    "Pengobatan": 150,
+    "KondisiMedis": 100,
+    "Gejala": 350,
+    "PemeriksaanMedis": 120,
+    "Pencegahan": 90,
+    "DokumenMedis": 160,
+    "PotonganDokumen": 545,
+    "Pertanyaan": 180
+  },
+  "distribusi_relasi": {
+    "ORGAN_DALAM_SISTEM": 85,
+    "PENYAKIT_PADA_SISTEM": 138,
+    "OBAT_MENGANDUNG_ZAT_AKTIF": 200,
+    "DISEBABKAN_OLEH": 163,
+    "DIPICU_OLEH": 215,
+    "MENYEBABKAN_KOMPLIKASI": 28,
+    "MERUPAKAN_SUBKELAS_DARI": 198,
+    "DIOBATI_DENGAN": 262,
+    "KOMPLIKASI_PADA_ORGAN": 6,
+    "MEMILIKI_GEJALA": 522,
+    "GEJALA_PADA_ORGAN": 20,
+    "DIDIAGNOSIS_DENGAN": 195,
+    "DIOLEH_MIKROORGANISME": 110,
+    "DICEGAH_DENGAN": 97,
+    "PENYAKIT_MENGGUNAKAN_OBAT": 3,
+    "TERKAIT_KONDISI_MEDIS": 152,
+    "DIDOKUMENTASIKAN_DALAM": 195,
+    "MEMILIKI_POTONGAN": 545,
+    "POTONGAN_MENYEBUTKAN_ENTITAS": 495,
+    "DOKUMEN_MENDESKRIPSIKAN_ENTITAS": 391
+  },
+  "derajat_tertinggi": [
+    {
+      "id_node": "PENYAKIT_penyakit_arteri_koroner",
+      "nama": "Penyakit arteri koroner",
+      "derajat": 430
+    },
+    {
+      "id_node": "PENYAKIT_congestive_heart_failure",
+      "nama": "congestive heart failure",
+      "derajat": 143
+    },
+    {
+      "id_node": "PENYAKIT_kanker_usus_besar",
+      "nama": "Kanker usus besar",
+      "derajat": 137
+    },
+    {
+      "id_node": "PENYAKIT_stroke",
+      "nama": "stroke",
+      "derajat": 112
+    },
+    {
+      "id_node": "PENYAKIT_tekanan_darah_tinggi",
+      "nama": "Tekanan darah tinggi",
+      "derajat": 95
+    },
+    {
+      "id_node": "PENYAKIT_hipertensi_paru_tromboemboli_kronis",
+      "nama": "Hipertensi paru tromboemboli kronis",
+      "derajat": 88
+    },
+    {
+      "id_node": "FAKTORRISIKO_stres",
+      "nama": "stres",
+      "derajat": 82
+    },
+    {
+      "id_node": "PENYAKIT_covid_19",
+      "nama": "Covid-19",
+      "derajat": 80
+    },
+    {
+      "id_node": "PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2",
+      "nama": "Sindrom kanker payudara dan ovarium herediter BRCA2",
+      "derajat": 80
+    },
+    {
+      "id_node": "PENYAKIT_sindrom_iritasi_usus",
+      "nama": "sindrom iritasi usus",
+      "derajat": 74
+    },
+    {
+      "id_node": "ORGAN_brain",
+      "nama": "Brain",
+      "derajat": 67
+    },
+    {
+      "id_node": "PENYAKIT_fibrilasi_atrial",
+      "nama": "Fibrilasi atrial",
+      "derajat": 62
+    },
+    {
+      "id_node": "PENYAKIT_diabetes_melitus_tipe_2",
+      "nama": "Diabetes melitus tipe 2",
+      "derajat": 56
+    },
+    {
+      "id_node": "KONDISIMEDIS_sindrom_koroner_akut",
+      "nama": "Sindrom koroner akut",
+      "derajat": 52
+    },
+    {
+      "id_node": "ORGAN_artery_disease",
+      "nama": "artery disease",
+      "derajat": 48
+    }
+  ],
+  "komponen": {
+    "jumlah_komponen_semua_node": 181,
+    "ukuran_terbesar": [
+      2574,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "jumlah_komponen_node_pengetahuan": 1,
+    "ukuran_pengetahuan_terbesar": [
+      1869
+    ]
+  },
+  "verifikasi": {
+    "relasi_terverifikasi": 3342,
+    "relasi_total": 4020,
+    "persentase_relasi": 83.13,
+    "node_terverifikasi": 1806,
+    "node_total": 1869,
+    "persentase_node": 96.63
+  },
+  "koleksi": {
+    "topik_tersedia": 1017,
+    "dokumen_diambil": 160,
+    "bahan_aktif_rxnorm": 190,
+    "obat_rxnorm": 302,
+    "entri_terjemahan": 2647
+  }
+}

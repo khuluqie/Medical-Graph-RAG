@@ -1,0 +1,2307 @@
+<!DOCTYPE html>
+<html lang="en" id="health_topic" class="nojs us" data-root="https://medlineplus.gov/">
+
+    <head>
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta http-equiv="window-target" content="_top" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        
+
+        
+
+        <link rel="canonical" href="https://medlineplus.gov/multiplesclerosis.html" />
+
+        
+
+  
+        <link rel="alternate" hreflang="en" href="https://medlineplus.gov/multiplesclerosis.html" />
+        <link rel="alternate" hreflang="es" href="https://medlineplus.gov/spanish/multiplesclerosis.html" />
+  
+
+
+
+        <meta name="ac-dictionary" content="medlineplus-ac-dictionary" />
+
+        <meta name="description" content="Multiple sclerosis (MS) slows down or blocks messages between the brain and body. MS can be mild or severe. Learn about MS symptoms and treatment." />
+
+        
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set"/>
+        <meta name="DC.Title" content="Multiple Sclerosis"/>
+        
+        <meta name="DC.Title.Alternate" content="MS"/>
+        
+        
+        <meta name="DC.Subject.MeSH" content="Multiple Sclerosis"/>
+        
+        
+        <meta name="DC.Relation.IsPartOf" content="Bones, Joints and Muscles"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Brain and Nerves"/>
+        
+        <meta name="DC.Identifier.URL" content="https://medlineplus.gov/multiplesclerosis.html"/>
+        <meta name="DC.Publisher" content="National Library of Medicine"/>
+        <meta name="DC.Language" content="eng"/>
+        <meta name="DC.Type" content="Text"/>
+        <meta name="DC.Date.Modified" content="2026-09-17"/>
+        <meta name="NLMDC.Date.Modified.Major" content=""/>
+        <meta name="DC.Date.Created" content="1999-01-15"/>
+
+
+        <link rel="shortcut icon" href="https://medlineplus.gov/images/favicon.ico" type="image/x-icon" />
+        <link rel="apple-touch-icon" href="https://medlineplus.gov/images/touch-icon.png" />
+
+        
+        <meta property="fb:app_id" content="1042245625821448" />
+        
+
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Multiple Sclerosis | MS | MedlinePlus" />
+        <meta property="og:url" content="https://medlineplus.gov/multiplesclerosis.html" />
+        
+        
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/MultipleSclerosis_share.jpg" />
+          
+        
+        
+        <meta property="og:description" content="Multiple sclerosis (MS) slows down or blocks messages between the brain and body. MS can be mild or severe. Learn about MS symptoms and treatment." />
+
+        
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@medlineplus" />
+        <meta name="twitter:creator" content="@medlineplus" />
+        <meta name="twitter:title" content="Multiple Sclerosis | MS | MedlinePlus" />
+        <meta name="twitter:description" content="Multiple sclerosis (MS) slows down or blocks messages between the brain and body. MS can be mild or severe. Learn about MS symptoms and treatment." />
+        <meta name="twitter:image" content="https://medlineplus.gov/images/MultipleSclerosis_share.jpg" />
+		
+		<meta name="twitter:image:alt" content="Multiple Sclerosis"/>
+		<meta property="og:image:alt" content="Multiple Sclerosis" />
+        
+
+        
+
+        
+        <link rel="alternate" type="application/rss+xml" title="Multiple Sclerosis | MS | MedlinePlus" href="https://medlineplus.gov/feeds/topics/multiplesclerosis.xml" />
+        
+
+        <title>Multiple Sclerosis | MS | MedlinePlus</title>
+
+        <link rel="stylesheet" href="https://medlineplus.gov/css/common_new.css?1795238026229" />
+        <!--[if IE 8]> <link rel="stylesheet" href="https://medlineplus.gov/css/ie8/common.css"> <![endif]-->
+        <link rel="stylesheet" href="https://medlineplus.gov/uswds/css/uswds_styles.css" />
+        
+        <link rel="stylesheet" href="https://medlineplus.gov/css/topic.css">
+
+
+        
+        <script type="text/javascript">document.getElementsByTagName('html')[0].className = document.getElementsByTagName('html')[0].className.replace( /(?:^|\s)nojs(?!\S)/g , '').trim();</script>
+        <script src="https://medlineplus.gov/uswds/js/uswds-init.min.js" type="text/javascript"></script>
+
+
+        
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MMVM77');</script>
+    </head>
+
+    <body>
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMVM77"
+        height="0" width="0" style="display:none;visibility:hidden" title="googletagmanager"></iframe></noscript>
+
+        
+
+        <a name="top" id="top"></a>
+        <a class="hide-offscreen" href="#start">Skip navigation</a>
+
+  
+                                
+<section
+  class="usa-banner"
+  aria-label="Official website of the United States government"
+>
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img
+            aria-hidden="true"
+            class="usa-banner__header-flag"
+            src="https://medlineplus.gov/uswds/img/us_flag_small.png"
+            alt=""
+          />
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+          <p class="usa-banner__header-text">
+            An official website of the United States government
+          </p>
+          <p class="usa-banner__header-action">Here’s how you know</p>
+        </div>
+        <button
+          type="button"
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner-default-default"
+        >
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div
+      class="usa-banner__content usa-accordion__content"
+      id="gov-banner-default-default"
+    >
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-dot-gov.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Official websites use .gov</strong><br />A
+              <strong>.gov</strong> website belongs to an official government
+              organization in the United States.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-https.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Secure .gov websites use HTTPS</strong><br />A
+              <strong>lock</strong> (
+              <span class="icon-lock"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-description-default"
+                  focusable="false"
+                >
+                  <title id="banner-lock-title-default">Lock</title>
+                  <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                  <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+                </svg> </span
+              >) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div id="mplus-wrap">
+            <header>
+                <div id="mplus-header">
+
+                    <div id="mplus-orgs">
+                        <a href="https://www.nih.gov/" class="nih-org" target="_blank" title="National Institutes of Health">
+                            <img class="nihlogo" src="https://medlineplus.gov/images/nihlogo.png" alt="National Institutes of Health"/>
+                        </a><a href="https://www.nlm.nih.gov/" target="_blank"> National Library of Medicine</a>
+                    </div>
+
+                    
+                    <div id="mplus-logo">
+                        <a href="https://medlineplus.gov/">
+                            <img alt="MedlinePlus Trusted Health Information for You" title="MedlinePlus Trusted Health Information for You" src="https://medlineplus.gov/images/m_logo.png"/>
+                        </a>
+                    </div>
+                    
+
+                    <div id="mplus-nav">
+
+                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                        <button id="sm-menu-btn" class="navmenu-btn" title="Menu" role="button" aria-controls="mplus-menu-list" type="submit">Menu<span class="icon icon-nav-menu"></span></button>
+                        <ul id="mplus-menu-list" class="nav-list">
+                            <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li>
+                            <li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li>
+                            <li><a href="https://medlineplus.gov/genetics/">Genetics</a></li>
+                            <li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li>
+							<li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+                        </ul><button id="sm-search-btn" class="navmenu-btn" title="Search" role="button" aria-controls="mplus-search" type="submit"><span class="hide-offscreen"></span>Search<span class="icon icon-nav-search"></span></button>
+
+				<div class="top-1">
+
+                        <form id="mplus-search" method="get" action="https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta" title="Search MedlinePlus" target="_self">
+                            
+                            <input type="hidden" name="v:project" value="medlineplus"/>
+                            <input type="hidden" name="v:sources" value="medlineplus-bundle"/>
+                            
+                            <div class="form-box text-combo">
+                                <div class="form-area"><label class="hide-offscreen" for="searchtext_primary">Search MedlinePlus</label>
+                                    <input id="searchtext_primary" class="form-text" type="text" placeholder="Search MedlinePlus" alt="#Site Search input" title="Site Search input" maxlength="400" size="40" name="query" autocomplete="off" role="textbox" aria-autocomplete="list" aria-haspopup="true"/>
+                                </div>
+                                <div class="button-area">
+                                  <button class="form-btn" title="Search MedlinePlus" alt="Search MedlinePlus" type="submit">GO</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="secondarynav">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/about/"><span>About MedlinePlus</span></a></li>
+				                <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                                <li><a href="https://medlineplus.gov/sitemap.html"><span>Site Map</span></a></li>
+                                
+                                
+                                  <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/multiplesclerosis.html" target="_blank"><span>Customer Support</span></a></li>
+                                
+                            </ul>
+                        </div>
+
+				</div>
+                        <div id="mplus-nav-bar">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li><li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li><li><a href="https://medlineplus.gov/genetics/">Genetics</a></li><li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li><li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            </ul>
+                        </div>
+
+                        
+                            <a id="mplus-lang-toggle" href="https://medlineplus.gov/spanish/multiplesclerosis.html" title="Español">Español</a>
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div id="mplus-content">
+            
+<div id="breadcrumbs">
+	<div itemprop="breadcrumb" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<span class="hide-offscreen">You Are Here:</span>
+		<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+			<a href="https://medlineplus.gov/" itemprop="item"><span itemprop="name">Home</span></a>
+			&rarr;
+			<meta itemprop="position" content="1"/>
+		</div>
+		
+			
+				<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+					<a href="https://medlineplus.gov/healthtopics.html" itemprop="item"><span itemprop="name">Health Topics</span></a>
+					&rarr;
+					<meta itemprop="position" content="2"/>
+				</div>
+			
+		
+			
+				<div>
+				  <span>Multiple Sclerosis</span>
+				</div>
+			
+		
+	</div>
+</div>
+<span class="page-url print-only">URL of this page: https://medlineplus.gov/multiplesclerosis.html</span>
+
+                <div id="topic">
+                
+    
+        <article>
+            <div class="page-info">
+
+                <div class="page-title syndicate">
+                    <a id="start" name="start"></a>
+                    <h1 itemprop="name" class="with-also">
+                        Multiple Sclerosis
+                    </h1>
+                    
+                    <span class="alsocalled">Also called: MS</span>
+                    
+                </div>
+
+                <div class="page-actions"></div>
+            </div>
+            <div class="main">
+
+                
+                <section id="toc-section">
+                    <div id="table-of-contents">
+                        <span class="toc-label">On this page</span>
+                        
+                        <div class="toccolumn">
+                            <h3>Basics</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                  
+                                  <li>
+                                    <a title="Go to: Summary" href="#summary">Summary</a>
+                                  </li>
+                                  
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Start Here" href="#cat_51">Start Here</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Symptoms" href="#cat_95">Symptoms</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Diagnosis and Tests" href="#cat_92">Diagnosis and Tests</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Treatments and Therapies" href="#cat_78">Treatments and Therapies</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Learn More</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Living With" href="#cat_77">Living With</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Related Issues" href="#cat_47">Related Issues</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Specifics" href="#cat_42">Specifics</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Genetics" href="#cat_46">Genetics</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>See, Play and Learn</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Videos and Tutorials" href="#cat_94">Videos and Tutorials</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="threecols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Research</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Statistics and Research" href="#cat_79">Statistics and Research</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Clinical Trials" href="#cat_27">Clinical Trials</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Journal Articles" href="#cat_59">Journal Articles</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Resources</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Reference Desk" href="#cat_82">Reference Desk</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Find an Expert" href="#cat_83">Find an Expert</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>For You</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Children" href="#cat_8">Children</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Women" href="#cat_7">Women</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Patient Handouts" href="#cat_69">Patient Handouts</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+
+                
+                    
+                        
+                            
+                            <a name="summary"></a>
+                            <section id="topsum_section">
+                                <div class="summary-title syndicate">
+                                    <h2>Summary</h2>
+                                </div>
+                                <div id="topic-summary" class="syndicate"><h3>What is multiple sclerosis?</h3>
+
+<p>Multiple sclerosis (MS) is a <a href="https://medlineplus.gov/neurologicdiseases.html">disease that affects your brain and spinal cord</a>, also called the central nervous system. MS damages myelin, the protective coating around your nerve cells. Myelin helps nerves send messages quickly. When it's damaged, messages between your brain and body slow down or get blocked. This leads to MS symptoms.</p>
+
+<h3>What are the types of multiple sclerosis?</h3>
+
+<p>Not everyone with MS has the same experience. MS is grouped into types based on how the disease changes over time. Types of MS include:</p>
+
+<ul>
+<li><strong>Relapsing-remitting MS</strong>. The most common type. People have flare-ups of new or worsening symptoms (relapses), followed by periods of recovery with few or no symptoms.</li>
+<li><strong>Secondary-progressive MS</strong>. Some people with relapse-remitting MS later develop this type. Symptoms slowly get worse over time, with fewer or no recovery periods.</li>
+<li><strong>Primary-progressive MS</strong>. Symptoms slowly worsen from the start, without clear relapses or periods of recovery.</li>
+<li><strong>Clinically isolated syndrome</strong>. A single episode of symptoms like MS that last at least 24 hours. It may be an early sign of MS, but not everyone develops MS afterward.</li>
+<li><strong>Radiologically isolated syndrome</strong>. Brain changes that look like MS show up on an <a href="https://medlineplus.gov/mriscans.html">MRI</a>, but the person has no symptoms. Some people go on to develop MS symptoms, and some do not.</li>
+</ul>
+
+<h3>What causes multiple sclerosis?</h3>
+
+<p>No one knows the exact cause of MS. Many believe it is an <a href="https://medlineplus.gov/autoimmunediseases.html">autoimmune disease</a>. This means your immune system mistakenly attacks healthy cells. In MS, the immune system attacks myelin.</p>
+
+<p>Several factors may work together to raise the risk of MS, including:</p>
+
+<ul>
+<li>A previous <strong>infection</strong> with Epstein-Barr virus, which is the most common cause of <a href="https://medlineplus.gov/infectiousmononucleosis.html">mononucleosis</a> (mono).</li>
+<li><strong>Environmental influences</strong>, such as <a href="https://medlineplus.gov/smoking.html">smoking</a>, little <a href="https://medlineplus.gov/sunexposure.html">sun exposure</a>, or low levels of <a href="https://medlineplus.gov/vitamind.html">vitamin D</a>.</li>
+<li><strong>Genetic factors</strong>, such as certain <a href="https://www.medlineplus.gov/genetics/understanding/basics/gene/?_gl=1*1tjvhft*_ga*MTc0NDQ1OTM4My4xNzgyMTU3ODUy*_ga_7147EPK006*czE3ODkzOTQ1NjUkbzE0MyRnMSR0MTc4OTM5NTA5MSRqNDMkbDAkaDA.*_ga_P1FPTH9PL4*czE3ODkzOTQ1NjUkbzE0MyRnMSR0MTc4OTM5NTA5MSRqNDMkbDAkaDA.">genes</a>. These are parts of <a href="https://www.medlineplus.gov/genetics/understanding/basics/dna/?_gl=1*1p7mhr4*_ga*MTc0NDQ1OTM4My4xNzgyMTU3ODUy*_ga_7147EPK006*czE3ODkzOTQ1NjUkbzE0MyRnMSR0MTc4OTM5NTA5MSRqNDMkbDAkaDA.*_ga_P1FPTH9PL4*czE3ODkzOTQ1NjUkbzE0MyRnMSR0MTc4OTM5NTA5MSRqNDMkbDAkaDA.">DNA</a> in your cells that are passed down from your parents. Having certain genes may increase your risk of MS, but not everyone with these genes gets the disease.</li>
+<li>A <strong>family history</strong> of MS, meaning having a close relative who has been diagnosed with MS.</li>
+<li>Your <strong>sex</strong>, since MS is two to three times more common in women than in men.</li>
+<li>Your <strong>age</strong>, since MS most often begins between the ages of 20 and 40.</li>
+</ul>
+
+<h3>What are the symptoms of multiple sclerosis?</h3>
+
+<p>MS symptoms vary from person to person. Some people have mild symptoms, while others may have more serious problems. Symptoms depend on which nerves are affected. Common symptoms may include:</p>
+
+<ul>
+<li>Blurry or double vision, or eye pain (often due to <a href="https://medlineplus.gov/opticnervedisorders.html">optic neuritis</a>)</li>
+<li>Trouble with <a href="https://medlineplus.gov/urinaryincontinence.html">bladder control</a></li>
+<li>Muscle weakness</li>
+<li>Muscle stiffness or spasms</li>
+<li>Trouble with coordination, <a href="https://medlineplus.gov/walkingproblems.html">walking</a>, or <a href="https://medlineplus.gov/balanceproblems.html">balance</a></li>
+<li>Numbness, tingling, or a "pins and needles" feeling</li>
+<li>Thinking or <a href="https://medlineplus.gov/memory.html">memory</a> problems</li>
+<li><a href="https://medlineplus.gov/fatigue.html">Fatigue</a></li>
+<li><a href="https://medlineplus.gov/dizzinessandvertigo.html">Dizziness or vertigo</a></li>
+<li>Mood changes</li>
+</ul>
+
+<h3>How is multiple sclerosis diagnosed?</h3>
+
+<p>There is no specific test for MS. Your health care provider may use several tools to make a diagnosis, including:</p>
+
+<ul>
+<li>A review of your health history and symptoms</li>
+<li>A <a href="https://medlineplus.gov/healthcheckup.html">physical exam</a> and <a href="https://www.medlineplus.gov/lab-tests/neurological-exam/">neurological exam</a>, which checks your reflexes, strength, and senses</li>
+<li>An MRI scan to look for damage in the brain and spinal cord</li>
+<li>Blood tests to rule out other conditions</li>
+<li>A <a href="https://www.medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/">lumbar puncture</a> (spinal tap) to check fluid around your brain and spinal cord for signs of MS</li>
+</ul>
+
+<h3>What are the treatments for multiple sclerosis?</h3>
+
+<p>There is no cure for MS, but treatment can help manage symptoms and slow the disease. Treatments may include:</p>
+
+<ul>
+<li><strong>Disease-modifying medicines</strong>. These help slow MS and reduce relapses. They may be taken as pills, injections, or infusions.</li>
+<li><strong>Medicines for symptoms</strong>, such as muscle stiffness or pain.</li>
+<li><strong><a href="https://medlineplus.gov/rehabilitation.html">Physical and occupational therapy</a></strong> help with movement, strength, and daily activities.</li>
+</ul>
+
+<p>Living with MS can affect how you feel emotionally. To help you cope with these changes, try to reduce <a href="https://medlineplus.gov/stress.html">stress</a>, connect with supportive people, eat <a href="https://medlineplus.gov/nutrition.html">healthy foods</a>, and <a href="https://medlineplus.gov/exerciseandphysicalfitness.html">stay as active</a> as you comfortably can.</p>
+
+<p class="attribution">NIH: National Institute of Neurological Disorders and Stroke</p></div>
+                                
+                            </section>
+                            
+                        
+
+                    
+                        
+                            <a name="cat_51"></a>
+                            <section id="cat_51_section">
+                                <div class="section">
+                                    <div class="section-header expanded">
+                                        <div class="section-title syndicate">
+                                            <h2>Start Here
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section51" class="section-body expanded syndicate" aria-expanded="true">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/multiple-sclerosis/symptoms-causes/syc-20350269?p=1" target="TheNewWin" data-sid="28671" >Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms" target="TheNewWin" data-sid="49670" data-org="NINDS">Multiple Sclerosis (MS)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_95"></a>
+                            <section id="cat_95_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Symptoms
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section95" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.va.gov/MS/LEARN_ABOUT_MULTIPLE_SCLEROSIS/Symptoms_of_Multiple_Sclerosis.asp" target="TheNewWin" data-sid="164387" >Symptoms of Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Department of Veterans Affairs)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_92"></a>
+                            <section id="cat_92_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Diagnosis and Tests
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section92" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/"  data-sid="131195" data-org="NLM">Cerebrospinal Fluid (CSF) Analysis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/analisis-del-liquido-cefalorraquideo/" data-sid="131196">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/csf-immunoglobulin-g-igg-index/"  data-sid="132171" data-org="NLM">CSF Immunoglobulin G (IgG) Index</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/indice-de-igg-en-lcr/" data-sid="132190">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/presentations/100145_1.htm"  data-sid="97833" >CSF oligoclonal banding - series</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/esp_presentations/100145_1.htm" data-sid="97977">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed" target="TheNewWin" data-sid="14234" >How Is Multiple Sclerosis Diagnosed?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_78"></a>
+                            <section id="cat_78_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Treatments and Therapies
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section78" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/treating-ms/disease-modifying-therapies" target="TheNewWin" data-sid="38518" >Disease-Modifying Therapies</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nccih.nih.gov/health/providers/digest/multiple-sclerosis-and-complementary-health-approaches-science" target="TheNewWin" data-sid="164388" data-org="NCCIH">Multiple Sclerosis and Complementary Health Approaches: What the Science Says</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Center for Complementary and Integrative Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/diet-nutrition/vitamin-mineral-and-supplements" target="TheNewWin" data-sid="38519" >Supplements for Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_77"></a>
+                            <section id="cat_77_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Living With
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section77" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/treating-ms/advanced-care-needs" target="TheNewWin" data-sid="24275" >Advanced Multiple Sclerosis Care Needs</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/treating-ms/comprehensive-care" target="TheNewWin" data-sid="75681" >Comprehensive Care Approach to MS</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/diet-nutrition" target="TheNewWin" data-sid="75037" >Diet and Nutrition for Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.als.org/navigating-als/resources/fyi-dressing-ease-style-and-comfort" target="TheNewWin" data-sid="47831" >Dressing with Ease, Style, and Comfort</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (ALS Association)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/exercise" target="TheNewWin" data-sid="19848" >Exercising with Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/resources/financial-planning" target="TheNewWin" data-sid="74915" >Financial Planning for Living with MS</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://newsinhealth.nih.gov/2019/01/managing-multiple-sclerosis" target="TheNewWin" data-sid="133860" data-org="NIH">Managing Multiple Sclerosis: Treatment Can Delay Future Attacks</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://salud.nih.gov/recursos-de-salud/nih-noticias-de-salud/manejo-de-la-esclerosis-multiple" data-sid="133974">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/mobilityaids.html"  data-sid="52170" data-org="NLM">Mobility Aids: MedlinePlus Health Topic</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/mobilityaids.html" data-sid="104414">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/treating-ms/rehabilitation" target="TheNewWin" data-sid="38520" >Rehabilitation and Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/resources" target="TheNewWin" data-sid="75692" >Resources for People with MS</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/mobility-and-accessibility/staying-mobile" target="TheNewWin" data-sid="33491" >Staying Mobile with Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_47"></a>
+                            <section id="cat_47_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Related Issues
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section47" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/relationships" target="TheNewWin" data-sid="112438" >Building Relationships and MS</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://cdn.sanity.io/files/y936aps5/production/c1eb2e85aea829f3b911fcc585fa62cb33b36e02.pdf" target="TheNewWin" data-sid="35757" >But You Look So Good! (Common &quot;Invisible&quot; MS Symptoms)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                            
+                                                                - <span class="desccode">PDF</span>
+                                                            
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/ms-symptoms/depression" target="TheNewWin" data-sid="38517" >Depression and Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://cdn.sanity.io/files/y936aps5/production/aecdc13c9d92b721ef4b0be3dc8d14f20f5868f6.pdf" target="TheNewWin" data-sid="19859" >Guide for Support Partners</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                            
+                                                                - <span class="desccode">PDF</span>
+                                                            
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/who-gets-ms/how-ms-affects-the-black-community" target="TheNewWin" data-sid="107446" >How MS Affects the Black Community</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                            
+                                                                - <span class="desccode">PDF</span>
+                                                            
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/disorders/myoclonus" target="TheNewWin" data-sid="4933" data-org="NINDS">Myoclonus</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.ninds.nih.gov/es/health-information/disorders/mioclono" data-sid="163331">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/disorders/neuromyelitis-optica-spectrum-disorder" target="TheNewWin" data-sid="39348" data-org="NINDS">Neuromyelitis Optica Spectrum Disorder</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_42"></a>
+                            <section id="cat_42_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Specifics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section42" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/primary-progressive-ms" target="TheNewWin" data-sid="116028" >Primary Progressive Multiple Sclerosis (PPMS)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/relapse-remitting-ms" target="TheNewWin" data-sid="88438" >Relapsing-Remitting Multiple Sclerosis (RRMS)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/types-of-ms/secondary-progressive-ms" target="TheNewWin" data-sid="116025" >Secondary Progressive Multiple Sclerosis (SPMS)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_46"></a>
+                            <section id="cat_46_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Genetics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section46" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/genetics/condition/multiple-sclerosis/"  data-sid="124895" data-org="NLM">Multiple sclerosis: MedlinePlus Genetics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_94"></a>
+                            <section id="cat_94_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Videos and Tutorials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section94" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.va.gov/MS/MILITARY_SERVICE/YouTube_Multiple_Sclerosis_and_Me.asp" target="TheNewWin" data-sid="164389" >Multiple Sclerosis and Me</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Department of Veterans Affairs)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_79"></a>
+                            <section id="cat_79_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Statistics and Research
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section79" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/ms-research/research-news-progress" target="TheNewWin" data-sid="75019" >Research News and Progress</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.mayoclinic.org/diseases-conditions/multiple-sclerosis/expert-answers/vitamin-d-and-ms/faq-20058258?p=1" target="TheNewWin" data-sid="93792" >Vitamin D and MS: Is There Any Connection?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Mayo Foundation for Medical Education and Research)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://www.mayoclinic.org/es/diseases-conditions/multiple-sclerosis/expert-answers/vitamin-d-and-ms/faq-20058258?p=1" data-sid="129324">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_27"></a>
+                            <section id="cat_27_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Clinical Trials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section27" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://clinicaltrials.gov/search?cond=%22Multiple+Sclerosis%22&amp;aggFilters=status:not%20rec" target="TheNewWin" data-sid="27133" data-org="NIH">ClinicalTrials.gov: Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_59"></a>
+                            <section id="cat_59_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Journal Articles
+                                             
+                                            <span class="subheading">References and abstracts from MEDLINE/PubMed (National Library of Medicine)</span>
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section59" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42809446" target="TheNewWin" data-sid="1037" >Article: Autologous Hematopoietic Transplantation Reduces Brain Inflammatory and Axoglial Damage Biomarkers in...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42700861" target="TheNewWin" data-sid="1037" >Article: Primary results from the targeted exercise for African-Americans with multiple sclerosis...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42648013" target="TheNewWin" data-sid="1037" >Article: Exercise with motor cortex high-definition transcranial direct current stimulation enhances cardiovascular...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%22Multiple+Sclerosis%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+AND+%28patient+education+handout%5Bpt%5D+OR+guideline%5Bpt%5D+OR+clinical+trial%5Bpt%5D%29++NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+" target="TheNewWin" data-sid="1037" >Multiple Sclerosis -- see more articles</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_82"></a>
+                            <section id="cat_82_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Reference Desk
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section82" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/health-information/disorders/glossary-neurological-terms#spasticity" target="TheNewWin" data-sid="4825" data-org="NINDS">Spasticity</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institute of Neurological Disorders and Stroke)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_83"></a>
+                            <section id="cat_83_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Find an Expert
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section83" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ninds.nih.gov/" target="TheNewWin" data-sid="401" data-org="NINDS">National Institute of Neurological Disorders and Stroke</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/" target="TheNewWin" data-sid="3183" >National Multiple Sclerosis Society</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_8"></a>
+                            <section id="cat_8_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Children
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section8" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://kidshealth.org/en/parents/multiple-sclerosis.html" target="TheNewWin" data-sid="152582" >Multiple Sclerosis (For Parents)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Nemours Foundation)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://kidshealth.org/es/parents/multiple-sclerosis.html" data-sid="163916">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/who-gets-ms/pediatric-multiple-sclerosis" target="TheNewWin" data-sid="73250" >Pediatric Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="20" height="16" alt="Video" title="Video" src="https://medlineplus.gov/images/videocamera.gif" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_7"></a>
+                            <section id="cat_7_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Women
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section7" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nationalmssociety.org/managing-ms/living-with-ms/diet-exercise-and-healthy-behaviors/pregnancy" target="TheNewWin" data-sid="53359" >Family Planning and Pregnancy with Multiple Sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (National Multiple Sclerosis Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_69"></a>
+                            <section id="cat_69_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Patient Handouts
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section69" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003428.htm"  data-sid="83307" >Cerebral spinal fluid (CSF) collection</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003428.htm" data-sid="62283">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003631.htm"  data-sid="83327" >CSF oligoclonal banding</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003631.htm" data-sid="84506">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/patientinstructions/000133.htm"  data-sid="84011" >Daily bowel care program</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/patientinstructions/000133.htm" data-sid="86685">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/000737.htm"  data-sid="81511" >Multiple sclerosis</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/000737.htm" data-sid="84584">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/patientinstructions/000129.htm"  data-sid="84007" >Multiple sclerosis - discharge</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/patientinstructions/000129.htm" data-sid="86681">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+
+            </div>
+
+            <div class="side">
+                <aside>
+
+                    
+                    <section id="ht-img-section">
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                 <h2>Topic Image</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                <img src="https://medlineplus.gov/images/MultipleSclerosis.jpg" title="Multiple Sclerosis" alt="Multiple Sclerosis" />
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="encyclopedia-box">
+                        <div class="side-section">
+                            <div class="section-header red">
+                                <h2>MEDICAL ENCYCLOPEDIA</h2>
+                            </div>
+                            <div id="more_encyclopedia" class="section-body">
+                                <ul>
+                                    
+                                    <li><a data-sid="83621" href="https://medlineplus.gov/ency/article/003926.htm">BAER - brainstem auditory evoked response</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83307" href="https://medlineplus.gov/ency/article/003428.htm">Cerebral spinal fluid (CSF) collection</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83323" href="https://medlineplus.gov/ency/article/003625.htm">CSF cell count</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83187" href="https://medlineplus.gov/ency/article/003370.htm">CSF myelin basic protein</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83327" href="https://medlineplus.gov/ency/article/003631.htm">CSF oligoclonal banding</a></li>
+                                    
+                                    
+                                    <li><a data-sid="97833" href="https://medlineplus.gov/ency/presentations/100145_1.htm">CSF oligoclonal banding - series</a></li>
+                                    
+                                    
+                                    <li><a data-sid="84011" href="https://medlineplus.gov/ency/patientinstructions/000133.htm">Daily bowel care program</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83386" href="https://medlineplus.gov/ency/article/003791.htm">Head MRI</a></li>
+                                    
+                                    
+                                    <li><a data-sid="81511" href="https://medlineplus.gov/ency/article/000737.htm">Multiple sclerosis</a></li>
+                                    
+                                    
+                                    <li><a data-sid="84007" href="https://medlineplus.gov/ency/patientinstructions/000129.htm">Multiple sclerosis - discharge</a></li>
+                                    
+                                </ul><ul class="more-links">
+                                    
+                                    
+                                    <li><a data-sid="165897" href="https://medlineplus.gov/ency/article/007809.htm">Neuromyelitis optica spectrum disorder</a></li>
+                                    
+                                    
+                                    <li><a data-sid="81544" href="https://medlineplus.gov/ency/article/000741.htm">Optic neuritis</a></li>
+                                    
+                                    
+                                    <li><a data-sid="82491" href="https://medlineplus.gov/ency/article/001637.htm">Palatal myoclonus</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83917" href="https://medlineplus.gov/ency/patientinstructions/000065.htm">Swallowing problems</a></li>
+                                    
+                                    
+                                </ul>
+                                
+                                <div aria-live="polite" class="live-area hide-offscreen"></div>
+                                <button class="more-btn" role="button" aria-controls="more_encyclopedia" type="submit">
+                                    <span class="more">Show More</span><span class="more icon icon-more"></span>
+                                    <span class="less">Show Less</span><span class="less icon icon-more"></span>
+                                </button>
+                                
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+
+                    
+                    <section  id="primary-institute-section">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>National Institutes of Health</h2>
+                            </div>
+                            <div class="section-body">
+                              
+                                The primary NIH organization for research on
+                                <span class="italic">Multiple Sclerosis</span> is the
+                                <a href="http://www.ninds.nih.gov/" target="TheNewWin">National Institute of Neurological Disorders and Stroke</a>
+                              
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+                    <section id="magazine-box">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>NIH MedlinePlus Magazine</h2>
+                            </div>
+                            <div id="more_magazine" class="section-body">
+                              <ul>
+                                  
+                                  <li><a data-sid="156073" href="https://magazine.medlineplus.gov/article/cnns-john-king-isnt-letting-multiple-sclerosis-slow-him-down" target="_blank">CNN&#x27;s John King Isn&#x27;t Letting Multiple Sclerosis Slow Him Down</a></li>
+                                  
+                                  
+                                  <li><a data-sid="156071" href="https://magazine.medlineplus.gov/article/multiple-sclerosis-what-you-need-to-know" target="_blank">Multiple Sclerosis: What You Need to Know</a></li>
+                                  
+                                  
+                              </ul>
+                              
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    <section>
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                <h2>Disclaimers</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                
+                                MedlinePlus links to health information from the National Institutes of Health and other federal government agencies. MedlinePlus also links to health information from non-government Web sites. See our <a href="https://medlineplus.gov/disclaimers.html">disclaimer</a> about external links and our <a href="https://medlineplus.gov/criteria.html">quality guidelines</a>.
+                                
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+
+            <div class="page-action-bottom">
+              <div class="page-actions"></div>
+            </div>
+        </article>
+
+                </div>
+			
+			<p>The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.</p>
+			
+			
+			<div id="citation-how-to">
+			<button><span>Learn how to cite this page</span></button>
+			</div>
+			
+            </div>
+
+            <footer>
+                <div id="mplus-footer">
+                    <div class="footer1">
+
+                        <ul class="secondarynav">
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+			    <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                            <li><a href="https://medlineplus.gov/sitemap.html">Site Map</a></li>
+                            
+                            
+                              <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/multiplesclerosis.html" target="_blank"><span>Customer Support</span></a></li>
+                            
+                        </ul>
+
+
+          <ul class="follow-footer">
+                <li>
+                    <a href="https://medlineplus.gov/rss.html" class="follow-item">Subscribe to RSS<img src="https://medlineplus.gov/images/feed.png" class="social-media-toolkit-icon" alt="RSS" title="RSS"></a>
+                </li>
+                
+				<li>
+					<a href="https://www.nlm.nih.gov/socialmedia/index.html" class="follow-item" target='_blank'>Connect with NLM </a>
+				</li>
+                
+          </ul>
+                    </div>
+
+                    <div class="footer2">
+                        <ul>
+							
+							
+							<li><a href=" https://www.nlm.nih.gov/web_policies.html" target='_blank'>NLM Web Policies</a></li>
+							
+                            <li><a href="https://medlineplus.gov/about/using/usingcontent/" >Copyright</a></li>
+							
+                            <li><a href="https://medlineplus.gov/accessibility.html">Accessibility</a></li>
+                            <li><a href="https://medlineplus.gov/about/using/criteria/">Guidelines for Links</a></li>
+                            <li><a href="https://medlineplus.gov/plugins.html">Viewers & Players</a></li>
+							<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" target="_blank">HHS Vulnerability Disclosure</a></li>
+                            
+                            <li><a href="https://medlineplus.gov/medlineplus-connect/">MedlinePlus Connect for EHRs</a></li>
+                            <li><a href="https://medlineplus.gov/about/developers/">For Developers</a></li>
+                            
+                        </ul>
+
+                        <div class="address">
+                            <a href="https://www.nlm.nih.gov" target="_blank">National Library of Medicine</a>
+                            <span>8600 Rockville Pike, Bethesda, MD 20894</span>
+                            <a href="https://www.hhs.gov" target="_blank">U.S. Department of Health and Human Services</a>
+                            <a href="https://www.nih.gov" target="_blank">National Institutes of Health</a>
+                            
+                        </div>
+
+                    
+                        <div class="date">						
+														
+                            
+							
+                            <span id="lastupdate">Last updated September 17, 2026</span>
+							
+                            
+							
+                        </div>
+                    
+
+                        <div class="return-top"><a href="#top" title="Return to top"><img class="return-top-icon" alt="Return to top" src="https://medlineplus.gov/images/return-top.png"></a></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        
+        <script src="https://medlineplus.gov/jslib/jquery-3.6.0.min.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-frontend-controls-new.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-share.js?id=1112022" type="text/javascript"></script>
+        <!--[if lte IE 9]><script src="//www.nlm.nih.gov/medlineplus/jslib/jquery.placeholder.js" type="text/javascript"></script><![endif]-->
+        <script src="https://medlineplus.gov/jslib/control.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/uswds/js/uswds.min.js" type="text/javascript"></script>
+        
+
+        
+<script type='application/ld+json'>
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Multiple Sclerosis",
+    "description": "Multiple sclerosis (MS) slows down or blocks messages between the brain and body. MS can be mild or severe. Learn about MS symptoms and treatment.",
+    "mainContentOfPage": "What is multiple sclerosis?\u000A\u000AMultiple sclerosis (MS) is a disease that affects your brain and spinal cord, also called the central nervous system. MS damages myelin, the protective coating around your nerve cells. Myelin helps nerves send messages quickly. When it\u0027s damaged, messages between your brain and body slow down or get blocked. This leads to MS symptoms.\u000A\u000AWhat are the types of multiple sclerosis?\u000A\u000ANot everyone with MS has the same experience. MS is grouped into types based on how the disease changes over time. Types of MS include:\u000A\u000A\u000ARelapsing\u002Dremitting MS. The most common type. People have flare\u002Dups of new or worsening symptoms (relapses), followed by periods of recovery with few or no symptoms.\u000ASecondary\u002Dprogressive MS. Some people with relapse\u002Dremitting MS later develop this type. Symptoms slowly get worse over time, with fewer or no recovery periods.\u000APrimary\u002Dprogressive MS. Symptoms slowly worsen from the start, without clear relapses or periods of recovery.\u000AClinically isolated syndrome. A single episode of symptoms like MS that last at least 24 hours. It may be an early sign of MS, but not everyone develops MS afterward.\u000ARadiologically isolated syndrome. Brain changes that look like MS show up on an MRI, but the person has no symptoms. Some people go on to develop MS symptoms, and some do not.\u000A\u000A\u000AWhat causes multiple sclerosis?\u000A\u000ANo one knows the exact cause of MS. Many believe it is an autoimmune disease. This means your immune system mistakenly attacks healthy cells. In MS, the immune system attacks myelin.\u000A\u000ASeveral factors may work together to raise the risk of MS, including:\u000A\u000A\u000AA previous infection with Epstein\u002DBarr virus, which is the most common cause of mononucleosis (mono).\u000AEnvironmental influences, such as smoking, little sun exposure, or low levels of vitamin D.\u000AGenetic factors, such as certain genes. These are parts of DNA in your cells that are passed down from your parents. Having certain genes may increase your risk of MS, but not everyone with these genes gets the disease.\u000AA family history of MS, meaning having a close relative who has been diagnosed with MS.\u000AYour sex, since MS is two to three times more common in women than in men.\u000AYour age, since MS most often begins between the ages of 20 and 40.\u000A\u000A\u000AWhat are the symptoms of multiple sclerosis?\u000A\u000AMS symptoms vary from person to person. Some people have mild symptoms, while others may have more serious problems. Symptoms depend on which nerves are affected. Common symptoms may include:\u000A\u000A\u000ABlurry or double vision, or eye pain (often due to optic neuritis)\u000ATrouble with bladder control\u000AMuscle weakness\u000AMuscle stiffness or spasms\u000ATrouble with coordination, walking, or balance\u000ANumbness, tingling, or a \u0022pins and needles\u0022 feeling\u000AThinking or memory problems\u000AFatigue\u000ADizziness or vertigo\u000AMood changes\u000A\u000A\u000AHow is multiple sclerosis diagnosed?\u000A\u000AThere is no specific test for MS. Your health care provider may use several tools to make a diagnosis, including:\u000A\u000A\u000AA review of your health history and symptoms\u000AA physical exam and neurological exam, which checks your reflexes, strength, and senses\u000AAn MRI scan to look for damage in the brain and spinal cord\u000ABlood tests to rule out other conditions\u000AA lumbar puncture (spinal tap) to check fluid around your brain and spinal cord for signs of MS\u000A\u000A\u000AWhat are the treatments for multiple sclerosis?\u000A\u000AThere is no cure for MS, but treatment can help manage symptoms and slow the disease. Treatments may include:\u000A\u000A\u000ADisease\u002Dmodifying medicines. These help slow MS and reduce relapses. They may be taken as pills, injections, or infusions.\u000AMedicines for symptoms, such as muscle stiffness or pain.\u000APhysical and occupational therapy help with movement, strength, and daily activities.\u000A\u000A\u000ALiving with MS can affect how you feel emotionally. To help you cope with these changes, try to reduce stress, connect with supportive people, eat healthy foods, and stay as active as you comfortably can.\u000A\u000ANIH: National Institute of Neurological Disorders and Stroke",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "contentUrl": "https://medlineplus.gov/images/MultipleSclerosis.jpg"
+    },
+    "url": "https://medlineplus.gov/multiplesclerosis.html"
+  }
+]
+</script>
+
+    </body>
+</html>

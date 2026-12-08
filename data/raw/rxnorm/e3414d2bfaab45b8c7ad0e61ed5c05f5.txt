@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"40048","name":"carboplatin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

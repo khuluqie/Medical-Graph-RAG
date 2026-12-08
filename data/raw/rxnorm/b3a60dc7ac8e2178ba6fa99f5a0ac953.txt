@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"151568","name":"Cyklokapron","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"883827","name":"Lysteda","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

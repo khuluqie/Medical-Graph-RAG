@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"68442","name":"filgrastim","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

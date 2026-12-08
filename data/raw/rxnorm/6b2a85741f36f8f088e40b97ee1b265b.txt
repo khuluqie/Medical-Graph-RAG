@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4450","name":"fluconazole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

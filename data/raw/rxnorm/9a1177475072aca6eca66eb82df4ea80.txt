@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"11202","name":"vincristine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

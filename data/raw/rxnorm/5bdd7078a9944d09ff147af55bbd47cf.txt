@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"1304996","name":"Marqibo","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"227575","name":"Vincasar","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

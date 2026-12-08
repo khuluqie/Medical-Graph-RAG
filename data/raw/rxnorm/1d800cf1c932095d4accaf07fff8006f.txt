@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"281","name":"acyclovir","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

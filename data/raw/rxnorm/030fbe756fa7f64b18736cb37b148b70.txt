@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"617716","name":"Emsam","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"643054","name":"Zelapar","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

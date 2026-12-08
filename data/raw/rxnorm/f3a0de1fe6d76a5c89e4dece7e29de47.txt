@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"276237","name":"emtricitabine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

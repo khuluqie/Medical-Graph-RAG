@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"39786","name":"venlafaxine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

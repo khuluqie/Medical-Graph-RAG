@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"358258","name":"bortezomib","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

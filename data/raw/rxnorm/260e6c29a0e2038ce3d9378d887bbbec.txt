@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"354770","name":"natalizumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

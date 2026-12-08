@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"20610","name":"cetirizine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

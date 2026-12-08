@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"11413","name":"zidovudine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

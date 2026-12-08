@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"10395","name":"tetracycline","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

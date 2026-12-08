@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"6851","name":"methotrexate","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

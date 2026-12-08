@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"302379","name":"omalizumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

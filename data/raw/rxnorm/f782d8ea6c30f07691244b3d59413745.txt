@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"86009","name":"insulin lispro","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

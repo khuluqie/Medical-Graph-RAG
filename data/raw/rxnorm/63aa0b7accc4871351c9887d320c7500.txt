@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"2598","name":"clonazepam","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

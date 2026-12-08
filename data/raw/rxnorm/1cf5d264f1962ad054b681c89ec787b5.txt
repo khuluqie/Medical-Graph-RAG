@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"21212","name":"clarithromycin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

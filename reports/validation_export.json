@@ -1,0 +1,281 @@
+{
+  "status": "perlu_perhatian",
+  "jumlah_node_pengetahuan": 1869,
+  "jumlah_relasi": 4020,
+  "jumlah_dokumen": 160,
+  "jumlah_potongan": 545,
+  "jumlah_pertanyaan": 180,
+  "kegagalan": [],
+  "peringatan": [
+    "distribusi_jenis_node",
+    "komponen_graph_terpisah"
+  ],
+  "pemeriksaan": {
+    "jumlah_node_unik": {
+      "status": "pass",
+      "value": 1869,
+      "detail": "Minimal 1500 node pengetahuan unik (ideal 1500-2500)."
+    },
+    "jumlah_relasi": {
+      "status": "pass",
+      "value": 4020,
+      "detail": "Minimal 4000 relasi valid (ideal 4000-8000)."
+    },
+    "jumlah_dokumen": {
+      "status": "pass",
+      "value": 160,
+      "detail": "Rentang target 150-250."
+    },
+    "jumlah_potongan": {
+      "status": "pass",
+      "value": 545,
+      "detail": "Rentang target 500-1000."
+    },
+    "jumlah_pertanyaan": {
+      "status": "pass",
+      "value": 180,
+      "detail": "Rentang target 150-200."
+    },
+    "duplikasi_id_node": {
+      "status": "pass",
+      "value": [],
+      "detail": "Duplikasi ID node tidak boleh ada."
+    },
+    "duplikasi_id_relasi": {
+      "status": "pass",
+      "value": [],
+      "detail": "Duplikasi ID relasi tidak boleh ada."
+    },
+    "relasi_node_tidak_ada": {
+      "status": "pass",
+      "value": [],
+      "detail": "Relasi harus menunjuk node yang tersedia."
+    },
+    "jenis_relasi_tidak_dikenal": {
+      "status": "pass",
+      "value": [],
+      "detail": "Semua jenis relasi harus terdaftar."
+    },
+    "node_tanpa_relasi": {
+      "status": "pass",
+      "value": {
+        "jumlah": 0,
+        "contoh": [],
+        "persentase": 0.0
+      },
+      "detail": "Node pengetahuan sebaiknya memiliki minimal satu relasi."
+    },
+    "node_tanpa_sumber": {
+      "status": "pass",
+      "value": {
+        "jumlah": 0,
+        "contoh": []
+      },
+      "detail": "Setiap node pengetahuan harus memiliki URL sumber."
+    },
+    "dokumen_tanpa_potongan": {
+      "status": "pass",
+      "value": [],
+      "detail": "Setiap dokumen harus memiliki potongan."
+    },
+    "potongan_tanpa_induk": {
+      "status": "pass",
+      "value": [],
+      "detail": "Setiap potongan harus memiliki dokumen induk."
+    },
+    "entitas_disebutkan_tanpa_relasi": {
+      "status": "pass",
+      "value": {
+        "jumlah": 0,
+        "contoh": []
+      },
+      "detail": "Entitas yang disebut dokumen harus ada dan memiliki relasi graph."
+    },
+    "distribusi_jenis_node": {
+      "status": "warning",
+      "value": {
+        "jumlah": {
+          "SistemTubuh": 14,
+          "Organ": 96,
+          "Mikroorganisme": 114,
+          "Penyakit": 128,
+          "ZatAktif": 150,
+          "Obat": 200,
+          "Penyebab": 150,
+          "FaktorRisiko": 183,
+          "Komplikasi": 24,
+          "Pengobatan": 150,
+          "KondisiMedis": 100,
+          "Gejala": 350,
+          "PemeriksaanMedis": 120,
+          "Pencegahan": 90
+        },
+        "di_luar_target": {
+          "Pencegahan": {
+            "actual": 90,
+            "target": [
+              100,
+              150
+            ]
+          },
+          "Komplikasi": {
+            "actual": 24,
+            "target": [
+              100,
+              150
+            ]
+          }
+        }
+      },
+      "detail": "Distribusi node dibandingkan dengan rentang target PRD."
+    },
+    "distribusi_jenis_relasi": {
+      "status": "pass",
+      "value": {
+        "jumlah": {
+          "ORGAN_DALAM_SISTEM": 85,
+          "PENYAKIT_PADA_SISTEM": 138,
+          "OBAT_MENGANDUNG_ZAT_AKTIF": 200,
+          "DISEBABKAN_OLEH": 163,
+          "DIPICU_OLEH": 215,
+          "MENYEBABKAN_KOMPLIKASI": 28,
+          "MERUPAKAN_SUBKELAS_DARI": 198,
+          "DIOBATI_DENGAN": 262,
+          "KOMPLIKASI_PADA_ORGAN": 6,
+          "MEMILIKI_GEJALA": 522,
+          "GEJALA_PADA_ORGAN": 20,
+          "DIDIAGNOSIS_DENGAN": 195,
+          "DIOLEH_MIKROORGANISME": 110,
+          "DICEGAH_DENGAN": 97,
+          "PENYAKIT_MENGGUNAKAN_OBAT": 3,
+          "TERKAIT_KONDISI_MEDIS": 152,
+          "DIDOKUMENTASIKAN_DALAM": 195,
+          "MEMILIKI_POTONGAN": 545,
+          "POTONGAN_MENYEBUTKAN_ENTITAS": 495,
+          "DOKUMEN_MENDESKRIPSIKAN_ENTITAS": 391
+        },
+        "jenis_tidak_terpakai": [
+          "FAKTORRISIKO_TERKAIT_KONDISI",
+          "PERTANYAAN_MENGGUNAKAN_DOKUMEN"
+        ]
+      },
+      "detail": "Distribusi relasi berdasarkan jenis terdaftar."
+    },
+    "komponen_graph_terpisah": {
+      "status": "warning",
+      "value": {
+        "jumlah_komponen_semua_node": 181,
+        "ukuran_terbesar": [
+          2574,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "jumlah_komponen_node_pengetahuan": 1,
+        "ukuran_pengetahuan_terbesar": [
+          1869
+        ]
+      },
+      "detail": "Komponen terhubung dihitung dengan relasi tanpa arah."
+    },
+    "node_derajat_tertinggi": {
+      "status": "pass",
+      "value": [
+        {
+          "id_node": "PENYAKIT_penyakit_arteri_koroner",
+          "nama": "Penyakit arteri koroner",
+          "derajat": 430
+        },
+        {
+          "id_node": "PENYAKIT_congestive_heart_failure",
+          "nama": "congestive heart failure",
+          "derajat": 143
+        },
+        {
+          "id_node": "PENYAKIT_kanker_usus_besar",
+          "nama": "Kanker usus besar",
+          "derajat": 137
+        },
+        {
+          "id_node": "PENYAKIT_stroke",
+          "nama": "stroke",
+          "derajat": 112
+        },
+        {
+          "id_node": "PENYAKIT_tekanan_darah_tinggi",
+          "nama": "Tekanan darah tinggi",
+          "derajat": 95
+        },
+        {
+          "id_node": "PENYAKIT_hipertensi_paru_tromboemboli_kronis",
+          "nama": "Hipertensi paru tromboemboli kronis",
+          "derajat": 88
+        },
+        {
+          "id_node": "FAKTORRISIKO_stres",
+          "nama": "stres",
+          "derajat": 82
+        },
+        {
+          "id_node": "PENYAKIT_covid_19",
+          "nama": "Covid-19",
+          "derajat": 80
+        },
+        {
+          "id_node": "PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2",
+          "nama": "Sindrom kanker payudara dan ovarium herediter BRCA2",
+          "derajat": 80
+        },
+        {
+          "id_node": "PENYAKIT_sindrom_iritasi_usus",
+          "nama": "sindrom iritasi usus",
+          "derajat": 74
+        },
+        {
+          "id_node": "ORGAN_brain",
+          "nama": "Brain",
+          "derajat": 67
+        },
+        {
+          "id_node": "PENYAKIT_fibrilasi_atrial",
+          "nama": "Fibrilasi atrial",
+          "derajat": 62
+        },
+        {
+          "id_node": "PENYAKIT_diabetes_melitus_tipe_2",
+          "nama": "Diabetes melitus tipe 2",
+          "derajat": 56
+        },
+        {
+          "id_node": "KONDISIMEDIS_sindrom_koroner_akut",
+          "nama": "Sindrom koroner akut",
+          "derajat": 52
+        },
+        {
+          "id_node": "ORGAN_artery_disease",
+          "nama": "artery disease",
+          "derajat": 48
+        }
+      ],
+      "detail": "Lima belas node dengan derajat relasi tertinggi."
+    },
+    "persentase_fakta_terverifikasi": {
+      "status": "pass",
+      "value": {
+        "relasi_terverifikasi": 3342,
+        "relasi_total": 4020,
+        "persentase_relasi": 83.13,
+        "node_terverifikasi": 1806,
+        "node_total": 1869,
+        "persentase_node": 96.63
+      },
+      "detail": "Fakta terverifikasi memiliki referensi sumber nyata; sisanya diberi status perlu_verifikasi."
+    }
+  }
+}

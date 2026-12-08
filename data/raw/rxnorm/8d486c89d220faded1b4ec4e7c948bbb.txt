@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"40790","name":"pantoprazole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

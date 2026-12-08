@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"25789","name":"glimepiride","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

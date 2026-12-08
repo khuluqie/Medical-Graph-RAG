@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"282388","name":"imatinib","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,382 @@
+{
+  "missing_total": 109,
+  "label_mismatch": 109,
+  "label_match_but_missing": 0,
+  "mismatch_breakdown": {
+    "PENYAKIT_PADA_SISTEM": 10,
+    "GEJALA_PADA_ORGAN": 2,
+    "KOMPLIKASI_PADA_ORGAN": 2,
+    "MERUPAKAN_SUBKELAS_DARI": 8,
+    "MEMILIKI_GEJALA": 60,
+    "DIOLEH_MIKROORGANISME": 2,
+    "DIDIAGNOSIS_DENGAN": 15,
+    "PENYAKIT_MENGGUNAKAN_OBAT": 2,
+    "MENYEBABKAN_KOMPLIKASI": 2,
+    "DISEBABKAN_OLEH": 4,
+    "DIPICU_OLEH": 1,
+    "DICEGAH_DENGAN": 1
+  },
+  "mismatch_sample": [
+    {
+      "id_relasi": "REL_000143",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_malaria_plasmodium_falciparum",
+      "id_target": "SISTEMTUBUH_sistem_imun"
+    },
+    {
+      "id_relasi": "REL_000145",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "SISTEMTUBUH_sistem_imun"
+    },
+    {
+      "id_relasi": "REL_000147",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_campak",
+      "id_target": "SISTEMTUBUH_sistem_imun"
+    },
+    {
+      "id_relasi": "REL_000152",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_penyakit_hansen",
+      "id_target": "SISTEMTUBUH_sistem_imun"
+    },
+    {
+      "id_relasi": "REL_000153",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_batuk_rejan",
+      "id_target": "SISTEMTUBUH_sistem_imun"
+    },
+    {
+      "id_relasi": "REL_000173",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Organ"
+      ],
+      "id_sumber": "ORGAN_kanker_kandung_kemih",
+      "id_target": "SISTEMTUBUH_sistem_urinaria"
+    },
+    {
+      "id_relasi": "REL_000179",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Organ"
+      ],
+      "id_sumber": "ORGAN_tendinitis",
+      "id_target": "SISTEMTUBUH_sistem_muskuloskeletal"
+    },
+    {
+      "id_relasi": "REL_000208",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Organ"
+      ],
+      "id_sumber": "ORGAN_retinopati_diabetes",
+      "id_target": "SISTEMTUBUH_sistem_indra_penglihatan"
+    },
+    {
+      "id_relasi": "REL_000214",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Organ"
+      ],
+      "id_sumber": "ORGAN_kanker_payudara",
+      "id_target": "SISTEMTUBUH_sistem_reproduksi"
+    },
+    {
+      "id_relasi": "REL_000216",
+      "type": "PENYAKIT_PADA_SISTEM",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Organ"
+      ],
+      "id_sumber": "ORGAN_kanker_prostat",
+      "id_target": "SISTEMTUBUH_sistem_reproduksi"
+    },
+    {
+      "id_relasi": "REL_000555",
+      "type": "GEJALA_PADA_ORGAN",
+      "expected_source_label": [
+        "Gejala"
+      ],
+      "actual_source_label": [
+        "Komplikasi"
+      ],
+      "id_sumber": "KOMPLIKASI_gagal_jantung",
+      "id_target": "ORGAN_jantung"
+    },
+    {
+      "id_relasi": "REL_000796",
+      "type": "KOMPLIKASI_PADA_ORGAN",
+      "expected_source_label": [
+        "Komplikasi"
+      ],
+      "actual_source_label": [
+        "Gejala"
+      ],
+      "id_sumber": "GEJALA_pneumonia_virus",
+      "id_target": "ORGAN_paru_paru_manusia"
+    },
+    {
+      "id_relasi": "REL_001045",
+      "type": "MERUPAKAN_SUBKELAS_DARI",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_malaria_plasmodium_falciparum",
+      "id_target": "KONDISIMEDIS_malaria"
+    },
+    {
+      "id_relasi": "REL_001068",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_demam_terus_menerus"
+    },
+    {
+      "id_relasi": "REL_001069",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_letargi"
+    },
+    {
+      "id_relasi": "REL_001070",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_sakit_kepala"
+    },
+    {
+      "id_relasi": "REL_001071",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_konstipasi"
+    },
+    {
+      "id_relasi": "REL_001072",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_ruam"
+    },
+    {
+      "id_relasi": "REL_001073",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_bradikardia"
+    },
+    {
+      "id_relasi": "REL_001074",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_muka_pucat"
+    },
+    {
+      "id_relasi": "REL_001075",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_pendarahan_gastrointestinal"
+    },
+    {
+      "id_relasi": "REL_001077",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_perforasi_usus"
+    },
+    {
+      "id_relasi": "REL_001078",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_insomnia"
+    },
+    {
+      "id_relasi": "REL_001079",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_distensi_abdomen"
+    },
+    {
+      "id_relasi": "REL_001081",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_kebingungan_kesadaran"
+    },
+    {
+      "id_relasi": "REL_001082",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_delusi"
+    },
+    {
+      "id_relasi": "REL_001083",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_hepatomegali"
+    },
+    {
+      "id_relasi": "REL_001084",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_splenomegali"
+    },
+    {
+      "id_relasi": "REL_001086",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_sujud"
+    },
+    {
+      "id_relasi": "REL_001087",
+      "type": "MEMILIKI_GEJALA",
+      "expected_source_label": [
+        "Penyakit"
+      ],
+      "actual_source_label": [
+        "Mikroorganisme"
+      ],
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_diare"
+    }
+  ],
+  "matched_sample": []
+}

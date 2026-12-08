@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4179","name":"etoposide","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

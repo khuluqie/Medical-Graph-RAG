@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"84857","name":"anastrozole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"1651267","name":"Stiolto","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""},{"rxcui":"274535","name":"Spiriva","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

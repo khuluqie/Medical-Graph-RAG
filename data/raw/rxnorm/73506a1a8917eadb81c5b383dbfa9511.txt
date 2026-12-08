@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"52175","name":"losartan","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4917","name":"nitroglycerin","synonym":"glyceryl trinitrate","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

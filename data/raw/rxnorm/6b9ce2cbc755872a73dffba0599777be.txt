@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"8410","name":"alteplase","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

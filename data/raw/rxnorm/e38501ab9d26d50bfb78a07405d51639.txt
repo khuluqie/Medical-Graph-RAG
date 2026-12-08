@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"61381","name":"olanzapine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

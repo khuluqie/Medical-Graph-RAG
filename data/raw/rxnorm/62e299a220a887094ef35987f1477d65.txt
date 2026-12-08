@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"68244","name":"lamivudine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

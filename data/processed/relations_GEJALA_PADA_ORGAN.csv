@@ -1,0 +1,21 @@
+id_relasi,id_sumber,id_target,sumber_referensi,tingkat_verifikasi,catatan
+REL_000555,KOMPLIKASI_gagal_jantung,ORGAN_jantung,https://www.wikidata.org/wiki/Q181754,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000761,GEJALA_sakit_perut,ORGAN_abdomen,https://www.wikidata.org/wiki/Q183425,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000763,GEJALA_pneumonia_virus,ORGAN_paru_paru_manusia,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000765,GEJALA_cedera_otak,ORGAN_otak,https://www.wikidata.org/wiki/Q720026,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000774,GEJALA_gangguan_neurologis,ORGAN_sistem_saraf,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000831,GEJALA_nyeri_prekordial,ORGAN_prekordium,https://www.wikidata.org/wiki/Q21120264,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_000868,GEJALA_hepatitis,ORGAN_hati,https://www.wikidata.org/wiki/Q131742,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001076,GEJALA_pendarahan_gastrointestinal,ORGAN_saluran_pencernaan,https://www.wikidata.org/wiki/Q1495657,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001080,GEJALA_distensi_abdomen,ORGAN_abdomen,https://www.wikidata.org/wiki/Q2536390,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001085,GEJALA_splenomegali,ORGAN_limpa,https://www.wikidata.org/wiki/Q1129121,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001161,GEJALA_sirosis_hati,ORGAN_hati,https://www.wikidata.org/wiki/Q147778,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001183,GEJALA_perforasi_septum_hidung,ORGAN_septum_nasal,https://www.wikidata.org/wiki/Q3899830,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001203,KONDISIMEDIS_artritis,ORGAN_sendi,https://www.wikidata.org/wiki/Q170990,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001236,GEJALA_artritis_reumatoid,ORGAN_sendi,https://www.wikidata.org/wiki/Q187255,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001333,GEJALA_nyeri_punggung,ORGAN_punggung,https://www.wikidata.org/wiki/Q5781808,perlu_verifikasi,Lokasi anatomi gejala menurut Wikidata P927.
+REL_001356,GEJALA_radang_otak,ORGAN_otak,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.
+REL_001357,GEJALA_perubahan_suasana_hati_dan_kepribadian,ORGAN_hati,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.
+REL_001358,GEJALA_ptosis_kelopak_mata,ORGAN_mata,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.
+REL_001359,GEJALA_efusi_sendi,ORGAN_sendi,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.
+REL_001360,GEJALA_nyeri_tulang,ORGAN_tulang,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.

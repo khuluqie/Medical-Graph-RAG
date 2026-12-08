@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"3264","name":"dexamethasone","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"5093","name":"haloperidol","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

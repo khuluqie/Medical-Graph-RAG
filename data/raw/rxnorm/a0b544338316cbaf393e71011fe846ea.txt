@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"36117","name":"salmeterol","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

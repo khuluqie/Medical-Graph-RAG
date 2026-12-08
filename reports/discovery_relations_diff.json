@@ -1,0 +1,204 @@
+{
+  "csv_rows": 4020,
+  "db_relationships": 3911,
+  "missing_in_db": 109,
+  "extra_in_db": 0,
+  "missing_per_type": {
+    "PENYAKIT_PADA_SISTEM": 10,
+    "GEJALA_PADA_ORGAN": 2,
+    "KOMPLIKASI_PADA_ORGAN": 2,
+    "MERUPAKAN_SUBKELAS_DARI": 8,
+    "MEMILIKI_GEJALA": 60,
+    "DIOLEH_MIKROORGANISME": 2,
+    "DIDIAGNOSIS_DENGAN": 15,
+    "PENYAKIT_MENGGUNAKAN_OBAT": 2,
+    "MENYEBABKAN_KOMPLIKASI": 2,
+    "DISEBABKAN_OLEH": 4,
+    "DIPICU_OLEH": 1,
+    "DICEGAH_DENGAN": 1
+  },
+  "missing_endpoint_nodes_absent_in_db": [],
+  "missing_sample": [
+    {
+      "id_relasi": "REL_000143",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "MIKROORGANISME_malaria_plasmodium_falciparum",
+      "id_target": "SISTEMTUBUH_sistem_imun",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit infeksi."
+    },
+    {
+      "id_relasi": "REL_000145",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "SISTEMTUBUH_sistem_imun",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit infeksi."
+    },
+    {
+      "id_relasi": "REL_000147",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "MIKROORGANISME_campak",
+      "id_target": "SISTEMTUBUH_sistem_imun",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit infeksi."
+    },
+    {
+      "id_relasi": "REL_000152",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "MIKROORGANISME_penyakit_hansen",
+      "id_target": "SISTEMTUBUH_sistem_imun",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit infeksi."
+    },
+    {
+      "id_relasi": "REL_000153",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "MIKROORGANISME_batuk_rejan",
+      "id_target": "SISTEMTUBUH_sistem_imun",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit infeksi."
+    },
+    {
+      "id_relasi": "REL_000173",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "ORGAN_kanker_kandung_kemih",
+      "id_target": "SISTEMTUBUH_sistem_urinaria",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit ginjal dan saluran kemih."
+    },
+    {
+      "id_relasi": "REL_000179",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "ORGAN_tendinitis",
+      "id_target": "SISTEMTUBUH_sistem_muskuloskeletal",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit muskuloskeletal."
+    },
+    {
+      "id_relasi": "REL_000208",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "ORGAN_retinopati_diabetes",
+      "id_target": "SISTEMTUBUH_sistem_indra_penglihatan",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit mata dan telinga."
+    },
+    {
+      "id_relasi": "REL_000214",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "ORGAN_kanker_payudara",
+      "id_target": "SISTEMTUBUH_sistem_reproduksi",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit reproduksi."
+    },
+    {
+      "id_relasi": "REL_000216",
+      "jenis_relasi": "PENYAKIT_PADA_SISTEM",
+      "id_sumber": "ORGAN_kanker_prostat",
+      "id_target": "SISTEMTUBUH_sistem_reproduksi",
+      "sumber_referensi": "https://medlineplus.gov/healthtopics.html",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Kategori sumber: Penyakit reproduksi."
+    },
+    {
+      "id_relasi": "REL_000555",
+      "jenis_relasi": "GEJALA_PADA_ORGAN",
+      "id_sumber": "KOMPLIKASI_gagal_jantung",
+      "id_target": "ORGAN_jantung",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q181754",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Lokasi anatomi gejala menurut Wikidata P927."
+    },
+    {
+      "id_relasi": "REL_000796",
+      "jenis_relasi": "KOMPLIKASI_PADA_ORGAN",
+      "id_sumber": "GEJALA_pneumonia_virus",
+      "id_target": "ORGAN_paru_paru_manusia",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q5282129",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Lokasi anatomi komplikasi menurut Wikidata P927."
+    },
+    {
+      "id_relasi": "REL_001045",
+      "jenis_relasi": "MERUPAKAN_SUBKELAS_DARI",
+      "id_sumber": "MIKROORGANISME_malaria_plasmodium_falciparum",
+      "id_target": "KONDISIMEDIS_malaria",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q5282129",
+      "tingkat_verifikasi": "terverifikasi",
+      "catatan": "Wikidata P279; Sumber tercantum di Wikidata (Q5282129)."
+    },
+    {
+      "id_relasi": "REL_001068",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_demam_terus_menerus",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001069",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_letargi",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001070",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_sakit_kepala",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001071",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_konstipasi",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001072",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_ruam",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001073",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_bradikardia",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    },
+    {
+      "id_relasi": "REL_001074",
+      "jenis_relasi": "MEMILIKI_GEJALA",
+      "id_sumber": "MIKROORGANISME_demam_tifoid",
+      "id_target": "GEJALA_muka_pucat",
+      "sumber_referensi": "https://www.wikidata.org/wiki/Q83319",
+      "tingkat_verifikasi": "perlu_verifikasi",
+      "catatan": "Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan)."
+    }
+  ],
+  "extra_in_db_sample": []
+}

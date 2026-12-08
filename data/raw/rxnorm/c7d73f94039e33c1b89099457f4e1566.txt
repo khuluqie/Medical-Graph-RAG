@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4492","name":"fluorouracil","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

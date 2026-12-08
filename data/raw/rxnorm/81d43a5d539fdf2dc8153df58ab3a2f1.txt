@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1484911","name":"sofosbuvir","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

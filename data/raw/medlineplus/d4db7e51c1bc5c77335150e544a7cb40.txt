@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en" id="health_topic" class="nojs us" data-root="https://medlineplus.gov/">
+
+    <head>
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta http-equiv="window-target" content="_top" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        
+
+        
+
+        <link rel="canonical" href="https://medlineplus.gov/primaryovarianinsufficiency.html" />
+
+        
+
+  
+        <link rel="alternate" hreflang="en" href="https://medlineplus.gov/primaryovarianinsufficiency.html" />
+        <link rel="alternate" hreflang="es" href="https://medlineplus.gov/spanish/primaryovarianinsufficiency.html" />
+  
+
+
+
+        <meta name="ac-dictionary" content="medlineplus-ac-dictionary" />
+
+        <meta name="description" content="Primary ovarian insufficiency(POI) happens when a woman&#x27;s ovaries stop working before she is 40. POI is different from premature menopause. Learn about the causes, and how to treat the symptoms and complications." />
+
+        
+        <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set"/>
+        <meta name="DC.Title" content="Primary Ovarian Insufficiency"/>
+        
+        <meta name="DC.Title.Alternate" content="Ovarian Insufficiency"/>
+        
+        <meta name="DC.Title.Alternate" content="Premature Ovarian Failure"/>
+        
+        
+        <meta name="DC.Subject.MeSH" content="Primary Ovarian Insufficiency"/>
+        
+        
+        <meta name="DC.Relation.IsPartOf" content="Endocrine System"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Female Reproductive System"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Pregnancy and Reproduction"/>
+        
+        <meta name="DC.Relation.IsPartOf" content="Women"/>
+        
+        <meta name="DC.Identifier.URL" content="https://medlineplus.gov/primaryovarianinsufficiency.html"/>
+        <meta name="DC.Publisher" content="National Library of Medicine"/>
+        <meta name="DC.Language" content="eng"/>
+        <meta name="DC.Type" content="Text"/>
+        <meta name="DC.Date.Modified" content="2026-05-21"/>
+        <meta name="NLMDC.Date.Modified.Major" content=""/>
+        <meta name="DC.Date.Created" content="2003-12-11"/>
+
+
+        <link rel="shortcut icon" href="https://medlineplus.gov/images/favicon.ico" type="image/x-icon" />
+        <link rel="apple-touch-icon" href="https://medlineplus.gov/images/touch-icon.png" />
+
+        
+        <meta property="fb:app_id" content="1042245625821448" />
+        
+
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="Primary Ovarian Insufficiency | POI | MedlinePlus" />
+        <meta property="og:url" content="https://medlineplus.gov/primaryovarianinsufficiency.html" />
+        
+        
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/PrimaryOvarianInsufficiency_share.jpg" />
+          
+        
+        
+        <meta property="og:description" content="Primary ovarian insufficiency(POI) happens when a woman&#x27;s ovaries stop working before she is 40. POI is different from premature menopause. Learn about the causes, and how to treat the symptoms and complications." />
+
+        
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@medlineplus" />
+        <meta name="twitter:creator" content="@medlineplus" />
+        <meta name="twitter:title" content="Primary Ovarian Insufficiency | POI | MedlinePlus" />
+        <meta name="twitter:description" content="Primary ovarian insufficiency(POI) happens when a woman&#x27;s ovaries stop working before she is 40. POI is different from premature menopause. Learn about the causes, and how to treat the symptoms and complications." />
+        <meta name="twitter:image" content="https://medlineplus.gov/images/PrimaryOvarianInsufficiency_share.jpg" />
+		
+		<meta name="twitter:image:alt" content="Primary Ovarian Insufficiency"/>
+		<meta property="og:image:alt" content="Primary Ovarian Insufficiency" />
+        
+
+        
+
+        
+        <link rel="alternate" type="application/rss+xml" title="Primary Ovarian Insufficiency | POI | MedlinePlus" href="https://medlineplus.gov/feeds/topics/primaryovarianinsufficiency.xml" />
+        
+
+        <title>Primary Ovarian Insufficiency | POI | MedlinePlus</title>
+
+        <link rel="stylesheet" href="https://medlineplus.gov/css/common_new.css?1795237973648" />
+        <!--[if IE 8]> <link rel="stylesheet" href="https://medlineplus.gov/css/ie8/common.css"> <![endif]-->
+        <link rel="stylesheet" href="https://medlineplus.gov/uswds/css/uswds_styles.css" />
+        
+        <link rel="stylesheet" href="https://medlineplus.gov/css/topic.css">
+
+
+        
+        <script type="text/javascript">document.getElementsByTagName('html')[0].className = document.getElementsByTagName('html')[0].className.replace( /(?:^|\s)nojs(?!\S)/g , '').trim();</script>
+        <script src="https://medlineplus.gov/uswds/js/uswds-init.min.js" type="text/javascript"></script>
+
+
+        
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MMVM77');</script>
+    </head>
+
+    <body>
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMVM77"
+        height="0" width="0" style="display:none;visibility:hidden" title="googletagmanager"></iframe></noscript>
+
+        
+
+        <a name="top" id="top"></a>
+        <a class="hide-offscreen" href="#start">Skip navigation</a>
+
+  
+                                
+<section
+  class="usa-banner"
+  aria-label="Official website of the United States government"
+>
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img
+            aria-hidden="true"
+            class="usa-banner__header-flag"
+            src="https://medlineplus.gov/uswds/img/us_flag_small.png"
+            alt=""
+          />
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+          <p class="usa-banner__header-text">
+            An official website of the United States government
+          </p>
+          <p class="usa-banner__header-action">Here’s how you know</p>
+        </div>
+        <button
+          type="button"
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner-default-default"
+        >
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div
+      class="usa-banner__content usa-accordion__content"
+      id="gov-banner-default-default"
+    >
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-dot-gov.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Official websites use .gov</strong><br />A
+              <strong>.gov</strong> website belongs to an official government
+              organization in the United States.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-https.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Secure .gov websites use HTTPS</strong><br />A
+              <strong>lock</strong> (
+              <span class="icon-lock"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-description-default"
+                  focusable="false"
+                >
+                  <title id="banner-lock-title-default">Lock</title>
+                  <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                  <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+                </svg> </span
+              >) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div id="mplus-wrap">
+            <header>
+                <div id="mplus-header">
+
+                    <div id="mplus-orgs">
+                        <a href="https://www.nih.gov/" class="nih-org" target="_blank" title="National Institutes of Health">
+                            <img class="nihlogo" src="https://medlineplus.gov/images/nihlogo.png" alt="National Institutes of Health"/>
+                        </a><a href="https://www.nlm.nih.gov/" target="_blank"> National Library of Medicine</a>
+                    </div>
+
+                    
+                    <div id="mplus-logo">
+                        <a href="https://medlineplus.gov/">
+                            <img alt="MedlinePlus Trusted Health Information for You" title="MedlinePlus Trusted Health Information for You" src="https://medlineplus.gov/images/m_logo.png"/>
+                        </a>
+                    </div>
+                    
+
+                    <div id="mplus-nav">
+
+                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                        <button id="sm-menu-btn" class="navmenu-btn" title="Menu" role="button" aria-controls="mplus-menu-list" type="submit">Menu<span class="icon icon-nav-menu"></span></button>
+                        <ul id="mplus-menu-list" class="nav-list">
+                            <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li>
+                            <li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li>
+                            <li><a href="https://medlineplus.gov/genetics/">Genetics</a></li>
+                            <li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li>
+							<li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+                        </ul><button id="sm-search-btn" class="navmenu-btn" title="Search" role="button" aria-controls="mplus-search" type="submit"><span class="hide-offscreen"></span>Search<span class="icon icon-nav-search"></span></button>
+
+				<div class="top-1">
+
+                        <form id="mplus-search" method="get" action="https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta" title="Search MedlinePlus" target="_self">
+                            
+                            <input type="hidden" name="v:project" value="medlineplus"/>
+                            <input type="hidden" name="v:sources" value="medlineplus-bundle"/>
+                            
+                            <div class="form-box text-combo">
+                                <div class="form-area"><label class="hide-offscreen" for="searchtext_primary">Search MedlinePlus</label>
+                                    <input id="searchtext_primary" class="form-text" type="text" placeholder="Search MedlinePlus" alt="#Site Search input" title="Site Search input" maxlength="400" size="40" name="query" autocomplete="off" role="textbox" aria-autocomplete="list" aria-haspopup="true"/>
+                                </div>
+                                <div class="button-area">
+                                  <button class="form-btn" title="Search MedlinePlus" alt="Search MedlinePlus" type="submit">GO</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="secondarynav">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/about/"><span>About MedlinePlus</span></a></li>
+				                <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                                <li><a href="https://medlineplus.gov/sitemap.html"><span>Site Map</span></a></li>
+                                
+                                
+                                  <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/primaryovarianinsufficiency.html" target="_blank"><span>Customer Support</span></a></li>
+                                
+                            </ul>
+                        </div>
+
+				</div>
+                        <div id="mplus-nav-bar">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li><li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li><li><a href="https://medlineplus.gov/genetics/">Genetics</a></li><li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li><li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            </ul>
+                        </div>
+
+                        
+                            <a id="mplus-lang-toggle" href="https://medlineplus.gov/spanish/primaryovarianinsufficiency.html" title="Español">Español</a>
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div id="mplus-content">
+            
+<div id="breadcrumbs">
+	<div itemprop="breadcrumb" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<span class="hide-offscreen">You Are Here:</span>
+		<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+			<a href="https://medlineplus.gov/" itemprop="item"><span itemprop="name">Home</span></a>
+			&rarr;
+			<meta itemprop="position" content="1"/>
+		</div>
+		
+			
+				<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+					<a href="https://medlineplus.gov/healthtopics.html" itemprop="item"><span itemprop="name">Health Topics</span></a>
+					&rarr;
+					<meta itemprop="position" content="2"/>
+				</div>
+			
+		
+			
+				<div>
+				  <span>Primary Ovarian Insufficiency</span>
+				</div>
+			
+		
+	</div>
+</div>
+<span class="page-url print-only">URL of this page: https://medlineplus.gov/primaryovarianinsufficiency.html</span>
+
+                <div id="topic">
+                
+    
+        <article>
+            <div class="page-info">
+
+                <div class="page-title syndicate">
+                    <a id="start" name="start"></a>
+                    <h1 itemprop="name" class="with-also">
+                        Primary Ovarian Insufficiency
+                    </h1>
+                    
+                    <span class="alsocalled">Also called: Ovarian insufficiency, POF, POI, Premature ovarian failure</span>
+                    
+                </div>
+
+                <div class="page-actions"></div>
+            </div>
+            <div class="main">
+
+                
+                <section id="toc-section">
+                    <div id="table-of-contents">
+                        <span class="toc-label">On this page</span>
+                        
+                        <div class="toccolumn">
+                            <h3>Basics</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                  
+                                  <li>
+                                    <a title="Go to: Summary" href="#summary">Summary</a>
+                                  </li>
+                                  
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Start Here" href="#cat_51">Start Here</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Diagnosis and Tests" href="#cat_92">Diagnosis and Tests</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Treatments and Therapies" href="#cat_78">Treatments and Therapies</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Learn More</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Related Issues" href="#cat_47">Related Issues</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Genetics" href="#cat_46">Genetics</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>See, Play and Learn</h3>
+                            <ul class="bulletlist">
+                            
+                                <li class="noinfo-subcat">No links available</li>
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="threecols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Research</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Clinical Trials" href="#cat_27">Clinical Trials</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Journal Articles" href="#cat_59">Journal Articles</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        <p class="evencols clearsection hrdividor"></p>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>Resources</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Find an Expert" href="#cat_83">Find an Expert</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                        <div class="toccolumn">
+                            <h3>For You</h3>
+                            <ul class="bulletlist">
+                            
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Teenagers" href="#cat_24">Teenagers</a>
+                                </li>
+                                
+                              
+                            
+                              
+                                
+                                <li>
+                                    <a title="Go to: Patient Handouts" href="#cat_69">Patient Handouts</a>
+                                </li>
+                                
+                              
+                            
+                            
+                            </ul>
+                        </div>
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+
+                
+                    
+                        
+                            
+                            <a name="summary"></a>
+                            <section id="topsum_section">
+                                <div class="summary-title syndicate">
+                                    <h2>Summary</h2>
+                                </div>
+                                <div id="topic-summary" class="syndicate"><h3>What is primary ovarian insufficiency (POI)?</h3>
+<p>Primary ovarian insufficiency (POI) happens when your ovaries stop working normally before you are 40.</p>
+
+<p>As you get older, fertility naturally decreases. This usually starts around age 40 or later.  Menstrual periods may also become irregular as you transition to <a href="https://medlineplus.gov/menopause.html">menopause</a>. If you have POI, these changes happen earlier, before age 40. Sometimes POI can start as early as the teenage years.</p>
+
+<p>POI is different from premature menopause. With premature menopause, your periods stop before age 40. You can no longer get pregnant. The cause can be natural or it can be a disease, surgery, <a href="https://medlineplus.gov/cancerchemotherapy.html">chemotherapy</a>, or <a href="https://medlineplus.gov/radiationtherapy.html">radiation</a>. With POI, some women still have occasional periods. They may even get pregnant.  In most cases of POI, the cause is unknown.</p>
+
+<h3>What causes primary ovarian insufficiency (POI)?</h3>
+<p>In about 90% of cases, the exact cause of POI is unknown.</p>
+
+<p>Research shows that POI is related to problems with the follicles. Follicles are small sacs in your ovaries where eggs grow and mature. One type of follicle problem is that you run out of working follicles earlier than normal. Another is that the follicles are not working properly. In most cases, the cause of the follicle problem is unknown. But sometimes the cause may be:</p><ul>
+<li><a href="https://medlineplus.gov/geneticdisorders.html">Genetic disorders</a> such as <a href="https://medlineplus.gov/fragilexsyndrome.html">Fragile X syndrome</a> and <a href="https://medlineplus.gov/turnersyndrome.html">Turner syndrome</a></li>
+<li>A low number of follicles</li>
+<li><a href="https://medlineplus.gov/autoimmunediseases.html">Autoimmune diseases</a>, including thyroiditis and <a href="https://medlineplus.gov/addisondisease.html">Addison disease</a></li> 
+<li>Chemotherapy or radiation therapy</li>
+<li><a href="https://medlineplus.gov/metabolicdisorders.html">Metabolic disorders</a></li>
+<li>Exposure to toxic substances, such as <a href="https://medlineplus.gov/secondhandsmoke.html">cigarette smoke</a>, chemicals, and <a href="https://medlineplus.gov/pesticides.html">pesticides</a></li>
+</ul>
+
+<h3>Who is at risk for primary ovarian insufficiency (POI)?</h3>
+<p>Certain factors can raise your risk of POI:</p><ul>
+<li><strong>Family history.</strong> If you have a mother or sister with POI, you are more likely to have it.</li>
+<li><strong>Genes.</strong> Some changes to genes and genetic conditions put you at higher risk for POI. For example, women with Fragile X syndrome or Turner syndrome are at higher risk.</li>
+<li><strong>Certain diseases,</strong> such as autoimmune diseases and some <a href="https://medlineplus.gov/viralinfections.html">viral infections</a>.</li>
+<li><strong>Cancer treatments,</strong> such as chemotherapy and radiation therapy.</li>
+<li><strong>Age.</strong>&nbsp;You can get POI when you're young, but it becomes more common between the ages of 35 and 40.</li>
+</ul>
+
+<h3>What are the symptoms of primary ovarian insufficiency (POI)?</h3>
+<p>The first sign of POI is usually irregular or missed periods. Later symptoms may be like those of natural menopause, including:</p><ul>
+<li>Hot flashes</li>
+<li>Night sweats</li>
+<li>Irritability</li>
+<li>Poor concentration</li>
+<li>Decreased sex drive</li>
+<li>Pain during sex</li>
+<li>Vaginal dryness</li>
+</ul>
+
+<p>You may see a health care provider because of difficulty getting pregnant or trouble with <a href="https://medlineplus.gov/femaleinfertility.html">infertility</a>.</p>
+
+<h3>What other problems can primary ovarian insufficiency (POI) cause?</h3>
+<p>Since POI causes you to have lower levels of certain hormones, you are at greater risk for other health conditions, including:</p><ul>
+<li><strong>Anxiety and depression.</strong> Hormonal changes caused by POI can contribute to <a href="https://medlineplus.gov/anxiety.html">anxiety</a> or lead to <a href="https://medlineplus.gov/depression.html">depression</a>.</li>
+<li><strong>Dry eye syndrome and eye surface disease.</strong> Some women with POI have one of these eye conditions. Both can cause discomfort and may lead to blurred vision. If not treated, these conditions can cause permanent eye damage.</li>
+<li><strong>Heart disease.</strong> Lower levels of estrogen can affect the muscles lining the arteries and can increase the buildup of <a href="https://medlineplus.gov/cholesterol.html">cholesterol</a>. These factors increase your risk of <a href="https://medlineplus.gov/atherosclerosis.html">atherosclerosis</a> (hardening of the arteries).</li>
+<li><strong>Infertility.</strong></li>
+<li><strong>Low thyroid function.</strong> This problem also is called <a href="https://medlineplus.gov/hypothyroidism.html">hypothyroidism</a>. The thyroid is a gland that makes hormones that control your body's metabolism and energy level. Low levels of thyroid hormones can affect your metabolism and can cause very low energy, mental sluggishness, and other symptoms.</li>
+<li><strong>Osteoporosis.</strong> The hormone estrogen helps keep bones strong. Without enough estrogen, women with POI often develop <a href="https://medlineplus.gov/osteoporosis.html">osteoporosis</a>. It is a bone disease that causes weak, brittle bones that are more likely to <a href="https://medlineplus.gov/fractures.html">break</a>.</li>
+</ul>
+
+<h3>How is primary ovarian insufficiency (POI) diagnosed?</h3>
+<p>To diagnose POI, your provider may do:</p><ul>
+<li><strong>A medical history,</strong> including asking whether you have relatives with POI</li>
+<li><strong>A pregnancy test,</strong> to make sure that you are not pregnant</li>
+<li><strong>A physical exam,</strong> to look for signs of other disorders that could be causing your symptoms</li>
+<li><strong>Blood tests,</strong> to check for certain hormones. You may also have a blood test to do a chromosome analysis. A chromosome is the part of a cell that contains genetic information.</li>
+<li><strong>A pelvic ultrasound,</strong> to see whether the ovaries are enlarged or have multiple follicles.</li>
+</ul>
+
+<h3>What are the treatments for primary ovarian insufficiency (POI)?</h3>
+<p>Currently, there is no proven treatment to restore normal function to the ovaries. But there are treatments for some of the symptoms of POI. There are also ways to lower your health risks and treat the conditions that POI can cause:</p><ul> 
+<li><strong>Hormone therapy for menopause (sometimes called hormone replacement therapy or HRT).</strong> This is the most common treatment. It gives your body the estrogen and other hormones that your ovaries are not making. <a href="https://medlineplus.gov/hormonetherapyformenopause.html">Hormone therapy for menopause</a> improves sexual health and decreases the risks for heart disease and osteoporosis.</li>
+<li><strong>Calcium and vitamin D supplements.</strong> Because women with POI are at higher risk for osteoporosis, you should take <a href="https://medlineplus.gov/calcium.html">calcium</a> and <a href="https://medlineplus.gov/vitamind.html">vitamin D</a> every day.</li>
+<li><strong>In vitro fertilization (IVF).</strong> If you have POI and you wish to become pregnant, you may consider trying <a href="https://medlineplus.gov/assistedreproductivetechnology.html">IVF</a>.</li>
+<li><strong>Regular physical activity and a healthy body weight.</strong> <a href="https://medlineplus.gov/howmuchexercisedoineed.html">Getting regular exercise</a> and <a href="https://medlineplus.gov/weightcontrol.html">controlling your weight</a> can lower your risk for osteoporosis and heart disease.</li>
+<li><strong>Treatments for associated conditions.</strong> If you have a condition that is related to POI, it is important to treat that as well. Treatments may involve medicines and hormones.</li>
+</ul>
+
+<p class="attribution">NIH: National Institute of Child Health and Human Development</p></div>
+                                
+                            </section>
+                            
+                        
+
+                    
+                        
+                            <a name="cat_51"></a>
+                            <section id="cat_51_section">
+                                <div class="section">
+                                    <div class="section-header expanded">
+                                        <div class="section-title syndicate">
+                                            <h2>Start Here
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section51" class="section-body expanded syndicate" aria-expanded="true">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.endocrine.org/patient-engagement/endocrine-library/primary-ovarian-insuffiency" target="TheNewWin" data-sid="111140" >Primary Ovarian Insufficiency</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Endocrine Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_92"></a>
+                            <section id="cat_92_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Diagnosis and Tests
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section92" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/estrogen-levels-test/"  data-sid="133193" data-org="NLM">Estrogen Levels Test</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-estrogeno/" data-sid="133246">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/follicle-stimulating-hormone-fsh-levels-test/"  data-sid="138029" data-org="NLM">Follicle-Stimulating Hormone (FSH) Levels Test</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-niveles-de-la-hormona-foliculoestimulante-fsh/" data-sid="138049">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/health/topics/poi/conditioninfo/diagnosed" target="TheNewWin" data-sid="108228" data-org="NICHD">How Do Healthcare Providers Diagnose POI?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Eunice Kennedy Shriver National Institute of Child Health and Human Development)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/salud/temas/poi/informacion/diagnostica" data-sid="131208">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/lab-tests/luteinizing-hormone-lh-levels-test/"  data-sid="138030" data-org="NLM">Luteinizing Hormone (LH) Levels Test</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-niveles-de-la-hormona-luteinizante-hl/" data-sid="138050">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_78"></a>
+                            <section id="cat_78_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Treatments and Therapies
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section78" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/health/topics/poi/conditioninfo/treatments" target="TheNewWin" data-sid="108227" data-org="NICHD">What Are the Treatments for Primary Ovarian Insufficiency (POI)?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Eunice Kennedy Shriver National Institute of Child Health and Human Development)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/salud/temas/poi/informacion/tratamientos" data-sid="126624">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_47"></a>
+                            <section id="cat_47_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Related Issues
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section47" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/health/topics/poi/conditioninfo/conditions" target="TheNewWin" data-sid="108229" data-org="NICHD">Are There Disorders or Conditions Associated with Primary Ovarian Insufficiency (POI)?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Eunice Kennedy Shriver National Institute of Child Health and Human Development)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/salud/temas/poi/informacion/asociadas" data-sid="126623">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/health/topics/poi/conditioninfo/causes" target="TheNewWin" data-sid="117230" data-org="NICHD">What Causes Primary Ovarian Insufficiency (POI)?</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Eunice Kennedy Shriver National Institute of Child Health and Human Development)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/salud/temas/poi/informacion/causas" data-sid="126622">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_46"></a>
+                            <section id="cat_46_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Genetics
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section46" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/health/topics/fxpoi/conditioninfo" target="TheNewWin" data-sid="108261" data-org="NICHD">About Fragile X-Associated Primary Ovarian Insufficiency (FXPOI)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (Eunice Kennedy Shriver National Institute of Child Health and Human Development)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/salud/temas/fxpoi/informacion" data-sid="128190">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/genetics/condition/fragile-x-associated-primary-ovarian-insufficiency"  data-sid="124582" data-org="NLM">Fragile X-associated primary ovarian insufficiency: MedlinePlus Genetics</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Library of Medicine)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                
+                    
+                        
+                            <a name="cat_27"></a>
+                            <section id="cat_27_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Clinical Trials
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section27" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://clinicaltrials.gov/search?cond=%22Primary+Ovarian+Insufficiency%22&amp;aggFilters=status:not%20rec" target="TheNewWin" data-sid="97724" data-org="NIH">ClinicalTrials.gov: Primary Ovarian Insufficiency</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        <span class="orgs"> (National Institutes of Health)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_59"></a>
+                            <section id="cat_59_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Journal Articles
+                                             
+                                            <span class="subheading">References and abstracts from MEDLINE/PubMed (National Library of Medicine)</span>
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section59" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42976040" target="TheNewWin" data-sid="44014" >Article: Associations of Occupational Noise Levels, Psychological Distress, and Reproductive Aging Among...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42973680" target="TheNewWin" data-sid="44014" >Article: Adjunctive effects of acupuncture and moxibustion in women with premature ovarian...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.ncbi.nlm.nih.gov/pubmed/42959179" target="TheNewWin" data-sid="44014" >Article: Long-term endocrine and reproductive outcomes in female adolescent and young adult...</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%22Primary+Ovarian+Insufficiency%22%5Bmajr%3Anoexp%5D+AND+humans%5Bmh%5D+AND+english%5Bla%5D+AND+%22last+1+Year%22+%5Bedat%5D+NOT+%28letter%5Bpt%5D+OR+case+reports%5Bpt%5D+OR+editorial%5Bpt%5D+OR+comment%5Bpt%5D%29+AND+free+full+text%5Bsb%5D+" target="TheNewWin" data-sid="44014" >Primary Ovarian Insufficiency -- see more articles</a>
+                                                  
+                                                  
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_83"></a>
+                            <section id="cat_83_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Find an Expert
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section83" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.nichd.nih.gov/" target="TheNewWin" data-sid="267" data-org="NICHD">Eunice Kennedy Shriver National Institute of Child Health and Human Development</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                            <img width="25" height="16" alt="From the National Institutes of Health" title="From the National Institutes of Health" src="https://medlineplus.gov/images/nih.png" class="imgdesc">
+                                                        
+                                                        
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a target="TheNewWin2" href="https://espanol.nichd.nih.gov/" data-sid="119162">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.endocrine.org/patient-engagement/find-an-endocrinologist-directory" target="TheNewWin" data-sid="29476" >Find an Endocrinologist</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Endocrine Society)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://www.acog.org/womens-health/find-an-ob-gyn" target="TheNewWin" data-sid="12042" >How to Find an Ob-Gyn</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (American College of Obstetricians and Gynecologists)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+                    
+                        
+                            <a name="cat_24"></a>
+                            <section id="cat_24_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Teenagers
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section24" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://youngwomenshealth.org/guides/primary-ovarian-insufficiency/" target="TheNewWin" data-sid="44025" >Primary Ovarian Insufficiency (POI)</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Boston Children&#x27;s Hospital)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                        
+                            <a name="cat_69"></a>
+                            <section id="cat_69_section">
+                                <div class="section">
+                                    <div class="section-header">
+                                        <div class="section-title">
+                                            <h2>Patient Handouts
+                                            
+                                            </h2>
+                                        </div>
+                                        <div class="section-button">
+                                            <button title="Expand/Collapse section" role="button" aria-controls="section" aria-pressed="true" type="submit">
+                                                <span class="icon icon-section-action"></span>
+                                            </button>
+                                        </div>
+                                        
+                                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                                    </div>
+                                    <div id="section69" class="section-body">
+
+                                            <ul class="bulletlist">
+
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003710.htm"  data-sid="83519" >Follicle-stimulating hormone (FSH) blood test</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003710.htm" data-sid="50174">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/003708.htm"  data-sid="83517" >Luteinizing hormone (LH) blood test</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/003708.htm" data-sid="50175">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                                <li>
+                                                  
+                                                  
+                                                    <a href="https://medlineplus.gov/ency/article/001163.htm"  data-sid="82245" >Premature ovarian failure</a>
+                                                  
+                                                  
+                                                    <span class="desc-text">
+                                                        
+                                                        <span class="orgs"> (Medical Encyclopedia)</span>
+                                                        
+                                                        
+                                                    </span>
+                                                    
+                                                    
+                                                    <span class="also-lang"> Also in <a  href="https://medlineplus.gov/spanish/ency/article/001163.htm" data-sid="50170">Spanish</a> </span>
+                                                    
+                                                </li>
+                                                
+                                            </ul>
+                                    </div>
+                                </div>
+                            </section>
+                        
+
+                    
+                
+
+            </div>
+
+            <div class="side">
+                <aside>
+
+                    
+                    <section id="ht-img-section">
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                 <h2>Topic Image</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                <img src="https://medlineplus.gov/images/PrematureOvarianFailure.jpg" title="Primary Ovarian Insufficiency" alt="Primary Ovarian Insufficiency" />
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="encyclopedia-box">
+                        <div class="side-section">
+                            <div class="section-header red">
+                                <h2>MEDICAL ENCYCLOPEDIA</h2>
+                            </div>
+                            <div id="more_encyclopedia" class="section-body">
+                                <ul>
+                                    
+                                    <li><a data-sid="83519" href="https://medlineplus.gov/ency/article/003710.htm">Follicle-stimulating hormone (FSH) blood test</a></li>
+                                    
+                                    
+                                    <li><a data-sid="83517" href="https://medlineplus.gov/ency/article/003708.htm">Luteinizing hormone (LH) blood test</a></li>
+                                    
+                                    
+                                    <li><a data-sid="82245" href="https://medlineplus.gov/ency/article/001163.htm">Premature ovarian failure</a></li>
+                                    
+                                    
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+                    <section id="related-topics">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>Related Health Topics</h2>
+                            </div>
+                            <div class="section-body">
+                                <ul id="related">
+                                
+                                  <li><a href="https://medlineplus.gov/menopause.html">Menopause</a></li>
+                                
+                                  <li><a href="https://medlineplus.gov/menstruation.html">Menstruation</a></li>
+                                
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+                    <section  id="primary-institute-section">
+                        <div class="side-section">
+                            <div class="section-header">
+                                <h2>National Institutes of Health</h2>
+                            </div>
+                            <div class="section-body">
+                              
+                                The primary NIH organization for research on
+                                <span class="italic">Primary Ovarian Insufficiency</span> is the
+                                <a href="https://www.nichd.nih.gov/Pages/index.aspx" target="TheNewWin">Eunice Kennedy Shriver National Institute of Child Health and Human Development</a>
+                              
+                            </div>
+                        </div>
+                    </section>
+                    
+
+                    
+
+                    
+
+                    <section>
+                        <div class="side-section">
+                            <div class="section-header hide-offscreen">
+                                <h2>Disclaimers</h2>
+                            </div>
+                            <div class="section-body no-header">
+                                
+                                MedlinePlus links to health information from the National Institutes of Health and other federal government agencies. MedlinePlus also links to health information from non-government Web sites. See our <a href="https://medlineplus.gov/disclaimers.html">disclaimer</a> about external links and our <a href="https://medlineplus.gov/criteria.html">quality guidelines</a>.
+                                
+                            </div>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+
+            <div class="page-action-bottom">
+              <div class="page-actions"></div>
+            </div>
+        </article>
+
+                </div>
+			
+			<p>The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.</p>
+			
+			
+			<div id="citation-how-to">
+			<button><span>Learn how to cite this page</span></button>
+			</div>
+			
+            </div>
+
+            <footer>
+                <div id="mplus-footer">
+                    <div class="footer1">
+
+                        <ul class="secondarynav">
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+			    <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                            <li><a href="https://medlineplus.gov/sitemap.html">Site Map</a></li>
+                            
+                            
+                              <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/primaryovarianinsufficiency.html" target="_blank"><span>Customer Support</span></a></li>
+                            
+                        </ul>
+
+
+          <ul class="follow-footer">
+                <li>
+                    <a href="https://medlineplus.gov/rss.html" class="follow-item">Subscribe to RSS<img src="https://medlineplus.gov/images/feed.png" class="social-media-toolkit-icon" alt="RSS" title="RSS"></a>
+                </li>
+                
+				<li>
+					<a href="https://www.nlm.nih.gov/socialmedia/index.html" class="follow-item" target='_blank'>Connect with NLM </a>
+				</li>
+                
+          </ul>
+                    </div>
+
+                    <div class="footer2">
+                        <ul>
+							
+							
+							<li><a href=" https://www.nlm.nih.gov/web_policies.html" target='_blank'>NLM Web Policies</a></li>
+							
+                            <li><a href="https://medlineplus.gov/about/using/usingcontent/" >Copyright</a></li>
+							
+                            <li><a href="https://medlineplus.gov/accessibility.html">Accessibility</a></li>
+                            <li><a href="https://medlineplus.gov/about/using/criteria/">Guidelines for Links</a></li>
+                            <li><a href="https://medlineplus.gov/plugins.html">Viewers & Players</a></li>
+							<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" target="_blank">HHS Vulnerability Disclosure</a></li>
+                            
+                            <li><a href="https://medlineplus.gov/medlineplus-connect/">MedlinePlus Connect for EHRs</a></li>
+                            <li><a href="https://medlineplus.gov/about/developers/">For Developers</a></li>
+                            
+                        </ul>
+
+                        <div class="address">
+                            <a href="https://www.nlm.nih.gov" target="_blank">National Library of Medicine</a>
+                            <span>8600 Rockville Pike, Bethesda, MD 20894</span>
+                            <a href="https://www.hhs.gov" target="_blank">U.S. Department of Health and Human Services</a>
+                            <a href="https://www.nih.gov" target="_blank">National Institutes of Health</a>
+                            
+                        </div>
+
+                    
+                        <div class="date">						
+														
+                            
+							
+                            <span id="lastupdate">Last updated May 21, 2026</span>
+							
+                            
+							
+                        </div>
+                    
+
+                        <div class="return-top"><a href="#top" title="Return to top"><img class="return-top-icon" alt="Return to top" src="https://medlineplus.gov/images/return-top.png"></a></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        
+        <script src="https://medlineplus.gov/jslib/jquery-3.6.0.min.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-frontend-controls-new.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-share.js?id=1112022" type="text/javascript"></script>
+        <!--[if lte IE 9]><script src="//www.nlm.nih.gov/medlineplus/jslib/jquery.placeholder.js" type="text/javascript"></script><![endif]-->
+        <script src="https://medlineplus.gov/jslib/control.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/uswds/js/uswds.min.js" type="text/javascript"></script>
+        
+
+        
+<script type='application/ld+json'>
+[
+  {
+    "@context": "http://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Primary Ovarian Insufficiency",
+    "description": "Primary ovarian insufficiency(POI) happens when a woman\u0027s ovaries stop working before she is 40. POI is different from premature menopause. Learn about the causes, and how to treat the symptoms and complications.",
+    "mainContentOfPage": "What is primary ovarian insufficiency (POI)?\u000APrimary ovarian insufficiency (POI) happens when your ovaries stop working normally before you are 40.\u000A\u000AAs you get older, fertility naturally decreases. This usually starts around age 40 or later.  Menstrual periods may also become irregular as you transition to menopause. If you have POI, these changes happen earlier, before age 40. Sometimes POI can start as early as the teenage years.\u000A\u000APOI is different from premature menopause. With premature menopause, your periods stop before age 40. You can no longer get pregnant. The cause can be natural or it can be a disease, surgery, chemotherapy, or radiation. With POI, some women still have occasional periods. They may even get pregnant.  In most cases of POI, the cause is unknown.\u000A\u000AWhat causes primary ovarian insufficiency (POI)?\u000AIn about 90% of cases, the exact cause of POI is unknown.\u000A\u000AResearch shows that POI is related to problems with the follicles. Follicles are small sacs in your ovaries where eggs grow and mature. One type of follicle problem is that you run out of working follicles earlier than normal. Another is that the follicles are not working properly. In most cases, the cause of the follicle problem is unknown. But sometimes the cause may be:\u000AGenetic disorders such as Fragile X syndrome and Turner syndrome\u000AA low number of follicles\u000AAutoimmune diseases, including thyroiditis and Addison disease \u000AChemotherapy or radiation therapy\u000AMetabolic disorders\u000AExposure to toxic substances, such as cigarette smoke, chemicals, and pesticides\u000A\u000A\u000AWho is at risk for primary ovarian insufficiency (POI)?\u000ACertain factors can raise your risk of POI:\u000AFamily history. If you have a mother or sister with POI, you are more likely to have it.\u000AGenes. Some changes to genes and genetic conditions put you at higher risk for POI. For example, women with Fragile X syndrome or Turner syndrome are at higher risk.\u000ACertain diseases, such as autoimmune diseases and some viral infections.\u000ACancer treatments, such as chemotherapy and radiation therapy.\u000AAge.\u0026nbsp\u003BYou can get POI when you\u0027re young, but it becomes more common between the ages of 35 and 40.\u000A\u000A\u000AWhat are the symptoms of primary ovarian insufficiency (POI)?\u000AThe first sign of POI is usually irregular or missed periods. Later symptoms may be like those of natural menopause, including:\u000AHot flashes\u000ANight sweats\u000AIrritability\u000APoor concentration\u000ADecreased sex drive\u000APain during sex\u000AVaginal dryness\u000A\u000A\u000AYou may see a health care provider because of difficulty getting pregnant or trouble with infertility.\u000A\u000AWhat other problems can primary ovarian insufficiency (POI) cause?\u000ASince POI causes you to have lower levels of certain hormones, you are at greater risk for other health conditions, including:\u000AAnxiety and depression. Hormonal changes caused by POI can contribute to anxiety or lead to depression.\u000ADry eye syndrome and eye surface disease. Some women with POI have one of these eye conditions. Both can cause discomfort and may lead to blurred vision. If not treated, these conditions can cause permanent eye damage.\u000AHeart disease. Lower levels of estrogen can affect the muscles lining the arteries and can increase the buildup of cholesterol. These factors increase your risk of atherosclerosis (hardening of the arteries).\u000AInfertility.\u000ALow thyroid function. This problem also is called hypothyroidism. The thyroid is a gland that makes hormones that control your body\u0027s metabolism and energy level. Low levels of thyroid hormones can affect your metabolism and can cause very low energy, mental sluggishness, and other symptoms.\u000AOsteoporosis. The hormone estrogen helps keep bones strong. Without enough estrogen, women with POI often develop osteoporosis. It is a bone disease that causes weak, brittle bones that are more likely to break.\u000A\u000A\u000AHow is primary ovarian insufficiency (POI) diagnosed?\u000ATo diagnose POI, your provider may do:\u000AA medical history, including asking whether you have relatives with POI\u000AA pregnancy test, to make sure that you are not pregnant\u000AA physical exam, to look for signs of other disorders that could be causing your symptoms\u000ABlood tests, to check for certain hormones. You may also have a blood test to do a chromosome analysis. A chromosome is the part of a cell that contains genetic information.\u000AA pelvic ultrasound, to see whether the ovaries are enlarged or have multiple follicles.\u000A\u000A\u000AWhat are the treatments for primary ovarian insufficiency (POI)?\u000ACurrently, there is no proven treatment to restore normal function to the ovaries. But there are treatments for some of the symptoms of POI. There are also ways to lower your health risks and treat the conditions that POI can cause: \u000AHormone therapy for menopause (sometimes called hormone replacement therapy or HRT). This is the most common treatment. It gives your body the estrogen and other hormones that your ovaries are not making. Hormone therapy for menopause improves sexual health and decreases the risks for heart disease and osteoporosis.\u000ACalcium and vitamin D supplements. Because women with POI are at higher risk for osteoporosis, you should take calcium and vitamin D every day.\u000AIn vitro fertilization (IVF). If you have POI and you wish to become pregnant, you may consider trying IVF.\u000ARegular physical activity and a healthy body weight. Getting regular exercise and controlling your weight can lower your risk for osteoporosis and heart disease.\u000ATreatments for associated conditions. If you have a condition that is related to POI, it is important to treat that as well. Treatments may involve medicines and hormones.\u000A\u000A\u000ANIH: National Institute of Child Health and Human Development",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "contentUrl": "https://medlineplus.gov/images/PrematureOvarianFailure.jpg"
+    },
+    "url": "https://medlineplus.gov/primaryovarianinsufficiency.html"
+  }
+]
+</script>
+
+    </body>
+</html>

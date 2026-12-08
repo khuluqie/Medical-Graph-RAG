@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"2284718","name":"remdesivir","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"6375","name":"levodopa","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

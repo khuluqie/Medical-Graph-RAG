@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"40254","name":"valproate","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

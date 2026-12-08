@@ -1,0 +1,1 @@
+"""Validasi otomatis struktur graph."""

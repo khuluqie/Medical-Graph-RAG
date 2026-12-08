@@ -1,0 +1,1 @@
+{"relatedGroup":{"rxcui":null,"conceptGroup":[{"tty":"BN","conceptProperties":[{"rxcui":"151839","name":"Haldol","synonym":"","tty":"BN","language":"ENG","suppress":"N","umlscui":""}]}]}}

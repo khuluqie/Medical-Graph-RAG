@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"9524","name":"sulfasalazine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

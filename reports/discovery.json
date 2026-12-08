@@ -1,0 +1,2676 @@
+{
+  "timestamp_utc": "2026-12-07T15:06:57.359804+00:00",
+  "uri": "bolt://localhost:7687",
+  "database": "neo4j",
+  "username": "neo4j",
+  "status": "connected",
+  "findings": {
+    "databases": [
+      {
+        "name": "neo4j",
+        "currentStatus": "online",
+        "default": true,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "pertemuan-2",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "pertemuan-3",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "pertemuan-5",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "pertemuan-6",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "system",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      },
+      {
+        "name": "tugas-akhir",
+        "currentStatus": "online",
+        "default": false,
+        "address": "localhost:7687"
+      }
+    ],
+    "labels": [
+      {
+        "label": "DokumenMedis"
+      },
+      {
+        "label": "FaktorRisiko"
+      },
+      {
+        "label": "Gejala"
+      },
+      {
+        "label": "Komplikasi"
+      },
+      {
+        "label": "KondisiMedis"
+      },
+      {
+        "label": "Mikroorganisme"
+      },
+      {
+        "label": "Obat"
+      },
+      {
+        "label": "Organ"
+      },
+      {
+        "label": "PemeriksaanMedis"
+      },
+      {
+        "label": "Pencegahan"
+      },
+      {
+        "label": "Pengobatan"
+      },
+      {
+        "label": "Penyakit"
+      },
+      {
+        "label": "Penyebab"
+      },
+      {
+        "label": "Pertanyaan"
+      },
+      {
+        "label": "PotonganDokumen"
+      },
+      {
+        "label": "SistemTubuh"
+      },
+      {
+        "label": "ZatAktif"
+      }
+    ],
+    "relationship_types": [
+      {
+        "relationshipType": "DICEGAH_DENGAN"
+      },
+      {
+        "relationshipType": "DIDIAGNOSIS_DENGAN"
+      },
+      {
+        "relationshipType": "DIDOKUMENTASIKAN_DALAM"
+      },
+      {
+        "relationshipType": "DIOBATI_DENGAN"
+      },
+      {
+        "relationshipType": "DIOLEH_MIKROORGANISME"
+      },
+      {
+        "relationshipType": "DIPICU_OLEH"
+      },
+      {
+        "relationshipType": "DISEBABKAN_OLEH"
+      },
+      {
+        "relationshipType": "DOKUMEN_MENDESKRIPSIKAN_ENTITAS"
+      },
+      {
+        "relationshipType": "GEJALA_PADA_ORGAN"
+      },
+      {
+        "relationshipType": "KOMPLIKASI_PADA_ORGAN"
+      },
+      {
+        "relationshipType": "MEMILIKI_GEJALA"
+      },
+      {
+        "relationshipType": "MEMILIKI_POTONGAN"
+      },
+      {
+        "relationshipType": "MENYEBABKAN_KOMPLIKASI"
+      },
+      {
+        "relationshipType": "MERUPAKAN_SUBKELAS_DARI"
+      },
+      {
+        "relationshipType": "OBAT_MENGANDUNG_ZAT_AKTIF"
+      },
+      {
+        "relationshipType": "ORGAN_DALAM_SISTEM"
+      },
+      {
+        "relationshipType": "PENYAKIT_MENGGUNAKAN_OBAT"
+      },
+      {
+        "relationshipType": "PENYAKIT_PADA_SISTEM"
+      },
+      {
+        "relationshipType": "POTONGAN_MENYEBUTKAN_ENTITAS"
+      },
+      {
+        "relationshipType": "TERKAIT_KONDISI_MEDIS"
+      }
+    ],
+    "property_keys": [
+      {
+        "propertyKey": "catatan"
+      },
+      {
+        "propertyKey": "deskripsi"
+      },
+      {
+        "propertyKey": "dokumen_pendukung"
+      },
+      {
+        "propertyKey": "entitas_target"
+      },
+      {
+        "propertyKey": "entitas_tersebut"
+      },
+      {
+        "propertyKey": "id_dokumen"
+      },
+      {
+        "propertyKey": "id_node"
+      },
+      {
+        "propertyKey": "id_relasi"
+      },
+      {
+        "propertyKey": "isi"
+      },
+      {
+        "propertyKey": "jalur_relasi"
+      },
+      {
+        "propertyKey": "jawaban_referensi"
+      },
+      {
+        "propertyKey": "jenis_pertanyaan"
+      },
+      {
+        "propertyKey": "jenis_sumber"
+      },
+      {
+        "propertyKey": "judul"
+      },
+      {
+        "propertyKey": "judul_sumber"
+      },
+      {
+        "propertyKey": "kategori"
+      },
+      {
+        "propertyKey": "kategori_dokumen"
+      },
+      {
+        "propertyKey": "nama"
+      },
+      {
+        "propertyKey": "nama_inggris"
+      },
+      {
+        "propertyKey": "nama_penerbit"
+      },
+      {
+        "propertyKey": "nomor_urutan"
+      },
+      {
+        "propertyKey": "status_dapat_dijawab"
+      },
+      {
+        "propertyKey": "sumber_referensi"
+      },
+      {
+        "propertyKey": "tanggal_akses"
+      },
+      {
+        "propertyKey": "teks_pertanyaan"
+      },
+      {
+        "propertyKey": "tingkat_kesulitan"
+      },
+      {
+        "propertyKey": "tingkat_verifikasi"
+      },
+      {
+        "propertyKey": "url_sumber"
+      }
+    ],
+    "node_counts_per_label": [
+      {
+        "label": "PotonganDokumen",
+        "count": 545
+      },
+      {
+        "label": "Gejala",
+        "count": 350
+      },
+      {
+        "label": "Obat",
+        "count": 200
+      },
+      {
+        "label": "FaktorRisiko",
+        "count": 183
+      },
+      {
+        "label": "Pertanyaan",
+        "count": 180
+      },
+      {
+        "label": "DokumenMedis",
+        "count": 160
+      },
+      {
+        "label": "Pengobatan",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "count": 150
+      },
+      {
+        "label": "Penyakit",
+        "count": 128
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "count": 120
+      },
+      {
+        "label": "Mikroorganisme",
+        "count": 114
+      },
+      {
+        "label": "KondisiMedis",
+        "count": 100
+      },
+      {
+        "label": "Organ",
+        "count": 96
+      },
+      {
+        "label": "Pencegahan",
+        "count": 90
+      },
+      {
+        "label": "Komplikasi",
+        "count": 24
+      },
+      {
+        "label": "SistemTubuh",
+        "count": 14
+      }
+    ],
+    "relationship_counts_per_type": [
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "count": 545
+      },
+      {
+        "type": "POTONGAN_MENYEBUTKAN_ENTITAS",
+        "count": 495
+      },
+      {
+        "type": "MEMILIKI_GEJALA",
+        "count": 462
+      },
+      {
+        "type": "DOKUMEN_MENDESKRIPSIKAN_ENTITAS",
+        "count": 391
+      },
+      {
+        "type": "DIOBATI_DENGAN",
+        "count": 262
+      },
+      {
+        "type": "DIPICU_OLEH",
+        "count": 214
+      },
+      {
+        "type": "OBAT_MENGANDUNG_ZAT_AKTIF",
+        "count": 200
+      },
+      {
+        "type": "DIDOKUMENTASIKAN_DALAM",
+        "count": 195
+      },
+      {
+        "type": "MERUPAKAN_SUBKELAS_DARI",
+        "count": 190
+      },
+      {
+        "type": "DIDIAGNOSIS_DENGAN",
+        "count": 180
+      },
+      {
+        "type": "DISEBABKAN_OLEH",
+        "count": 159
+      },
+      {
+        "type": "TERKAIT_KONDISI_MEDIS",
+        "count": 152
+      },
+      {
+        "type": "PENYAKIT_PADA_SISTEM",
+        "count": 128
+      },
+      {
+        "type": "DIOLEH_MIKROORGANISME",
+        "count": 108
+      },
+      {
+        "type": "DICEGAH_DENGAN",
+        "count": 96
+      },
+      {
+        "type": "ORGAN_DALAM_SISTEM",
+        "count": 85
+      },
+      {
+        "type": "MENYEBABKAN_KOMPLIKASI",
+        "count": 26
+      },
+      {
+        "type": "GEJALA_PADA_ORGAN",
+        "count": 18
+      },
+      {
+        "type": "KOMPLIKASI_PADA_ORGAN",
+        "count": 4
+      },
+      {
+        "type": "PENYAKIT_MENGGUNAKAN_OBAT",
+        "count": 1
+      }
+    ],
+    "property_usage_per_label": [
+      {
+        "label": "DokumenMedis",
+        "key": "id_node",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "nama",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "url_sumber",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "deskripsi",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "kategori",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "sumber_referensi",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "judul_sumber",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "nama_penerbit",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "tanggal_akses",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "jenis_sumber",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "tingkat_verifikasi",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "judul",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "isi",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "kategori_dokumen",
+        "count": 160
+      },
+      {
+        "label": "DokumenMedis",
+        "key": "entitas_tersebut",
+        "count": 160
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "id_node",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "nama",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "url_sumber",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "sumber_referensi",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "judul_sumber",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "nama_penerbit",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "tanggal_akses",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "jenis_sumber",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "tingkat_verifikasi",
+        "count": 183
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "kategori",
+        "count": 182
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "catatan",
+        "count": 162
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "nama_inggris",
+        "count": 21
+      },
+      {
+        "label": "FaktorRisiko",
+        "key": "deskripsi",
+        "count": 20
+      },
+      {
+        "label": "Gejala",
+        "key": "id_node",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "nama",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "url_sumber",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "sumber_referensi",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "judul_sumber",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "nama_penerbit",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "tanggal_akses",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "jenis_sumber",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "tingkat_verifikasi",
+        "count": 350
+      },
+      {
+        "label": "Gejala",
+        "key": "kategori",
+        "count": 337
+      },
+      {
+        "label": "Gejala",
+        "key": "nama_inggris",
+        "count": 178
+      },
+      {
+        "label": "Gejala",
+        "key": "catatan",
+        "count": 172
+      },
+      {
+        "label": "Gejala",
+        "key": "deskripsi",
+        "count": 165
+      },
+      {
+        "label": "Komplikasi",
+        "key": "id_node",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "nama",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "url_sumber",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "sumber_referensi",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "judul_sumber",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "nama_penerbit",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "tanggal_akses",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "jenis_sumber",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "tingkat_verifikasi",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "nama_inggris",
+        "count": 24
+      },
+      {
+        "label": "Komplikasi",
+        "key": "deskripsi",
+        "count": 22
+      },
+      {
+        "label": "Komplikasi",
+        "key": "kategori",
+        "count": 22
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "id_node",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "nama",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "url_sumber",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "sumber_referensi",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "judul_sumber",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "nama_penerbit",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "tanggal_akses",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "jenis_sumber",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "tingkat_verifikasi",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "nama_inggris",
+        "count": 100
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "deskripsi",
+        "count": 97
+      },
+      {
+        "label": "KondisiMedis",
+        "key": "kategori",
+        "count": 97
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "id_node",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "nama",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "url_sumber",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "deskripsi",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "kategori",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "sumber_referensi",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "judul_sumber",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "nama_penerbit",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "tanggal_akses",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "jenis_sumber",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "tingkat_verifikasi",
+        "count": 114
+      },
+      {
+        "label": "Mikroorganisme",
+        "key": "nama_inggris",
+        "count": 113
+      },
+      {
+        "label": "Obat",
+        "key": "id_node",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "nama",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "url_sumber",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "deskripsi",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "kategori",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "sumber_referensi",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "judul_sumber",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "nama_penerbit",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "tanggal_akses",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "jenis_sumber",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "tingkat_verifikasi",
+        "count": 200
+      },
+      {
+        "label": "Obat",
+        "key": "nama_inggris",
+        "count": 200
+      },
+      {
+        "label": "Organ",
+        "key": "id_node",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "nama",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "url_sumber",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "deskripsi",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "sumber_referensi",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "judul_sumber",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "nama_penerbit",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "tanggal_akses",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "jenis_sumber",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "tingkat_verifikasi",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "nama_inggris",
+        "count": 96
+      },
+      {
+        "label": "Organ",
+        "key": "kategori",
+        "count": 85
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "id_node",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "nama",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "url_sumber",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "sumber_referensi",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "judul_sumber",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "nama_penerbit",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "tanggal_akses",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "jenis_sumber",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "tingkat_verifikasi",
+        "count": 120
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "kategori",
+        "count": 117
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "catatan",
+        "count": 66
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "nama_inggris",
+        "count": 54
+      },
+      {
+        "label": "PemeriksaanMedis",
+        "key": "deskripsi",
+        "count": 51
+      },
+      {
+        "label": "Pencegahan",
+        "key": "id_node",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "nama",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "url_sumber",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "kategori",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "sumber_referensi",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "judul_sumber",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "nama_penerbit",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "tanggal_akses",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "jenis_sumber",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "tingkat_verifikasi",
+        "count": 90
+      },
+      {
+        "label": "Pencegahan",
+        "key": "catatan",
+        "count": 87
+      },
+      {
+        "label": "Pencegahan",
+        "key": "deskripsi",
+        "count": 3
+      },
+      {
+        "label": "Pencegahan",
+        "key": "nama_inggris",
+        "count": 3
+      },
+      {
+        "label": "Pengobatan",
+        "key": "id_node",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "nama",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "url_sumber",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "deskripsi",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "sumber_referensi",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "judul_sumber",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "nama_penerbit",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "tanggal_akses",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "jenis_sumber",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "tingkat_verifikasi",
+        "count": 150
+      },
+      {
+        "label": "Pengobatan",
+        "key": "nama_inggris",
+        "count": 150
+      },
+      {
+        "label": "Penyakit",
+        "key": "id_node",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "nama",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "url_sumber",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "deskripsi",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "kategori",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "sumber_referensi",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "judul_sumber",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "nama_penerbit",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "tanggal_akses",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "jenis_sumber",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "tingkat_verifikasi",
+        "count": 128
+      },
+      {
+        "label": "Penyakit",
+        "key": "nama_inggris",
+        "count": 128
+      },
+      {
+        "label": "Penyebab",
+        "key": "id_node",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "nama",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "url_sumber",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "sumber_referensi",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "judul_sumber",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "nama_penerbit",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "tanggal_akses",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "jenis_sumber",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "tingkat_verifikasi",
+        "count": 150
+      },
+      {
+        "label": "Penyebab",
+        "key": "kategori",
+        "count": 148
+      },
+      {
+        "label": "Penyebab",
+        "key": "catatan",
+        "count": 122
+      },
+      {
+        "label": "Penyebab",
+        "key": "nama_inggris",
+        "count": 28
+      },
+      {
+        "label": "Penyebab",
+        "key": "deskripsi",
+        "count": 26
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "id_node",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "nama",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "url_sumber",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "jenis_pertanyaan",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "kategori",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "sumber_referensi",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "judul_sumber",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "nama_penerbit",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "tanggal_akses",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "jenis_sumber",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "tingkat_verifikasi",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "teks_pertanyaan",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "tingkat_kesulitan",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "status_dapat_dijawab",
+        "count": 180
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "deskripsi",
+        "count": 164
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "jawaban_referensi",
+        "count": 164
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "entitas_target",
+        "count": 164
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "jalur_relasi",
+        "count": 164
+      },
+      {
+        "label": "Pertanyaan",
+        "key": "dokumen_pendukung",
+        "count": 69
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "id_node",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "nama",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "url_sumber",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "deskripsi",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "kategori",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "sumber_referensi",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "judul_sumber",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "nama_penerbit",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "tanggal_akses",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "jenis_sumber",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "tingkat_verifikasi",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "isi",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "nomor_urutan",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "id_dokumen",
+        "count": 545
+      },
+      {
+        "label": "PotonganDokumen",
+        "key": "entitas_tersebut",
+        "count": 242
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "id_node",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "nama",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "url_sumber",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "deskripsi",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "kategori",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "sumber_referensi",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "judul_sumber",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "nama_penerbit",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "tanggal_akses",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "jenis_sumber",
+        "count": 14
+      },
+      {
+        "label": "SistemTubuh",
+        "key": "tingkat_verifikasi",
+        "count": 14
+      },
+      {
+        "label": "ZatAktif",
+        "key": "id_node",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "nama",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "url_sumber",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "deskripsi",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "kategori",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "sumber_referensi",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "judul_sumber",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "nama_penerbit",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "tanggal_akses",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "jenis_sumber",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "tingkat_verifikasi",
+        "count": 150
+      },
+      {
+        "label": "ZatAktif",
+        "key": "nama_inggris",
+        "count": 150
+      }
+    ],
+    "constraints": [
+      {
+        "id": 31,
+        "name": "DokumenMedis_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "DokumenMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "DokumenMedis_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 11,
+        "name": "FaktorRisiko_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FaktorRisiko"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "FaktorRisiko_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 5,
+        "name": "Gejala_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Gejala"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Gejala_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 25,
+        "name": "Komplikasi_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Komplikasi"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Komplikasi_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 29,
+        "name": "KondisiMedis_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "KondisiMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "KondisiMedis_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 15,
+        "name": "Mikroorganisme_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Mikroorganisme"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Mikroorganisme_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 17,
+        "name": "Obat_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Obat"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Obat_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 7,
+        "name": "Organ_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Organ"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Organ_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 27,
+        "name": "PemeriksaanMedis_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "PemeriksaanMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "PemeriksaanMedis_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 23,
+        "name": "Pencegahan_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Pencegahan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Pencegahan_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 21,
+        "name": "Pengobatan_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Pengobatan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Pengobatan_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 3,
+        "name": "Penyakit_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Penyakit"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Penyakit_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 13,
+        "name": "Penyebab_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Penyebab"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Penyebab_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 35,
+        "name": "Pertanyaan_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Pertanyaan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "Pertanyaan_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 33,
+        "name": "PotonganDokumen_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "PotonganDokumen"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "PotonganDokumen_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 9,
+        "name": "SistemTubuh_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "SistemTubuh"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "SistemTubuh_id_node",
+        "propertyType": null
+      },
+      {
+        "id": 19,
+        "name": "ZatAktif_id_node",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "ZatAktif"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "enforcedLabel": null,
+        "ownedIndex": "ZatAktif_id_node",
+        "propertyType": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "DokumenMedis_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "DokumenMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "DokumenMedis_url_sumber",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "DokumenMedis"
+        ],
+        "properties": [
+          "url_sumber"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "FaktorRisiko_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "FaktorRisiko"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Gejala_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Gejala"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Gejala_nama",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Gejala"
+        ],
+        "properties": [
+          "nama"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Komplikasi_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Komplikasi"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "KondisiMedis_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "KondisiMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Mikroorganisme_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Mikroorganisme"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Obat_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Obat"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Obat_nama",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Obat"
+        ],
+        "properties": [
+          "nama"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Organ_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Organ"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Organ_nama",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Organ"
+        ],
+        "properties": [
+          "nama"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "PemeriksaanMedis_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "PemeriksaanMedis"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Pencegahan_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Pencegahan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Pengobatan_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Pengobatan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Penyakit_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Penyakit"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Penyakit_nama",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Penyakit"
+        ],
+        "properties": [
+          "nama"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Penyebab_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Penyebab"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Pertanyaan_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Pertanyaan"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "Pertanyaan_jenis_pertanyaan",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "Pertanyaan"
+        ],
+        "properties": [
+          "jenis_pertanyaan"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "PotonganDokumen_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "PotonganDokumen"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "SistemTubuh_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "SistemTubuh"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "ZatAktif_id_node",
+        "type": "RANGE",
+        "state": "ONLINE",
+        "labelsOrTypes": [
+          "ZatAktif"
+        ],
+        "properties": [
+          "id_node"
+        ],
+        "populationPercent": 100.0
+      },
+      {
+        "name": "index_1b9dcc97",
+        "type": "LOOKUP",
+        "state": "ONLINE",
+        "labelsOrTypes": null,
+        "properties": null,
+        "populationPercent": 100.0
+      },
+      {
+        "name": "index_460996c0",
+        "type": "LOOKUP",
+        "state": "ONLINE",
+        "labelsOrTypes": null,
+        "properties": null,
+        "populationPercent": 100.0
+      }
+    ],
+    "vector_indexes": [],
+    "sample_nodes": [
+      {
+        "labels": [
+          "DokumenMedis"
+        ],
+        "keys": [
+          "id_node",
+          "nama",
+          "url_sumber",
+          "deskripsi",
+          "kategori",
+          "sumber_referensi",
+          "judul_sumber",
+          "nama_penerbit",
+          "tanggal_akses",
+          "jenis_sumber",
+          "tingkat_verifikasi",
+          "judul",
+          "isi",
+          "kategori_dokumen",
+          "entitas_tersebut"
+        ],
+        "props": {
+          "entitas_tersebut": "PENYAKIT_leukemia_mieloid_akut;GEJALA_anemia",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_akut",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Leukemia Myeloid Akut",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cel",
+          "judul": "Leukemia Myeloid Akut",
+          "isi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cells help your body fight infection\nRed blood cells deliver oxygen from your lungs to your tissues and organs\nPlatelets help form clots to stop bleeding\nWhen you have leukemia, your bone marrow makes large numbers of abnormal cells. This problem most often happens with white blood cells. These abnormal cells build up in your bone marrow and blood. They crowd out the healthy blood cells and make it hard for your cells and blood to do their work.\n## What is acute myeloid leukemia (AML)?\nAcute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells.\n## What causes acute myeloid leukemia (AML)?\nAML happens when there are changes in the genetic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown. However, there are certain factors that raise your risk of AML.\n## Who is at risk for acute myeloid leukemia (AML)?\nThe factors that raise your risk of AML include:\nBeing male\nSmoking, especially after age 60\nHaving had chemotherapy or radiation therapy\nTreatment for acute lymphoblastic leukemia (ALL) as a child\nExposure to the chemical benzene\nA history of another blood disorder such as myelodysplastic syndrome\n## What are the symptoms of acute myeloid leukemia (AML)?\nThe signs and symptoms of AML include:\nFever\nShortness of breath\nEasy bruising or bleeding\nPetechiae, which are tiny red dots under the skin. They are caused by bleeding.\nWeakness or feeling tired\nWeight loss or loss of appetite\nBone or joint pain, if the abnormal cells build up near or inside the bones\n## How is acute myeloid leukemia (AML) diagnosed?\nYour health care provider may use many tools to diagnose AML and figure out which subtype you have:\nA physical exam\nA medical history\nBlood tests, such as a complete blood count (CBC) and blood smear\nBone marrow tests . There are two main types - bone marrow aspiration and bone marrow biopsy. Both tests involve removing a sample of bone marrow and bone. The samples are sent to a lab for testing.\nGenetic tests to look for gene and chromosome changes\nIf you are diagnosed with AML, you may have additional tests to see whether the cancer has spread. These include imaging tests and a lumbar puncture , which is a procedure to collect and test cerebrospinal fluid (CSF).\n## What are the treatments for acute myeloid leukemia (AML)?\nTreatments for AML include:\nChemotherapy\nRadiation therapy\nChemotherapy with stem cell transplant\nOther anticancer medicines\nWhich treatment you get often depends on which subtype of AML you have. Treatment is usually done in two phases:\nThe goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared.\nThe second phase is known as post-remission therapy. Its goal is to prevent a relapse (return) of the cancer. It involves killing any remaining leukemia cells that may not be active but could begin to regrow.\nNIH: National Cancer Institute"
+        }
+      },
+      {
+        "labels": [
+          "DokumenMedis"
+        ],
+        "keys": [
+          "id_node",
+          "nama",
+          "url_sumber",
+          "deskripsi",
+          "kategori",
+          "sumber_referensi",
+          "judul_sumber",
+          "nama_penerbit",
+          "tanggal_akses",
+          "jenis_sumber",
+          "tingkat_verifikasi",
+          "judul",
+          "isi",
+          "kategori_dokumen",
+          "entitas_tersebut"
+        ],
+        "props": {
+          "entitas_tersebut": "PENYAKIT_sklerosis_lateral_amiotrofik;ORGAN_brain;ORGAN_sendi;PENYAKIT_stroke",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_sklerosis_lateral_amyotrofik",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
+          "url_sumber": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Sklerosis Lateral Amyotrofik",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is amyotrophic lateral sclerosis (ALS)?\nAmyotrophic lateral sclerosis (ALS), often called Lou Gehrig's disease, is a disease of the nervous system . It attacks nerve cells called motor neurons in the brain and spinal cord. These neurons send messages from your brain and spinal cord to your v",
+          "judul": "Sklerosis Lateral Amyotrofik",
+          "isi": "## What is amyotrophic lateral sclerosis (ALS)?\nAmyotrophic lateral sclerosis (ALS), often called Lou Gehrig's disease, is a disease of the nervous system . It attacks nerve cells called motor neurons in the brain and spinal cord. These neurons send messages from your brain and spinal cord to your voluntary muscles. These are the muscles you can control, such as those in your arms and legs.\nALS is a progressive disease, meaning it gets worse over time. As the motor neurons die, they stop sending messages to the muscles. As a result, the muscles become weak , twitch, and waste away.\n## Who is more likely to develop amyotrophic lateral sclerosis (ALS)?\nALS can happen at any age, but its symptoms most often begin between ages 55 and 75. There are certain factors that may raise your risk of developing ALS:\nBeing male\nBeing White and not Hispanic\nHaving a family member with ALS\n## What causes amyotrophic lateral sclerosis (ALS)?\nALS can be sporadic or familial:\nMost of the time, ALS is sporadic , meaning that there is no family history of the disease. Researchers don't know what causes this type, but it may be a combination of genetics and environmental factors.\nFamilial ALS is much less common. It is inherited (passed down through families).\n## What are the symptoms of amyotrophic lateral sclerosis (ALS)?\nThe early symptoms of ALS are often mild. They may begin in one arm or leg or in the muscles used for speaking and swallowing. You may notice:\nMuscle twitches or cramps\nStiff or weak muscles in the neck, arm, or leg\nTrouble walking , running, or writing\nSlurred speech\nTrouble chewing or swallowing\nOver time, weakness spreads to other parts of the body. You gradually lose the ability to move, speak, eat, and breathe on your own. Most people with ALS can still reason, remember, and understand, but some have changes in language, thinking, or behavior. Some may develop a form of dementia known as frontotemporal dementia (FTD-ALS).\n## How is amyotrophic lateral sclerosis (ALS) diagnosed?\nThere is no single test for ALS. Since the symptoms are like those of other diseases, ALS can be hard to diagnose, especially in its early stages.\nYour health care provider will do a physical exam and a neurological exam and ask about your health history. You may also have tests to rule out other conditions, such as:\nAn electromyography (EMG) and nerve conduction studies (NCS) to check how your nerves and muscles are working\nAn MRI scan of your brain and spinal cord\nA spinal tap (lumbar puncture)\nBlood and urine tests\n## How is amyotrophic lateral sclerosis (ALS) treated?\nThere's no treatment to reverse the damage from ALS. But medicines may slow the loss of function, help relieve symptoms, and sometimes help you live longer.\nA team of providers can help you stay active and independent for as long as possible, with treatments such as:\nPhysical, occupational, and speech therapy\nDevices to help you communicate\nA feeding tube , if you can't eat safely\nBreathing support , such as a mask used during sleep, and later, a breathing machine\nMost people with ALS die from respiratory failure , often within three to five years after symptoms begin. But some people live 10 years or longer.\nSupport groups and mental health counseling may help you and your family cope with the illness and its impact on your life.\n## Can amyotrophic lateral sclerosis (ALS) be prevented?\nThere is no known way to prevent ALS. If ALS runs in your family, talk with your provider about whether genetic counseling and testing may be right for you.\nNIH: National Institute of Neurological Disorders and Stroke"
+        }
+      },
+      {
+        "labels": [
+          "DokumenMedis"
+        ],
+        "keys": [
+          "id_node",
+          "nama",
+          "url_sumber",
+          "deskripsi",
+          "kategori",
+          "sumber_referensi",
+          "judul_sumber",
+          "nama_penerbit",
+          "tanggal_akses",
+          "jenis_sumber",
+          "tingkat_verifikasi",
+          "judul",
+          "isi",
+          "kategori_dokumen",
+          "entitas_tersebut"
+        ],
+        "props": {
+          "entitas_tersebut": "PENYAKIT_penyakit_ginjal_kronis_kelainan_mineral_dan_tulang",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_penyakit_ginjal_kronis",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/chronickidneydisease.html",
+          "url_sumber": "https://medlineplus.gov/chronickidneydisease.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Penyakit Ginjal Kronis",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "You have two kidneys, each about the size of your fist. Their main job is to filter your blood. They remove wastes and extra water, which become urine. They also keep the body's chemicals balanced, help control blood pressure, and make hormones.\nChronic kidney disease (CKD) means that your kidneys a",
+          "judul": "Penyakit Ginjal Kronis",
+          "isi": "You have two kidneys, each about the size of your fist. Their main job is to filter your blood. They remove wastes and extra water, which become urine. They also keep the body's chemicals balanced, help control blood pressure, and make hormones.\nChronic kidney disease (CKD) means that your kidneys are damaged and can't filter blood as they should. This damage can cause wastes to build up in your body. It can also cause other problems that can harm your health. Diabetes and high blood pressure are the most common causes of CKD.\nThe kidney damage occurs slowly over many years. Many people don't have any symptoms until their kidney disease is very advanced. Blood and urine tests are the only way to know if you have kidney disease.\nTreatments cannot cure kidney disease, but they may slow kidney disease. They include medicines to lower blood pressure , control blood sugar , and lower cholesterol . CKD may still get worse over time. Sometimes it can lead to kidney failure . If your kidneys fail, you will need dialysis or a kidney transplantation .\nYou can take steps to keep your kidneys healthier longer:\nChoose foods with less salt (sodium)\nControl your blood pressure ; your health care provider can tell you what your blood pressure should be\nKeep your blood sugar in the target range, if you have diabetes\nLimit the amount of alcohol you drink\nChoose foods that are healthy for your heart: fruits, vegetables, whole grains, and low-fat dairy foods\nLose weight if you are overweight\nBe physically active\nDon't smoke\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+        }
+      },
+      {
+        "labels": [
+          "DokumenMedis"
+        ],
+        "keys": [
+          "id_node",
+          "nama",
+          "url_sumber",
+          "deskripsi",
+          "kategori",
+          "sumber_referensi",
+          "judul_sumber",
+          "nama_penerbit",
+          "tanggal_akses",
+          "jenis_sumber",
+          "tingkat_verifikasi",
+          "judul",
+          "isi",
+          "kategori_dokumen",
+          "entitas_tersebut"
+        ],
+        "props": {
+          "entitas_tersebut": "PENYAKIT_leukemia_mieloid_akut;GEJALA_anemia",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_kronis",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/chronicmyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/chronicmyeloidleukemia.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Leukemia Myeloid Kronis",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cel",
+          "judul": "Leukemia Myeloid Kronis",
+          "isi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cells help your body fight infection\nRed blood cells deliver oxygen from your lungs to your tissues and organs\nPlatelets help form clots to stop bleeding\nWhen you have leukemia, your bone marrow makes large numbers of abnormal cells. This problem most often happens with white blood cells. These abnormal cells build up in your bone marrow and blood. They crowd out the healthy blood cells and make it hard for your cells and blood to do their work.\n## What is chronic myeloid leukemia (CML)?\nChronic myeloid leukemia (CML) is a type of chronic leukemia. \"Chronic\" means that the leukemia usually gets worse slowly. In CML, the bone marrow makes abnormal granulocytes (a type of white blood cell). These abnormal cells are also called blasts. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding . The abnormal cells can also spread outside the blood to other parts of the body.\nCML usually occurs in adults during or after middle age. It is rare in children .\n## What causes chronic myeloid leukemia (CML)?\nMost people with CML have a genetic change called the Philadelphia chromosome. It's called that because researchers in Philadelphia discovered it. People normally have 23 pairs of chromosomes in each cell. These chromosomes contain your DNA (genetic material). In CML, part of the DNA from one chromosome moves to another chromosome. It combines with some DNA there, which creates a new gene called BCR-ABL. This gene causes your bone marrow to make an abnormal protein. This protein allows the leukemia cells to grow out of control.\nThe Philadelphia chromosome isn't passed from parent to child. It happens during your lifetime. The cause is unknown.\n## Who is at risk for chronic myeloid leukemia (CML)?\nIt is hard to predict who will get CML. There are a few factors that could raise your risk:\nAge - your risk goes up as you get older\nCML is slightly more common in men\nExposure to high-dose radiation\n## What are the symptoms of chronic myeloid leukemia (CML)?\nSometimes CML does not cause symptoms. If you do have symptoms, they can include:\nFeeling very tired\nWeight loss for no known reason\nDrenching night sweats\nFever\nPain or a feeling of fullness below the ribs on the left side\n## How is chronic myeloid leukemia (CML) diagnosed?\nYour health care provider may use many tools to diagnose CML:\nA physical exam\nA medical history\nBlood tests, such as a complete blood count (CBC) with differential and blood chemistry tests. Blood chemistry tests measure different substances in the blood, including electrolytes, fats, proteins, glucose (sugar), and enzymes. Specific blood chemistry tests include a basic metabolic panel (BMP) , a comprehensive metabolic panel (CMP) , kidney function tests , liver function tests , and an electrolyte panel .\nBone marrow tests . There are two main types - bone marrow aspiration and bone marrow biopsy. Both tests involve removing a sample of bone marrow and bone. The samples are sent to a lab for testing.\nGenetic tests to look for gene and chromosome changes, including tests to look for the Philadelphia chromosome\nIf you are diagnosed with CML, you may have additional tests such as imaging tests to see whether the cancer has spread.\n## What are the phases of chronic myeloid leukemia (CML)?\nCML has three phases. The phases are based on how much the CML has grown or spread:\nChronic phase, where less than 10% of cells in the blood and bone marrow are blast cells (leukemia cells). Most people are diagnosed in this phase, and many do not have symptoms. Standard treatment usually helps in this phase.\nAccelerated phase, 10% to 19% of the cells in the blood and bone marrow are blast cells. In this phase, people often have symptoms and standard treatment may not be as effective as in the chronic phase.\nBlastic phase, where 20% or more of the cells in the blood or bone marrow are blast cells. The blast cells have spread to other tissues and organs. If you have tiredness, fever, and an enlarged spleen during the blastic phase, it is called a blast crisis. This phase is harder to treat.\n## What are the treatments for chronic myeloid leukemia (CML)?\nThere are several different treatments for CML:\nTargeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells. For CML, the drugs are tyrosine kinase inhibitors (TKIs). They block tyrosine kinase, which is an enzyme that causes your bone marrow to make too many blasts.\nChemotherapy\nImmunotherapy\nHigh-dose chemotherapy with stem cell transplant\nDonor lymphocyte infusion (DLI). DLI is a treatment that may be used after a stem cell transplant. It involves giving you an infusion (into your bloodstream) of healthy lymphocytes from the stem cell transplant donor. Lymphocytes are a type of white blood cell. These donor lymphocytes may kill the remaining cancer cells.\nSurgery to remove the spleen (splenectomy)\nWhich treatments you get will depend on which phase you are in, your age, your overall health, and other factors. When the signs and symptoms of CML are reduced or have disappeared, it is called remission. The CML may come back after remission, and you may need more treatment.\nNIH: National Cancer Institute"
+        }
+      },
+      {
+        "labels": [
+          "DokumenMedis"
+        ],
+        "keys": [
+          "id_node",
+          "nama",
+          "url_sumber",
+          "deskripsi",
+          "kategori",
+          "sumber_referensi",
+          "judul_sumber",
+          "nama_penerbit",
+          "tanggal_akses",
+          "jenis_sumber",
+          "tingkat_verifikasi",
+          "judul",
+          "isi",
+          "kategori_dokumen",
+          "entitas_tersebut"
+        ],
+        "props": {
+          "entitas_tersebut": "PENYAKIT_penyakit_arteri_koroner;ORGAN_artery_disease;PENYAKIT_stroke;FAKTORRISIKO_stres;KONDISIMEDIS_angina",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_penyakit_arteri_koroner",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/coronaryarterydisease.html",
+          "url_sumber": "https://medlineplus.gov/coronaryarterydisease.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Penyakit arteri koroner",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is coronary artery disease?\nCoronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women.\nCAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When t",
+          "judul": "Penyakit arteri koroner",
+          "isi": "## What is coronary artery disease?\nCoronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women.\nCAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs.\n## What causes coronary artery disease?\nCAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis .\nAs plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly.\n## What are the types of coronary artery disease?\nObstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow.\nNonobstructive CAD is when a large coronary artery is narrowed by less than 50%.\nCoronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women.\n## Who is more likely to have coronary artery disease?\nYou may be more likely to develop CAD if you:\nEat a diet high in saturated fat\nSmoke or use tobacco products\nAre not physically active\nAre overweight or have obesity\nHave high blood pressure , high cholesterol , or high blood glucose ( diabetes )\nHave a family history of heart disease, especially in a parent or sibling who had it before age 50\nAre getting older, especially men, who tend to develop CAD earlier in life than women\nYour health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk.\n## What are symptoms of coronary artery disease?\nSymptoms of CAD vary from person to person. Some people have no symptoms at all. Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ).\nWhen symptoms do occur, they may include:\nChest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm\nShortness of breath\nFeeling unusually fatigued\nThese symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up.\nGet emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911.\n## What other problems does coronary artery disease cause?\nOver time, reduced blood flow from CAD can lead to serious heart problems, including:\nAngina , which is chest pain or discomfort caused by reduced blood flow to your heart\nHeart attack, which occurs when a blood clot suddenly blocks blood flow to part of your heart, causing permanent damage to your heart muscle\nHeart failure , which occurs when your heart can't pump enough blood to meet your body's needs\nArrhythmia , which is a problem with the rate or rhythm of your heartbeat\n## How is coronary artery disease diagnosed?\nTo find out if you have CAD, your provider may:\nAsk about your symptoms\nAsk about your personal and family health history\nReview your risk factors and lifestyle habits\nDo a physical exam, including checking your blood pressure\nOrder blood tests, including checking your cholesterol and blood glucose\nOrder heart health tests\n## What are the treatments for coronary artery disease?\nIf you have CAD, your provider will work with you to create a treatment plan based on which arteries are affected, how much blood flow is blocked, and what other health conditions you have. Treatments may include:\nHeart-healthy lifestyle changes , such as eating a heart-healthy diet, being more active, and quitting smoking\nMedicines to lower blood pressure , reduce cholesterol , control blood glucose , or prevent blood clots\nProcedures or surgery , such as angioplasty , or coronary artery bypass grafting (CABG) , to open or bypass blocked arteries\nCardiac rehabilitation , to improve your quality of life and help prevent future heart problems\n## Can coronary artery disease be prevented?\nYou may be able to lower your risk of CAD or slow its progress by managing risk factors and making healthy lifestyle choices. Steps that may help include:\nChoosing heart-healthy foods\nBeing physically active on a regular basis\nReaching or maintaining a healthy weight\nNot smoking and avoiding secondhand smoke\nLimiting alcohol\nManaging stress\nGetting enough good-quality sleep\nNIH: National Heart, Lung, and Blood Institute"
+        }
+      }
+    ],
+    "sample_chunks": [
+      {
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_dokumen": "DOKUMENMEDIS_leukemia_myeloid_akut",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_akut_C001",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "nomor_urutan": 1,
+          "nama": "Potongan 1 dari Leukemia Myeloid Akut",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is leukemia? Leukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white",
+          "isi": "## What is leukemia? Leukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job: White blood cells help your body fight infection Red blood cells deliver oxygen from your lungs to your tissues and organs Platelets help form clots to stop bleeding When you have leukemia, your bone marrow makes large numbers of abnormal cells. This problem most often happens with white blood cells. These abnormal cells build up in your bone marrow and blood. They crowd out the healthy blood cells and make it hard for your cells and blood to do their work. ## What is acute myeloid leukemia (AML)? Acute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets."
+        }
+      },
+      {
+        "props": {
+          "entitas_tersebut": "GEJALA_anemia",
+          "tingkat_verifikasi": "terverifikasi",
+          "id_dokumen": "DOKUMENMEDIS_leukemia_myeloid_akut",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_akut_C002",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "nomor_urutan": 2,
+          "nama": "Potongan 2 dari Leukemia Myeloid Akut",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "ets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cel",
+          "isi": "ets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body. There are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells. ## What causes acute myeloid leukemia (AML)? AML happens when there are changes in the genetic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown. However, there are certain factors that raise your risk of AML."
+        }
+      },
+      {
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_dokumen": "DOKUMENMEDIS_leukemia_myeloid_akut",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_akut_C003",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "nomor_urutan": 3,
+          "nama": "Potongan 3 dari Leukemia Myeloid Akut",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "ic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown. However, there are certain factors that raise your risk of AML. ## Who is at risk for acute myeloid leukemia (AML",
+          "isi": "ic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown. However, there are certain factors that raise your risk of AML. ## Who is at risk for acute myeloid leukemia (AML)? The factors that raise your risk of AML include: Being male Smoking, especially after age 60 Having had chemotherapy or radiation therapy Treatment for acute lymphoblastic leukemia (ALL) as a child Exposure to the chemical benzene A history of another blood disorder such as myelodysplastic syndrome ## What are the symptoms of acute myeloid leukemia (AML)? The signs and symptoms of AML include: Fever Shortness of breath Easy bruising or bleeding Petechiae, which are tiny red dots under the skin. They are caused by bleeding."
+        }
+      }
+    ],
+    "sample_documents": [
+      {
+        "props": {
+          "entitas_tersebut": "PENYAKIT_leukemia_mieloid_akut;GEJALA_anemia",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_leukemia_myeloid_akut",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "url_sumber": "https://medlineplus.gov/acutemyeloidleukemia.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Leukemia Myeloid Akut",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cel",
+          "judul": "Leukemia Myeloid Akut",
+          "isi": "## What is leukemia?\nLeukemia is a term for cancers of the blood cells. Leukemia starts in blood-forming tissues such as the bone marrow. Your bone marrow makes the cells which will develop into white blood cells, red blood cells, and platelets. Each type of cell has a different job:\nWhite blood cells help your body fight infection\nRed blood cells deliver oxygen from your lungs to your tissues and organs\nPlatelets help form clots to stop bleeding\nWhen you have leukemia, your bone marrow makes large numbers of abnormal cells. This problem most often happens with white blood cells. These abnormal cells build up in your bone marrow and blood. They crowd out the healthy blood cells and make it hard for your cells and blood to do their work.\n## What is acute myeloid leukemia (AML)?\nAcute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia , and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells.\n## What causes acute myeloid leukemia (AML)?\nAML happens when there are changes in the genetic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown. However, there are certain factors that raise your risk of AML.\n## Who is at risk for acute myeloid leukemia (AML)?\nThe factors that raise your risk of AML include:\nBeing male\nSmoking, especially after age 60\nHaving had chemotherapy or radiation therapy\nTreatment for acute lymphoblastic leukemia (ALL) as a child\nExposure to the chemical benzene\nA history of another blood disorder such as myelodysplastic syndrome\n## What are the symptoms of acute myeloid leukemia (AML)?\nThe signs and symptoms of AML include:\nFever\nShortness of breath\nEasy bruising or bleeding\nPetechiae, which are tiny red dots under the skin. They are caused by bleeding.\nWeakness or feeling tired\nWeight loss or loss of appetite\nBone or joint pain, if the abnormal cells build up near or inside the bones\n## How is acute myeloid leukemia (AML) diagnosed?\nYour health care provider may use many tools to diagnose AML and figure out which subtype you have:\nA physical exam\nA medical history\nBlood tests, such as a complete blood count (CBC) and blood smear\nBone marrow tests . There are two main types - bone marrow aspiration and bone marrow biopsy. Both tests involve removing a sample of bone marrow and bone. The samples are sent to a lab for testing.\nGenetic tests to look for gene and chromosome changes\nIf you are diagnosed with AML, you may have additional tests to see whether the cancer has spread. These include imaging tests and a lumbar puncture , which is a procedure to collect and test cerebrospinal fluid (CSF).\n## What are the treatments for acute myeloid leukemia (AML)?\nTreatments for AML include:\nChemotherapy\nRadiation therapy\nChemotherapy with stem cell transplant\nOther anticancer medicines\nWhich treatment you get often depends on which subtype of AML you have. Treatment is usually done in two phases:\nThe goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared.\nThe second phase is known as post-remission therapy. Its goal is to prevent a relapse (return) of the cancer. It involves killing any remaining leukemia cells that may not be active but could begin to regrow.\nNIH: National Cancer Institute"
+        }
+      },
+      {
+        "props": {
+          "entitas_tersebut": "PENYAKIT_sklerosis_lateral_amiotrofik;ORGAN_brain;ORGAN_sendi;PENYAKIT_stroke",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_sklerosis_lateral_amyotrofik",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
+          "url_sumber": "https://medlineplus.gov/amyotrophiclateralsclerosis.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Sklerosis Lateral Amyotrofik",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "## What is amyotrophic lateral sclerosis (ALS)?\nAmyotrophic lateral sclerosis (ALS), often called Lou Gehrig's disease, is a disease of the nervous system . It attacks nerve cells called motor neurons in the brain and spinal cord. These neurons send messages from your brain and spinal cord to your v",
+          "judul": "Sklerosis Lateral Amyotrofik",
+          "isi": "## What is amyotrophic lateral sclerosis (ALS)?\nAmyotrophic lateral sclerosis (ALS), often called Lou Gehrig's disease, is a disease of the nervous system . It attacks nerve cells called motor neurons in the brain and spinal cord. These neurons send messages from your brain and spinal cord to your voluntary muscles. These are the muscles you can control, such as those in your arms and legs.\nALS is a progressive disease, meaning it gets worse over time. As the motor neurons die, they stop sending messages to the muscles. As a result, the muscles become weak , twitch, and waste away.\n## Who is more likely to develop amyotrophic lateral sclerosis (ALS)?\nALS can happen at any age, but its symptoms most often begin between ages 55 and 75. There are certain factors that may raise your risk of developing ALS:\nBeing male\nBeing White and not Hispanic\nHaving a family member with ALS\n## What causes amyotrophic lateral sclerosis (ALS)?\nALS can be sporadic or familial:\nMost of the time, ALS is sporadic , meaning that there is no family history of the disease. Researchers don't know what causes this type, but it may be a combination of genetics and environmental factors.\nFamilial ALS is much less common. It is inherited (passed down through families).\n## What are the symptoms of amyotrophic lateral sclerosis (ALS)?\nThe early symptoms of ALS are often mild. They may begin in one arm or leg or in the muscles used for speaking and swallowing. You may notice:\nMuscle twitches or cramps\nStiff or weak muscles in the neck, arm, or leg\nTrouble walking , running, or writing\nSlurred speech\nTrouble chewing or swallowing\nOver time, weakness spreads to other parts of the body. You gradually lose the ability to move, speak, eat, and breathe on your own. Most people with ALS can still reason, remember, and understand, but some have changes in language, thinking, or behavior. Some may develop a form of dementia known as frontotemporal dementia (FTD-ALS).\n## How is amyotrophic lateral sclerosis (ALS) diagnosed?\nThere is no single test for ALS. Since the symptoms are like those of other diseases, ALS can be hard to diagnose, especially in its early stages.\nYour health care provider will do a physical exam and a neurological exam and ask about your health history. You may also have tests to rule out other conditions, such as:\nAn electromyography (EMG) and nerve conduction studies (NCS) to check how your nerves and muscles are working\nAn MRI scan of your brain and spinal cord\nA spinal tap (lumbar puncture)\nBlood and urine tests\n## How is amyotrophic lateral sclerosis (ALS) treated?\nThere's no treatment to reverse the damage from ALS. But medicines may slow the loss of function, help relieve symptoms, and sometimes help you live longer.\nA team of providers can help you stay active and independent for as long as possible, with treatments such as:\nPhysical, occupational, and speech therapy\nDevices to help you communicate\nA feeding tube , if you can't eat safely\nBreathing support , such as a mask used during sleep, and later, a breathing machine\nMost people with ALS die from respiratory failure , often within three to five years after symptoms begin. But some people live 10 years or longer.\nSupport groups and mental health counseling may help you and your family cope with the illness and its impact on your life.\n## Can amyotrophic lateral sclerosis (ALS) be prevented?\nThere is no known way to prevent ALS. If ALS runs in your family, talk with your provider about whether genetic counseling and testing may be right for you.\nNIH: National Institute of Neurological Disorders and Stroke"
+        }
+      },
+      {
+        "props": {
+          "entitas_tersebut": "PENYAKIT_penyakit_ginjal_kronis_kelainan_mineral_dan_tulang",
+          "tingkat_verifikasi": "terverifikasi",
+          "tanggal_akses": "2026-11-23",
+          "id_node": "DOKUMENMEDIS_penyakit_ginjal_kronis",
+          "jenis_sumber": "medlineplus",
+          "judul_sumber": "MedlinePlus — National Library of Medicine (NIH)",
+          "kategori": "Artikel kesehatan MedlinePlus",
+          "sumber_referensi": "https://medlineplus.gov/chronickidneydisease.html",
+          "url_sumber": "https://medlineplus.gov/chronickidneydisease.html",
+          "kategori_dokumen": "Artikel kesehatan MedlinePlus",
+          "nama": "Penyakit Ginjal Kronis",
+          "nama_penerbit": "National Library of Medicine, NIH",
+          "deskripsi": "You have two kidneys, each about the size of your fist. Their main job is to filter your blood. They remove wastes and extra water, which become urine. They also keep the body's chemicals balanced, help control blood pressure, and make hormones.\nChronic kidney disease (CKD) means that your kidneys a",
+          "judul": "Penyakit Ginjal Kronis",
+          "isi": "You have two kidneys, each about the size of your fist. Their main job is to filter your blood. They remove wastes and extra water, which become urine. They also keep the body's chemicals balanced, help control blood pressure, and make hormones.\nChronic kidney disease (CKD) means that your kidneys are damaged and can't filter blood as they should. This damage can cause wastes to build up in your body. It can also cause other problems that can harm your health. Diabetes and high blood pressure are the most common causes of CKD.\nThe kidney damage occurs slowly over many years. Many people don't have any symptoms until their kidney disease is very advanced. Blood and urine tests are the only way to know if you have kidney disease.\nTreatments cannot cure kidney disease, but they may slow kidney disease. They include medicines to lower blood pressure , control blood sugar , and lower cholesterol . CKD may still get worse over time. Sometimes it can lead to kidney failure . If your kidneys fail, you will need dialysis or a kidney transplantation .\nYou can take steps to keep your kidneys healthier longer:\nChoose foods with less salt (sodium)\nControl your blood pressure ; your health care provider can tell you what your blood pressure should be\nKeep your blood sugar in the target range, if you have diabetes\nLimit the amount of alcohol you drink\nChoose foods that are healthy for your heart: fruits, vegetables, whole grains, and low-fat dairy foods\nLose weight if you are overweight\nBe physically active\nDon't smoke\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+        }
+      }
+    ],
+    "sample_relationships": [
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "keys": [
+          "sumber_referensi",
+          "tingkat_verifikasi",
+          "catatan",
+          "id_relasi"
+        ],
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_relasi": "REL_001675",
+          "catatan": "Potongan ke-1 dari artikel MedlinePlus.",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html"
+        }
+      },
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "keys": [
+          "sumber_referensi",
+          "tingkat_verifikasi",
+          "catatan",
+          "id_relasi"
+        ],
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_relasi": "REL_001677",
+          "catatan": "Potongan ke-2 dari artikel MedlinePlus.",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html"
+        }
+      },
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "keys": [
+          "sumber_referensi",
+          "tingkat_verifikasi",
+          "catatan",
+          "id_relasi"
+        ],
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_relasi": "REL_001679",
+          "catatan": "Potongan ke-3 dari artikel MedlinePlus.",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html"
+        }
+      },
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "keys": [
+          "sumber_referensi",
+          "tingkat_verifikasi",
+          "catatan",
+          "id_relasi"
+        ],
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_relasi": "REL_001680",
+          "catatan": "Potongan ke-4 dari artikel MedlinePlus.",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html"
+        }
+      },
+      {
+        "type": "MEMILIKI_POTONGAN",
+        "keys": [
+          "sumber_referensi",
+          "tingkat_verifikasi",
+          "catatan",
+          "id_relasi"
+        ],
+        "props": {
+          "tingkat_verifikasi": "terverifikasi",
+          "id_relasi": "REL_001681",
+          "catatan": "Potongan ke-5 dari artikel MedlinePlus.",
+          "sumber_referensi": "https://medlineplus.gov/acutemyeloidleukemia.html"
+        }
+      }
+    ],
+    "integrity": {
+      "nodes_missing_id_node": [
+        {
+          "count": 0
+        }
+      ],
+      "duplicate_id_node": [],
+      "duplicate_id_potongan": [
+        {
+          "id": null,
+          "c": 545
+        }
+      ],
+      "duplicate_id_dokumen": [
+        {
+          "id": null,
+          "c": 160
+        }
+      ],
+      "relationships_start_node_without_source_id": [
+        {
+          "count": 0
+        }
+      ],
+      "relationships_end_node_without_source_id": [
+        {
+          "count": 0
+        }
+      ],
+      "duplicate_id_relasi": [],
+      "chunks_without_parent_document": [
+        {
+          "count": 545
+        }
+      ],
+      "documents_missing_url": [
+        {
+          "count": 0
+        }
+      ],
+      "empty_chunks": [
+        {
+          "count": 0
+        }
+      ],
+      "chunk_length_stats": [
+        {
+          "total": 545,
+          "min_len": 197,
+          "max_len": 1100,
+          "avg_len": 918.5045871559628
+        }
+      ],
+      "chunks_short_lt_100": [
+        {
+          "count": 0
+        }
+      ],
+      "chunks_long_gt_5000": [
+        {
+          "count": 0
+        }
+      ],
+      "chunks_with_embedding": [
+        {
+          "count": 0,
+          "sample_dim": null
+        }
+      ]
+    },
+    "question_counts": [
+      {
+        "total": 180
+      }
+    ],
+    "question_counts_by_type": [
+      {
+        "jenis": "faktual",
+        "count": 94
+      },
+      {
+        "jenis": "multi_hop",
+        "count": 28
+      },
+      {
+        "jenis": "faktor_risiko",
+        "count": 21
+      },
+      {
+        "jenis": "tidak_tersedia",
+        "count": 16
+      },
+      {
+        "jenis": "hubungan_dua_entitas",
+        "count": 14
+      },
+      {
+        "jenis": "komplikasi",
+        "count": 6
+      },
+      {
+        "jenis": "agregasi",
+        "count": 1
+      }
+    ]
+  },
+  "queries": [
+    {
+      "label": "ping",
+      "cypher": "RETURN 1 AS ok"
+    },
+    {
+      "label": "labels",
+      "cypher": "CALL db.labels() YIELD label RETURN label ORDER BY label"
+    },
+    {
+      "label": "relationship_types",
+      "cypher": "CALL db.relationshipTypes() YIELD relationshipType RETURN relationshipType ORDER BY relationshipType"
+    },
+    {
+      "label": "property_keys",
+      "cypher": "CALL db.propertyKeys() YIELD propertyKey RETURN propertyKey ORDER BY propertyKey"
+    },
+    {
+      "label": "node_counts",
+      "cypher": "MATCH (n) UNWIND labels(n) AS label RETURN label, count(*) AS count ORDER BY count DESC"
+    },
+    {
+      "label": "relationship_counts",
+      "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS count ORDER BY count DESC"
+    },
+    {
+      "label": "property_usage",
+      "cypher": "MATCH (n) UNWIND labels(n) AS label UNWIND keys(n) AS key RETURN label, key, count(*) AS count ORDER BY label, count DESC"
+    },
+    {
+      "label": "constraints",
+      "cypher": "SHOW CONSTRAINTS"
+    },
+    {
+      "label": "indexes",
+      "cypher": "SHOW INDEXES YIELD name, type, state, labelsOrTypes, properties, populationPercent RETURN name, type, state, labelsOrTypes, properties, populationPercent"
+    },
+    {
+      "label": "sample_nodes",
+      "cypher": "MATCH (n) RETURN labels(n) AS labels, keys(n) AS keys, properties(n) AS props LIMIT 5"
+    },
+    {
+      "label": "sample_chunks",
+      "cypher": "MATCH (p:PotonganDokumen) RETURN properties(p) AS props LIMIT 3"
+    },
+    {
+      "label": "sample_documents",
+      "cypher": "MATCH (d:DokumenMedis) RETURN properties(d) AS props LIMIT 3"
+    },
+    {
+      "label": "sample_relationships",
+      "cypher": "MATCH ()-[r]->() RETURN type(r) AS type, keys(r) AS keys, properties(r) AS props LIMIT 5"
+    },
+    {
+      "label": "int_nodes_missing_id",
+      "cypher": "MATCH (n) WHERE NOT n:PotonganDokumen AND NOT n:DokumenMedis AND NOT n:Pertanyaan AND n.id_node IS NULL RETURN count(n) AS count"
+    },
+    {
+      "label": "int_dup_id_node",
+      "cypher": "MATCH (n) WHERE n.id_node IS NOT NULL WITH labels(n) AS lbls, n.id_node AS id, count(*) AS c WHERE c > 1 RETURN lbls, id, c LIMIT 20"
+    },
+    {
+      "label": "int_dup_id_potongan",
+      "cypher": "MATCH (p:PotonganDokumen) WITH p.id_potongan AS id, count(*) AS c WHERE c > 1 RETURN id, c LIMIT 20"
+    },
+    {
+      "label": "int_dup_id_dokumen",
+      "cypher": "MATCH (d:DokumenMedis) WITH d.id_dokumen AS id, count(*) AS c WHERE c > 1 RETURN id, c LIMIT 20"
+    },
+    {
+      "label": "int_rel_start_no_id",
+      "cypher": "MATCH (a)-[r]->(b) WHERE a.id_node IS NULL AND a.id_potongan IS NULL AND a.id_dokumen IS NULL AND a.id_pertanyaan IS NULL RETURN count(*) AS count"
+    },
+    {
+      "label": "int_rel_end_no_id",
+      "cypher": "MATCH (a)-[r]->(b) WHERE b.id_node IS NULL AND b.id_potongan IS NULL AND b.id_dokumen IS NULL AND b.id_pertanyaan IS NULL RETURN count(*) AS count"
+    },
+    {
+      "label": "int_dup_id_relasi",
+      "cypher": "MATCH ()-[r]->() WHERE r.id_relasi IS NOT NULL WITH r.id_relasi AS id, count(*) AS c WHERE c > 1 RETURN id, c LIMIT 20"
+    },
+    {
+      "label": "int_chunk_no_parent",
+      "cypher": "MATCH (p:PotonganDokumen) WHERE p.id_dokumen IS NULL OR NOT EXISTS { MATCH (d:DokumenMedis) WHERE d.id_dokumen = p.id_dokumen } RETURN count(p) AS count"
+    },
+    {
+      "label": "int_doc_missing_url",
+      "cypher": "MATCH (d:DokumenMedis) WHERE d.url_sumber IS NULL OR trim(coalesce(d.url_sumber, '')) = '' RETURN count(d) AS count"
+    },
+    {
+      "label": "int_empty_chunks",
+      "cypher": "MATCH (p:PotonganDokumen) WHERE trim(coalesce(p.isi, '')) = '' RETURN count(p) AS count"
+    },
+    {
+      "label": "int_chunk_len",
+      "cypher": "MATCH (p:PotonganDokumen) WITH count(p) AS total, min(size(coalesce(p.isi, ''))) AS min_len, max(size(coalesce(p.isi, ''))) AS max_len, avg(size(coalesce(p.isi, ''))) AS avg_len RETURN total, min_len, max_len, avg_len"
+    },
+    {
+      "label": "int_chunk_short",
+      "cypher": "MATCH (p:PotonganDokumen) WHERE size(coalesce(p.isi, '')) < 100 RETURN count(p) AS count"
+    },
+    {
+      "label": "int_chunk_long",
+      "cypher": "MATCH (p:PotonganDokumen) WHERE size(coalesce(p.isi, '')) > 5000 RETURN count(p) AS count"
+    },
+    {
+      "label": "int_embedding_present",
+      "cypher": "MATCH (p:PotonganDokumen) WHERE p.embedding IS NOT NULL RETURN count(p) AS count, head(collect(distinct size(p.embedding))) AS sample_dim"
+    },
+    {
+      "label": "questions",
+      "cypher": "MATCH (q:Pertanyaan) RETURN count(q) AS total"
+    },
+    {
+      "label": "questions_by_type",
+      "cypher": "MATCH (q:Pertanyaan) RETURN q.jenis_pertanyaan AS jenis, count(*) AS count ORDER BY count DESC"
+    }
+  ],
+  "errors": [
+    "components: ClientError"
+  ]
+}

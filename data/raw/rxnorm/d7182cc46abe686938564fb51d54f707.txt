@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"327361","name":"adalimumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

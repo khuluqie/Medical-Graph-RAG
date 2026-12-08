@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4815","name":"glyburide","synonym":"glibenclamide","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

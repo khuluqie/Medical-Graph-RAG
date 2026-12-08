@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"42347","name":"bupropion","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

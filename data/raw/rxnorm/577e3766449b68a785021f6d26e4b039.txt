@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"7646","name":"omeprazole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

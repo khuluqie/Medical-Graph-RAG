@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4816","name":"gliclazide","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

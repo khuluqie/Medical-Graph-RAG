@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"1991302","name":"semaglutide","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"18631","name":"azithromycin","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

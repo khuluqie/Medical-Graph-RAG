@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"5552","name":"hydroxyurea","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

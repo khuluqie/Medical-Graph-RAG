@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"89013","name":"aripiprazole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

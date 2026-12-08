@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"746741","name":"pramipexole","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

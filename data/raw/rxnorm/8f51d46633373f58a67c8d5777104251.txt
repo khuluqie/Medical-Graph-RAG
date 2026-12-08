@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"84375","name":"glatiramer acetate","synonym":"","tty":"PIN","language":"ENG","suppress":"N","umlscui":""}}

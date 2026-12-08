@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en" id="health_topics_by_letter" class="nojs us" data-root="https://medlineplus.gov/">
+
+    <head>
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <meta http-equiv="window-target" content="_top" />
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        
+
+        
+
+        <link rel="canonical" href="https://medlineplus.gov/healthtopics_a.html" />
+
+        
+
+  
+        <link rel="alternate" hreflang="en" href="https://medlineplus.gov/healthtopics_a.html" />
+        <link rel="alternate" hreflang="es" href="https://medlineplus.gov/spanish/healthtopics_a.html" />
+  
+
+
+
+        <meta name="ac-dictionary" content="medlineplus-ac-dictionary" />
+
+        <meta name="description" content="Health topics starting with A: alphabetical listing of diseases, illnesses, health conditions and wellness issues." />
+
+        
+
+        <link rel="shortcut icon" href="https://medlineplus.gov/images/favicon.ico" type="image/x-icon" />
+        <link rel="apple-touch-icon" href="https://medlineplus.gov/images/touch-icon.png" />
+
+        
+        <meta property="fb:app_id" content="1042245625821448" />
+        
+
+        
+        <meta property="og:title" content="Health Topics: A: MedlinePlus" />
+        <meta property="og:url" content="https://medlineplus.gov/healthtopics_a.html" />
+        
+        
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/share_topic_1.jpg" />
+          
+        <meta property="og:image" content="https://medlineplus.gov/images/share_topic_2.jpg" />
+          
+        
+        
+        
+
+        
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@medlineplus" />
+        <meta name="twitter:creator" content="@medlineplus" />
+        <meta name="twitter:title" content="Health Topics: A: MedlinePlus" />
+        <meta name="twitter:description" content="Health topics starting with A: alphabetical listing of diseases, illnesses, health conditions and wellness issues." />
+        <meta name="twitter:image" content="https://medlineplus.gov/images/share_topic_1.jpg" />
+		
+		<meta name="twitter:image:alt" content=""/>
+		<meta property="og:image:alt" content="" />
+        
+
+        
+
+        
+
+        <title>Health Topics: A: MedlinePlus</title>
+
+        <link rel="stylesheet" href="https://medlineplus.gov/css/common_new.css?1795238023623" />
+        <!--[if IE 8]> <link rel="stylesheet" href="https://medlineplus.gov/css/ie8/common.css"> <![endif]-->
+        <link rel="stylesheet" href="https://medlineplus.gov/uswds/css/uswds_styles.css" />
+        
+        <link rel="stylesheet" href="https://medlineplus.gov/css/health_topic.css">
+
+
+        
+        <script type="text/javascript">document.getElementsByTagName('html')[0].className = document.getElementsByTagName('html')[0].className.replace( /(?:^|\s)nojs(?!\S)/g , '').trim();</script>
+        <script src="https://medlineplus.gov/uswds/js/uswds-init.min.js" type="text/javascript"></script>
+
+
+        
+
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MMVM77');</script>
+    </head>
+
+    <body>
+
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMVM77"
+        height="0" width="0" style="display:none;visibility:hidden" title="googletagmanager"></iframe></noscript>
+
+        
+
+        <a name="top" id="top"></a>
+        <a class="hide-offscreen" href="#start">Skip navigation</a>
+
+  
+                                
+<section
+  class="usa-banner"
+  aria-label="Official website of the United States government"
+>
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img
+            aria-hidden="true"
+            class="usa-banner__header-flag"
+            src="https://medlineplus.gov/uswds/img/us_flag_small.png"
+            alt=""
+          />
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+          <p class="usa-banner__header-text">
+            An official website of the United States government
+          </p>
+          <p class="usa-banner__header-action">Here’s how you know</p>
+        </div>
+        <button
+          type="button"
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner-default-default"
+        >
+          <span class="usa-banner__button-text">Here’s how you know</span>
+        </button>
+      </div>
+    </header>
+    <div
+      class="usa-banner__content usa-accordion__content"
+      id="gov-banner-default-default"
+    >
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-dot-gov.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Official websites use .gov</strong><br />A
+              <strong>.gov</strong> website belongs to an official government
+              organization in the United States.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://medlineplus.gov/uswds/img/icon-https.svg"
+            role="img"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p>
+              <strong>Secure .gov websites use HTTPS</strong><br />A
+              <strong>lock</strong> (
+              <span class="icon-lock"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-description-default"
+                  focusable="false"
+                >
+                  <title id="banner-lock-title-default">Lock</title>
+                  <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                  <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+                </svg> </span
+              >) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <div id="mplus-wrap">
+            <header>
+                <div id="mplus-header">
+
+                    <div id="mplus-orgs">
+                        <a href="https://www.nih.gov/" class="nih-org" target="_blank" title="National Institutes of Health">
+                            <img class="nihlogo" src="https://medlineplus.gov/images/nihlogo.png" alt="National Institutes of Health"/>
+                        </a><a href="https://www.nlm.nih.gov/" target="_blank"> National Library of Medicine</a>
+                    </div>
+
+                    
+                    <div id="mplus-logo">
+                        <a href="https://medlineplus.gov/">
+                            <img alt="MedlinePlus Trusted Health Information for You" title="MedlinePlus Trusted Health Information for You" src="https://medlineplus.gov/images/m_logo.png"/>
+                        </a>
+                    </div>
+                    
+
+                    <div id="mplus-nav">
+
+                        <div aria-live="polite" class="sm-live-area hide-offscreen"></div>
+                        <button id="sm-menu-btn" class="navmenu-btn" title="Menu" role="button" aria-controls="mplus-menu-list" type="submit">Menu<span class="icon icon-nav-menu"></span></button>
+                        <ul id="mplus-menu-list" class="nav-list">
+                            <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li>
+                            <li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li>
+                            <li><a href="https://medlineplus.gov/genetics/">Genetics</a></li>
+                            <li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li>
+							<li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+                        </ul><button id="sm-search-btn" class="navmenu-btn" title="Search" role="button" aria-controls="mplus-search" type="submit"><span class="hide-offscreen"></span>Search<span class="icon icon-nav-search"></span></button>
+
+				<div class="top-1">
+
+                        <form id="mplus-search" method="get" action="https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta" title="Search MedlinePlus" target="_self">
+                            
+                            <input type="hidden" name="v:project" value="medlineplus"/>
+                            <input type="hidden" name="v:sources" value="medlineplus-bundle"/>
+                            
+                            <div class="form-box text-combo">
+                                <div class="form-area"><label class="hide-offscreen" for="searchtext_primary">Search MedlinePlus</label>
+                                    <input id="searchtext_primary" class="form-text" type="text" placeholder="Search MedlinePlus" alt="#Site Search input" title="Site Search input" maxlength="400" size="40" name="query" autocomplete="off" role="textbox" aria-autocomplete="list" aria-haspopup="true"/>
+                                </div>
+                                <div class="button-area">
+                                  <button class="form-btn" title="Search MedlinePlus" alt="Search MedlinePlus" type="submit">GO</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="secondarynav">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/about/"><span>About MedlinePlus</span></a></li>
+				                <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                                <li><a href="https://medlineplus.gov/sitemap.html"><span>Site Map</span></a></li>
+                                
+                                
+                                  <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/healthtopics_a.html" target="_blank"><span>Customer Support</span></a></li>
+                                
+                            </ul>
+                        </div>
+
+				</div>
+                        <div id="mplus-nav-bar">
+                            <ul class="nav-list">
+                                <li><a href="https://medlineplus.gov/healthtopics.html">Health Topics</a></li><li><a href="https://medlineplus.gov/druginformation.html">Drugs & Supplements</a></li><li><a href="https://medlineplus.gov/genetics/">Genetics</a></li><li><a href="https://medlineplus.gov/lab-tests/">Medical Tests</a></li><li><a href="https://medlineplus.gov/encyclopedia.html">Medical Encyclopedia</a></li>
+                            </ul>
+                        </div>
+
+                        
+                            <a id="mplus-lang-toggle" href="https://medlineplus.gov/spanish/healthtopics_a.html" title="Español">Español</a>
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div id="mplus-content">
+            
+<div id="breadcrumbs">
+	<div itemprop="breadcrumb" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+		<span class="hide-offscreen">You Are Here:</span>
+		<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+			<a href="https://medlineplus.gov/" itemprop="item"><span itemprop="name">Home</span></a>
+			&rarr;
+			<meta itemprop="position" content="1"/>
+		</div>
+		
+			
+				<div itemscope itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+					<a href="https://medlineplus.gov/healthtopics.html" itemprop="item"><span itemprop="name">Health Topics</span></a>
+					&rarr;
+					<meta itemprop="position" content="2"/>
+				</div>
+			
+		
+			
+				<div>
+				  <span>Health Topics: A</span>
+				</div>
+			
+		
+	</div>
+</div>
+<span class="page-url print-only">URL of this page: https://medlineplus.gov/healthtopics_a.html</span>
+
+                <div id="topic_byalpha">
+                
+   
+    <nav role='navigation'>
+        <div class="alphanav bluearea section azindex">
+            <div class="section-header">
+                <div class="section-title">
+                    <span class='blue-label'>Other topics A-Z</span>
+                </div>
+                <div class="section-button">
+                    <button tabindex="0" aria-pressed="false" title="Expand Section" role="button" aria-controls="az-section" type="submit">
+                        <span class="icon icon-section-action"></span>
+                        <span class="hide-offscreen">Expand Section</span>
+                    </button>
+                </div>
+                <div class="sm-live-area hide-offscreen" aria-live="polite"></div>
+            </div>
+            <div id="az-section" class="section-body">
+                <ul class='alpha-links'>
+                    
+                        
+                            <li><span class="active">A</span></li>
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_b.html" data-alpha='B'>B</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_c.html" data-alpha='C'>C</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_d.html" data-alpha='D'>D</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_e.html" data-alpha='E'>E</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_f.html" data-alpha='F'>F</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_g.html" data-alpha='G'>G</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_h.html" data-alpha='H'>H</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_i.html" data-alpha='I'>I</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_j.html" data-alpha='J'>J</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_k.html" data-alpha='K'>K</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_l.html" data-alpha='L'>L</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_m.html" data-alpha='M'>M</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_n.html" data-alpha='N'>N</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_o.html" data-alpha='O'>O</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_p.html" data-alpha='P'>P</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_q.html" data-alpha='Q'>Q</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_r.html" data-alpha='R'>R</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_s.html" data-alpha='S'>S</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_t.html" data-alpha='T'>T</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_u.html" data-alpha='U'>U</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_v.html" data-alpha='V'>V</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_w.html" data-alpha='W'>W</a></li>
+                            
+                        
+                    
+                        
+                            
+                                <li><a href="https://medlineplus.gov/healthtopics_xyz.html" data-alpha='XYZ'>XYZ</a></li>
+                            
+                        
+                    
+                    <li>
+                        <a class="az_all_full" href="https://medlineplus.gov/all_healthtopics.html" data-alpha="ALL">All Topics</a>
+                        <a class="az_all_rwd" href="https://medlineplus.gov/all_healthtopics.html" data-alpha="ALL">All</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <article>
+        <div class="page-info">
+            <div class="page-title">
+                <a id="start" name="start"></a>
+                <h1>Health Topics: A</h1>
+            </div>
+        </div>
+        
+        
+        
+            <a name='A'></a>
+            
+                <section>
+                
+                            <ul>
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/a1c.html">A1C</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AAA
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/aorticaneurysm.html">Aortic Aneurysm</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Abdominal Aortic Aneurysm
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/aorticaneurysm.html">Aortic Aneurysm</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/abdominalpain.html">Abdominal Pain</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Abdominal Pregnancy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/ectopicpregnancy.html">Ectopic Pregnancy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Abnormalities
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/birthdefects.html">Birth Defects</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ABO Blood Groups
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/blood.html">Blood</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/abortion.html">Abortion</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            About Your Medicines
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/medicines.html">Medicines</a><span>; </span><a href="https://medlineplus.gov/overthecountermedicines.html">Over-the-Counter Medicines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ABPA
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/aspergillosis.html">Aspergillosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/abscess.html">Abscess</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Abuse
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/childabuse.html">Child Abuse</a><span>; </span><a href="https://medlineplus.gov/elderabuse.html">Elder Abuse</a><span>; </span><a href="https://medlineplus.gov/intimatepartnerviolence.html">Intimate Partner Violence</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Accident Prevention
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/safety.html">Safety</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Accidents
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/falls.html">Falls</a><span>; </span><a href="https://medlineplus.gov/firstaid.html">First Aid</a><span>; </span><a href="https://medlineplus.gov/woundsandinjuries.html">Wounds and Injuries</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Achalasia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/esophagusdisorders.html">Esophagus Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Achilles Tendon Injuries
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/heelinjuriesanddisorders.html">Heel Injuries and Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Achondroplasia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/dwarfism.html">Dwarfism</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acid Reflux
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/gerd.html">GERD</a><span>; </span><a href="https://medlineplus.gov/heartburn.html">Heartburn</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ACL Injuries
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/kneeinjuriesanddisorders.html">Knee Injuries and Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acne.html">Acne</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acne Rosacea
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/rosacea.html">Rosacea</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acousticneuroma.html">Acoustic Neuroma</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acquired Immunodeficiency Syndrome
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hiv.html">HIV</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acromegaly
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/growthdisorders.html">Growth Disorders</a><span>; </span><a href="https://medlineplus.gov/pituitarydisorders.html">Pituitary Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Actinic Keratosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/skincancer.html">Skin Cancer</a><span>; </span><a href="https://medlineplus.gov/sunexposure.html">Sun Exposure</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acupuncture.html">Acupuncture</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acutebronchitis.html">Acute Bronchitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acuteflaccidmyelitis.html">Acute Flaccid Myelitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acute Lymphoblastic Leukemia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/acutelymphocyticleukemia.html">Acute Lymphocytic Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acutelymphocyticleukemia.html">Acute Lymphocytic Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acute Myeloblastic Leukemia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/acutemyeloidleukemia.html">Acute Myeloid Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/acutemyeloidleukemia.html">Acute Myeloid Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acute Pancreatitis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/pancreatitis.html">Pancreatitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Acute Respiratory Distress Syndrome
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/respiratoryfailure.html">Respiratory Failure</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AD
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alzheimersdisease.html">Alzheimer&#x27;s Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ADD
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/attentiondeficithyperactivitydisorder.html">Attention Deficit Hyperactivity Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/addisondisease.html">Addison Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adenoidectomy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/adenoids.html">Adenoids</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/adenoids.html">Adenoids</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adenoma
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/benigntumors.html">Benign Tumors</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adenomyosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/endometriosis.html">Endometriosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adenovirus Infections
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/viralinfections.html">Viral Infections</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ADHD
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/attentiondeficithyperactivitydisorder.html">Attention Deficit Hyperactivity Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/adhesions.html">Adhesions</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adolescent Development
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/teendevelopment.html">Teen Development</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adolescent Drug Use
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/drugsandyoungpeople.html">Drugs and Young People</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adolescent Health
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/teenhealth.html">Teen Health</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adolescent Pregnancy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/teenagepregnancy.html">Teenage Pregnancy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/adrenalglandcancer.html">Adrenal Gland Cancer</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/adrenalglanddisorders.html">Adrenal Gland Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adrenal Insufficiency
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/addisondisease.html">Addison Disease</a><span>; </span><a href="https://medlineplus.gov/adrenalglanddisorders.html">Adrenal Gland Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adrenoleukodystrophy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/leukodystrophies.html">Leukodystrophies</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Adult Immunization
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/vaccines.html">Vaccines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/advancedirectives.html">Advance Directives</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AF
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/atrialfibrillation.html">Atrial Fibrillation</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Affordable Care Act
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/healthinsurance.html">Health Insurance</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aftersurgery.html">After Surgery</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Age-Related Macular Degeneration
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/maculardegeneration.html">Macular Degeneration</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Agent Orange
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/veteransandmilitaryhealth.html">Veterans and Military Health</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Ageusia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/tasteandsmelldisorders.html">Taste and Smell Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aging
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/olderadulthealth.html">Older Adult Health</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aging Skin
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/skinaging.html">Skin Aging</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Agoraphobia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/phobias.html">Phobias</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hiv.html">HIV</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS and Infections
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hivandinfections.html">HIV and Infections</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS and Pregnancy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hivandpregnancy.html">HIV and Pregnancy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS in Women
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hivinwomen.html">HIV in Women</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS Medicines
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hivmedicines.html">HIV Medicines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AIDS--Living With AIDS
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/livingwithhiv.html">Living with HIV</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/airpollution.html">Air Pollution</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Airsickness
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/motionsickness.html">Motion Sickness</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alagille Syndrome
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/liverdiseases.html">Liver Diseases</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alcohol.html">Alcohol</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol Abuse
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaud.html">Alcohol Use Disorder (AUD)</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol Abuse in Pregnancy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/pregnancyandsubstanceuse.html">Pregnancy and Substance Use</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol and Youth
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/underagedrinking.html">Underage Drinking</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol Consumption
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alcohol.html">Alcohol</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol Dependence
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaud.html">Alcohol Use Disorder (AUD)</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaud.html">Alcohol Use Disorder (AUD)</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaudtreatment.html">Alcohol Use Disorder (AUD) Treatment</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol Withdrawal
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaud.html">Alcohol Use Disorder (AUD)</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcohol-Associated Liver Disease
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/steatoticliverdisease.html">Steatotic Liver Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcoholic Fatty Liver Disease
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/steatoticliverdisease.html">Steatotic Liver Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alcoholism
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/alcoholusedisorderaud.html">Alcohol Use Disorder (AUD)</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ALL
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/acutelymphocyticleukemia.html">Acute Lymphocytic Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Allergic Bronchopulmonary Aspergillosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/aspergillosis.html">Aspergillosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Allergic Rhinitis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/allergy.html">Allergy</a><span>; </span><a href="https://medlineplus.gov/hayfever.html">Hay Fever</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/allergy.html">Allergy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Allergy, Food
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/foodallergy.html">Food Allergy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Allergy, Latex
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/latexallergy.html">Latex Allergy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alopecia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hairloss.html">Hair Loss</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alpha1antitrypsindeficiency.html">Alpha-1 Antitrypsin Deficiency</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alpha-tocopherol
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/vitamine.html">Vitamin E</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ALS
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/amyotrophiclateralsclerosis.html">Amyotrophic Lateral Sclerosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alternative Medicine
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/complementaryandintegrativemedicine.html">Complementary and Integrative Medicine</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Alternative Therapy for Cancer
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/canceralternativetherapies.html">Cancer Alternative Therapies</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alzheimerscaregivers.html">Alzheimer&#x27;s Caregivers</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/alzheimersdisease.html">Alzheimer&#x27;s Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/amblyopia.html">Amblyopia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AMD
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/maculardegeneration.html">Macular Degeneration</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Amenorrhea
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/menstruation.html">Menstruation</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aminoacidmetabolismdisorders.html">Amino Acid Metabolism Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AML
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/acutemyeloidleukemia.html">Acute Myeloid Leukemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Amnesia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/memory.html">Memory</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Amniocentesis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/prenataltesting.html">Prenatal Testing</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Amphetamines
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/clubdrugs.html">Club Drugs</a><span>; </span><a href="https://medlineplus.gov/prescriptiondrugmisuse.html">Prescription Drug Misuse</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Amputation
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/artificiallimbs.html">Artificial Limbs</a><span>; </span><a href="https://medlineplus.gov/limbloss.html">Limb Loss</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/amyloidosis.html">Amyloidosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/amyotrophiclateralsclerosis.html">Amyotrophic Lateral Sclerosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anabolicsteroids.html">Anabolic Steroids</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/analcancer.html">Anal Cancer</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/analdisorders.html">Anal Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Analgesics
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/painrelievers.html">Pain Relievers</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anaphylaxis.html">Anaphylaxis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anaplasmosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/tickbites.html">Tick Bites</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anatomy.html">Anatomy</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anemia.html">Anemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anencephaly
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/neuraltubedefects.html">Neural Tube Defects</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anesthesia.html">Anesthesia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aneurysms.html">Aneurysms</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Angiitis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/vasculitis.html">Vasculitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/angina.html">Angina</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/angioplasty.html">Angioplasty</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/animalbites.html">Animal Bites</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/animaldiseasesandyourhealth.html">Animal Diseases and Your Health</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Animal Health
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/animaldiseasesandyourhealth.html">Animal Diseases and Your Health</a><span>; </span><a href="https://medlineplus.gov/pethealth.html">Pet Health</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/ankleinjuriesanddisorders.html">Ankle Injuries and Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/ankylosingspondylitis.html">Ankylosing Spondylitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Annual Physical Examination
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/healthcheckup.html">Health Checkup</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anorexia Nervosa
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/eatingdisorders.html">Eating Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anosmia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/tasteandsmelldisorders.html">Taste and Smell Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anterior Cruciate Ligament Injury
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/kneeinjuriesanddisorders.html">Knee Injuries and Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anthrax.html">Anthrax</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anti-Platelet Drugs
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/bloodthinners.html">Blood Thinners</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/antibioticresistance.html">Antibiotic Resistance</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/antibiotics.html">Antibiotics</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Anticoagulants
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/bloodthinners.html">Blood Thinners</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/antidepressants.html">Antidepressants</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Antihypertensive Medicines
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/bloodpressuremedicines.html">Blood Pressure Medicines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Antimicrobial Resistance
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/antibioticresistance.html">Antibiotic Resistance</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/antioxidants.html">Antioxidants</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Antiretroviral Therapy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hivmedicines.html">HIV Medicines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Antisocial Personality Disorder
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/personalitydisorders.html">Personality Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/anxiety.html">Anxiety</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aorticaneurysm.html">Aortic Aneurysm</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aortic Dissection
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/aorticaneurysm.html">Aortic Aneurysm</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aortic Stenosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/heartvalvediseases.html">Heart Valve Diseases</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aphasia.html">Aphasia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aphthous Ulcers
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/cankersores.html">Canker Sores</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aplasticanemia.html">Aplastic Anemia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Apnea, Sleep
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/sleepapnea.html">Sleep Apnea</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/appendicitis.html">Appendicitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arachnoiditis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/meningitis.html">Meningitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ARDS
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/respiratoryfailure.html">Respiratory Failure</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/arminjuriesanddisorders.html">Arm Injuries and Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arnold-Chiari Malformation
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/chiarimalformation.html">Chiari Malformation</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/arrhythmia.html">Arrhythmia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/arsenic.html">Arsenic</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            ART
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/assistedreproductivetechnology.html">Assisted Reproductive Technology</a><span>; </span><a href="https://medlineplus.gov/hivmedicines.html">HIV Medicines</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arteriosclerosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/atherosclerosis.html">Atherosclerosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arteriosclerosis of Extremities
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/peripheralarterialdisease.html">Peripheral Arterial Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arteriosclerosis, Coronary
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/coronaryarterydisease.html">Coronary Artery Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/arteriovenousmalformations.html">Arteriovenous Malformations</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/arthritis.html">Arthritis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arthrography
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/jointdisorders.html">Joint Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arthroplasty
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hipreplacement.html">Hip Replacement</a><span>; </span><a href="https://medlineplus.gov/jointdisorders.html">Joint Disorders</a><span>; </span><a href="https://medlineplus.gov/kneereplacement.html">Knee Replacement</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Arthroscopy
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/jointdisorders.html">Joint Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Artificial Feeding
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/nutritionalsupport.html">Nutritional Support</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Artificial Insemination
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/infertility.html">Infertility</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Artificial Lens
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/cataract.html">Cataract</a><span>; </span><a href="https://medlineplus.gov/refractiveerrors.html">Refractive Errors</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/artificiallimbs.html">Artificial Limbs</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/asbestos.html">Asbestos</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Asbestosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/asbestos.html">Asbestos</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Ascorbic Acid
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/vitaminc.html">Vitamin C</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aseptic Meningitis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/meningitis.html">Meningitis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Aseptic Necrosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/osteonecrosis.html">Osteonecrosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Asperger Syndrome
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/autismspectrumdisorder.html">Autism Spectrum Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/aspergillosis.html">Aspergillosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Assisted Breathing
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/criticalcare.html">Critical Care</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/assistedliving.html">Assisted Living</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/assistedreproductivetechnology.html">Assisted Reproductive Technology</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/assistivedevices.html">Assistive Devices</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/asthma.html">Asthma</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/asthmainchildren.html">Asthma in Children</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Astigmatism
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/refractiveerrors.html">Refractive Errors</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Ataxia
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/cerebellardisorders.html">Cerebellar Disorders</a><span>; </span><a href="https://medlineplus.gov/degenerativenervediseases.html">Degenerative Nerve Diseases</a><span>; </span><a href="https://medlineplus.gov/friedreichataxia.html">Friedreich Ataxia</a><span>; </span><a href="https://medlineplus.gov/movementdisorders.html">Movement Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/ataxiatelangiectasia.html">Ataxia Telangiectasia</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Atelectasis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/collapsedlung.html">Collapsed Lung</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/atherosclerosis.html">Atherosclerosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Atherosclerosis, Coronary
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/coronaryarterydisease.html">Coronary Artery Disease</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/athletesfoot.html">Athlete&#x27;s Foot</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Atopic Dermatitis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/eczema.html">Eczema</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/atrialfibrillation.html">Atrial Fibrillation</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/attentiondeficithyperactivitydisorder.html">Attention Deficit Hyperactivity Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Atypical Antidepressants
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/antidepressants.html">Antidepressants</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Auditory Tumor
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/acousticneuroma.html">Acoustic Neuroma</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Autism
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/autismspectrumdisorder.html">Autism Spectrum Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/autismspectrumdisorder.html">Autism Spectrum Disorder</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/autoimmunediseases.html">Autoimmune Diseases</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Autoimmune Thyroiditis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/hypothyroidism.html">Hypothyroidism</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Autoinflammatory Diseases
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/autoimmunediseases.html">Autoimmune Diseases</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Automated External Defibrillators
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/suddencardiacarrest.html">Sudden Cardiac Arrest</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Automobile Safety
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/motorvehiclesafety.html">Motor Vehicle Safety</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            <a href="https://medlineplus.gov/autonomicnervoussystemdisorders.html">Autonomic Nervous System Disorders</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Avascular Necrosis
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/osteonecrosis.html">Osteonecrosis</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            Avian Influenza
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/birdflu.html">Bird Flu</a>
+                                        </li>
+                                    
+                                
+                                    
+                                        <li class="item">
+                                            AVM
+                                            <em>see</em>
+                                            <a href="https://medlineplus.gov/arteriovenousmalformations.html">Arteriovenous Malformations</a>
+                                        </li>
+                                    
+                                
+                            </ul>
+                
+                </section>
+            
+        
+    </article>
+
+                </div>
+			
+			
+            </div>
+
+            <footer>
+                <div id="mplus-footer">
+                    <div class="footer1">
+
+                        <ul class="secondarynav">
+                            <li><a href="https://medlineplus.gov/about/">About MedlinePlus</a></li>
+			    <li><a href="https://medlineplus.gov/whatsnew/">What's New</a></li>
+                            <li><a href="https://medlineplus.gov/sitemap.html">Site Map</a></li>
+                            
+                            
+                              <li><a href="https://support.nlm.nih.gov/knowledgebase/category/?id=CAT-01231&category=medlineplus&from=https%3A//medlineplus.gov/healthtopics_a.html" target="_blank"><span>Customer Support</span></a></li>
+                            
+                        </ul>
+
+
+          <ul class="follow-footer">
+                <li>
+                    <a href="https://medlineplus.gov/rss.html" class="follow-item">Subscribe to RSS<img src="https://medlineplus.gov/images/feed.png" class="social-media-toolkit-icon" alt="RSS" title="RSS"></a>
+                </li>
+                
+				<li>
+					<a href="https://www.nlm.nih.gov/socialmedia/index.html" class="follow-item" target='_blank'>Connect with NLM </a>
+				</li>
+                
+          </ul>
+                    </div>
+
+                    <div class="footer2">
+                        <ul>
+							
+							
+							<li><a href=" https://www.nlm.nih.gov/web_policies.html" target='_blank'>NLM Web Policies</a></li>
+							
+                            <li><a href="https://medlineplus.gov/about/using/usingcontent/" >Copyright</a></li>
+							
+                            <li><a href="https://medlineplus.gov/accessibility.html">Accessibility</a></li>
+                            <li><a href="https://medlineplus.gov/about/using/criteria/">Guidelines for Links</a></li>
+                            <li><a href="https://medlineplus.gov/plugins.html">Viewers & Players</a></li>
+							<li><a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" target="_blank">HHS Vulnerability Disclosure</a></li>
+                            
+                            <li><a href="https://medlineplus.gov/medlineplus-connect/">MedlinePlus Connect for EHRs</a></li>
+                            <li><a href="https://medlineplus.gov/about/developers/">For Developers</a></li>
+                            
+                        </ul>
+
+                        <div class="address">
+                            <a href="https://www.nlm.nih.gov" target="_blank">National Library of Medicine</a>
+                            <span>8600 Rockville Pike, Bethesda, MD 20894</span>
+                            <a href="https://www.hhs.gov" target="_blank">U.S. Department of Health and Human Services</a>
+                            <a href="https://www.nih.gov" target="_blank">National Institutes of Health</a>
+                            
+                        </div>
+
+                    
+                        <div class="date">						
+														
+                            
+							
+                            
+							
+                        </div>
+                    
+
+                        <div class="return-top"><a href="#top" title="Return to top"><img class="return-top-icon" alt="Return to top" src="https://medlineplus.gov/images/return-top.png"></a></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        
+        <script src="https://medlineplus.gov/jslib/jquery-3.6.0.min.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-frontend-controls-new.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/jslib/mplus-share.js?id=1112022" type="text/javascript"></script>
+        <!--[if lte IE 9]><script src="//www.nlm.nih.gov/medlineplus/jslib/jquery.placeholder.js" type="text/javascript"></script><![endif]-->
+        <script src="https://medlineplus.gov/jslib/control.js" type="text/javascript"></script>
+        <script src="https://medlineplus.gov/uswds/js/uswds.min.js" type="text/javascript"></script>
+        
+
+        
+    </body>
+</html>

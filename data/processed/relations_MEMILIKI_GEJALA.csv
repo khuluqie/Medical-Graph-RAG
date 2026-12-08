@@ -1,0 +1,523 @@
+id_relasi,id_sumber,id_target,sumber_referensi,tingkat_verifikasi,catatan
+REL_000554,PENYAKIT_congestive_heart_failure,KOMPLIKASI_gagal_jantung,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000620,PENYAKIT_fibrilasi_atrial,GEJALA_palpitasi,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000659,PENYAKIT_aterosklerosis,GEJALA_ateroma,https://www.wikidata.org/wiki/Q12252367,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000699,PENYAKIT_kardiomiopati_hipertrofi,KOMPLIKASI_gagal_jantung,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000700,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_takikardia,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000701,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_dispnea,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000702,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_sembap,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000703,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_kelelahan,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000704,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_rasa_sakit,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000705,PENYAKIT_kardiomiopati_hipertrofi,GEJALA_vertigo,https://www.wikidata.org/wiki/Q1364270,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000708,PENYAKIT_perikarditis,GEJALA_radang,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000715,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_dispnea,https://www.wikidata.org/wiki/Q1958249,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000716,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sembap,https://www.wikidata.org/wiki/Q1958249,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000721,PENYAKIT_penyakit_paru_obstruktif_kronik,GEJALA_dispnea,https://www.wikidata.org/wiki/Q199804,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000722,PENYAKIT_penyakit_paru_obstruktif_kronik,GEJALA_batuk,https://www.wikidata.org/wiki/Q199804,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000723,PENYAKIT_penyakit_paru_obstruktif_kronik,GEJALA_mengi,https://www.wikidata.org/wiki/Q199804,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000730,PENYAKIT_pneumonia_eosinofilik,GEJALA_radang_paru_paru,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000735,PENYAKIT_flu_babi,GEJALA_kelesuan,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000736,PENYAKIT_flu_babi,GEJALA_diare,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000737,PENYAKIT_flu_babi,GEJALA_mual,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000738,PENYAKIT_flu_babi,GEJALA_muntah,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000741,PENYAKIT_covid_19,GEJALA_batuk,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000742,PENYAKIT_covid_19,GEJALA_demam,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000743,PENYAKIT_covid_19,GEJALA_kegagalan_pernapasan,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000744,PENYAKIT_covid_19,GEJALA_sakit_kepala,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000745,PENYAKIT_covid_19,GEJALA_mialgia,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000746,PENYAKIT_covid_19,GEJALA_letargi,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000747,PENYAKIT_covid_19,GEJALA_batuk_darah,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000748,PENYAKIT_covid_19,GEJALA_diare,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000749,PENYAKIT_covid_19,GEJALA_dispnea,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000750,PENYAKIT_covid_19,GEJALA_limfositopenia,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000751,PENYAKIT_covid_19,GEJALA_anemia,https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000752,PENYAKIT_covid_19,GEJALA_anosmia,https://www.the-scientist.com/news-opinion/lost-smell-and-taste-hint-covid-19-can-target-the-nervous-system-67312,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000753,PENYAKIT_covid_19,GEJALA_ageusia,https://www.the-scientist.com/news-opinion/lost-smell-and-taste-hint-covid-19-can-target-the-nervous-system-67312,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000754,PENYAKIT_covid_19,GEJALA_hipoksia,https://www.livescience.com/silent-hypoxia-killing-covid-19-coronavirus-patients.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000755,PENYAKIT_covid_19,GEJALA_panas_dingin,https://www.cdc.gov/coronavirus/2019-ncov/hcp/clinical-criteria.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000756,PENYAKIT_covid_19,GEJALA_hidung_tersumbat,https://www.businessinsider.com/covid-19-symptoms-cdc-list-2020-4,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000757,PENYAKIT_covid_19,GEJALA_anoreksia,https://www.healthline.com/health-news/the-covid-19-symptoms-most-people-could-miss,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000758,PENYAKIT_covid_19,GEJALA_mual,https://www.healthline.com/health-news/the-covid-19-symptoms-most-people-could-miss,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000759,PENYAKIT_covid_19,GEJALA_konjungtivitis,https://www.bloomberg.com/news/features/2020-05-11/all-the-covid-19-symptoms-you-didn-t-know-about?srnd=premium&sref=IjU66rxU,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000760,PENYAKIT_covid_19,GEJALA_sakit_perut,https://www.bloomberg.com/news/features/2020-05-11/all-the-covid-19-symptoms-you-didn-t-know-about?srnd=premium&sref=IjU66rxU,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000762,PENYAKIT_covid_19,GEJALA_pneumonia_virus,https://www.forbes.com/sites/alexandrasternlicht/2020/04/22/covid-toes-doctors-identify-newest-symptom-of-coronavirus/#46005a491048,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000764,PENYAKIT_covid_19,GEJALA_cedera_otak,https://www.nbcnews.com/health/health-news/scientists-warn-potential-wave-covid-linked-brain-damage-n1233150,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000766,PENYAKIT_covid_19,GEJALA_delirium,https://www.nbcnews.com/health/health-news/scientists-warn-potential-wave-covid-linked-brain-damage-n1233150,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000767,PENYAKIT_covid_19,GEJALA_psikosis,https://www.nbcnews.com/health/health-news/scientists-warn-potential-wave-covid-linked-brain-damage-n1233150,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000768,PENYAKIT_covid_19,GEJALA_radang_otak,https://www.nbcnews.com/health/health-news/scientists-warn-potential-wave-covid-linked-brain-damage-n1233150,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000769,PENYAKIT_covid_19,GEJALA_enanthem,https://www.usnews.com/news/health-news/articles/2020-07-15/another-covid-19-symptom-joins-the-list-mouth-rash,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000770,PENYAKIT_covid_19,GEJALA_kelelahan_kerja_karena_stres,https://www.wikidata.org/wiki/Q84263196,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000771,PENYAKIT_covid_19,GEJALA_disfungsi_ereksi,https://pubmed.ncbi.nlm.nih.gov/33988001/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000772,PENYAKIT_covid_19,GEJALA_tromboinflamasi,https://www.wikidata.org/wiki/Q130214567,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q130214567).
+REL_000773,PENYAKIT_covid_19,GEJALA_gangguan_neurologis,https://www.wikidata.org/wiki/Q130214567,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q130214567).
+REL_000828,PENYAKIT_penyakit_refluks_gastroesofagus,GEJALA_maag,https://www.wikidata.org/wiki/Q223591,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000829,PENYAKIT_penyakit_refluks_gastroesofagus,GEJALA_refluks_gastroesofageal,https://www.wikidata.org/wiki/Q223591,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000830,PENYAKIT_penyakit_refluks_gastroesofagus,GEJALA_nyeri_prekordial,https://www.wikidata.org/wiki/Q223591,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000832,PENYAKIT_penyakit_refluks_gastroesofagus,GEJALA_batuk,https://www.wikidata.org/wiki/Q223591,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000840,PENYAKIT_penyakit_crohn,GEJALA_diare,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_000841,PENYAKIT_penyakit_crohn,GEJALA_berat_badan_turun,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_000842,PENYAKIT_penyakit_crohn,GEJALA_sakit_perut,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_000843,PENYAKIT_penyakit_crohn,GEJALA_letargi,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_000856,PENYAKIT_sindrom_iritasi_usus,GEJALA_ketidaknyamanan_perut,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000857,PENYAKIT_sindrom_iritasi_usus,GEJALA_kembung,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000858,PENYAKIT_sindrom_iritasi_usus,GEJALA_konstipasi,https://www.wikidata.org/wiki/Q838966,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000859,PENYAKIT_sindrom_iritasi_usus,GEJALA_diare,https://www.wikidata.org/wiki/Q838966,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000860,PENYAKIT_sindrom_iritasi_usus,GEJALA_sakit_perut,https://www.wikidata.org/wiki/Q838966,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000867,PENYAKIT_hepatitis_a,GEJALA_hepatitis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000869,PENYAKIT_hepatitis_a,GEJALA_mual,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000870,PENYAKIT_hepatitis_a,GEJALA_muntah,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000871,PENYAKIT_hepatitis_a,GEJALA_demam,https://www.wikidata.org/wiki/Q157661,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000872,PENYAKIT_hepatitis_a,GEJALA_rasa_tidak_enak,https://www.wikidata.org/wiki/Q157661,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000873,PENYAKIT_hepatitis_a,GEJALA_ikterus,https://www.wikidata.org/wiki/Q157661,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000874,PENYAKIT_hepatitis_a,GEJALA_anoreksia,https://www.wikidata.org/wiki/Q157661,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000886,PENYAKIT_kolesistitis,GEJALA_radang,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000902,PENYAKIT_penyakit_seliak,GEJALA_diare,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000903,PENYAKIT_penyakit_seliak,GEJALA_konstipasi,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000904,PENYAKIT_penyakit_seliak,GEJALA_muntah,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000905,PENYAKIT_penyakit_seliak,GEJALA_mual,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000909,PENYAKIT_migrain,GEJALA_sendawa,https://www.wikidata.org/wiki/Q133823,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000910,PENYAKIT_migrain,GEJALA_fotofobia,https://www.wikidata.org/wiki/Q133823,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000911,PENYAKIT_migrain,GEJALA_muntah,https://www.wikidata.org/wiki/Q133823,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000912,PENYAKIT_migrain,GEJALA_sakit_kepala,https://www.wikidata.org/wiki/Q133823,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000913,PENYAKIT_migrain,GEJALA_mual,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_000927,PENYAKIT_penyakit_alzheimer,GEJALA_kehilangan_ingatan_yang_mengganggu_kehidupan_sehari_hari,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000928,PENYAKIT_penyakit_alzheimer,GEJALA_kebingungan_dengan_ruang_dan_waktu,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000929,PENYAKIT_penyakit_alzheimer,GEJALA_tantangan_dalam_merencanakan_atau_memecahkan_masalah,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000930,PENYAKIT_penyakit_alzheimer,GEJALA_kesulitan_menyelesaikan_tugas_tugas_yang_biasa_dilakukan_di_rumah_di_tempat_kerj,https://www.wikidata.org/wiki/Q11081,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000931,PENYAKIT_penyakit_alzheimer,GEJALA_kesulitan_memahami_gambar_visual_dan_hubungan_spasial,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000932,PENYAKIT_penyakit_alzheimer,GEJALA_penilaian_menurun_atau_buruk,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000933,PENYAKIT_penyakit_alzheimer,GEJALA_penarikan_diri_dari_pekerjaan_atau_aktivitas_sosial,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000934,PENYAKIT_penyakit_alzheimer,GEJALA_masalah_dengan_kata_kata_dalam_berbicara_atau_menulis,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000935,PENYAKIT_penyakit_alzheimer,GEJALA_perubahan_suasana_hati_dan_kepribadian,https://www.wikidata.org/wiki/Q11081,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000936,PENYAKIT_penyakit_alzheimer,GEJALA_salah_meletakkan_barang_dan_kehilangan_kemampuan_untuk_menelusuri_kembali_langka,http://www.alz.org/fr/10-signes-et-symptomes-d-alzheimer.asp,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_000937,PENYAKIT_penyakit_alzheimer,GEJALA_demensia,https://www.wikidata.org/wiki/Q90835855,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q90835855).
+REL_000946,PENYAKIT_penyakit_parkinson,GEJALA_tremor,https://www.wikidata.org/wiki/Q11085,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000947,PENYAKIT_penyakit_parkinson,GEJALA_spastisitas,https://www.wikidata.org/wiki/Q11085,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000948,PENYAKIT_penyakit_parkinson,GEJALA_hipokinesia,https://www.wikidata.org/wiki/Q11085,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000949,PENYAKIT_penyakit_parkinson,GEJALA_kelainan_gaya_berjalan,https://www.wikidata.org/wiki/Q11085,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000955,PENYAKIT_sklerosis_multipel,GEJALA_nyeri_neuropatik_kronis,https://www.wikidata.org/wiki/Q90112371,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q90112371).
+REL_000974,PENYAKIT_penyakit_huntington,GEJALA_perubahan_kepribadian,https://www.wikidata.org/wiki/Q190564,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000975,PENYAKIT_penyakit_huntington,GEJALA_penyakit_korea,https://www.wikidata.org/wiki/Q190564,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000976,PENYAKIT_penyakit_huntington,GEJALA_berat_badan_turun,https://www.wikidata.org/wiki/Q190564,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000977,PENYAKIT_penyakit_huntington,GEJALA_demensia,https://www.wikidata.org/wiki/Q190564,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000985,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_poliuria,https://www.wikidata.org/wiki/Q3025883,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000986,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_polidipsia,https://www.wikidata.org/wiki/Q3025883,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_000987,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_polifagia,https://www.wikidata.org/wiki/Q3025883,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001000,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_poliuria,https://www.who.int/en/news-room/fact-sheets/detail/diabetes,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001001,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_polifagia,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5606981/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001002,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_polidipsia,https://www.wikidata.org/wiki/Q124407,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001003,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_letargi,https://www.wikidata.org/wiki/Q124407,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001004,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_berat_badan_turun,https://www.wikidata.org/wiki/Q124407,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001015,PENYAKIT_sindrom_young_simpson,GEJALA_ptosis_kelopak_mata,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001026,PENYAKIT_pirai,GEJALA_artralgia,https://www.wikidata.org/wiki/Q27908821,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q27908821).
+REL_001027,PENYAKIT_pirai,GEJALA_efusi_sendi,https://www.wikidata.org/wiki/Q27908821,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q27908821).
+REL_001028,PENYAKIT_pirai,GEJALA_eritema_infektiosum,https://www.wikidata.org/wiki/Q27908821,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q27908821).
+REL_001029,PENYAKIT_pirai,GEJALA_bengkak,https://www.wikidata.org/wiki/Q133087,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001046,PENYAKIT_demam_berdarah,GEJALA_letargi,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001047,PENYAKIT_demam_berdarah,GEJALA_sakit_kepala,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001048,PENYAKIT_demam_berdarah,GEJALA_artralgia,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001049,PENYAKIT_demam_berdarah,GEJALA_mialgia,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001050,PENYAKIT_demam_berdarah,GEJALA_mual,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001051,PENYAKIT_demam_berdarah,GEJALA_limfadenopati,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001052,PENYAKIT_demam_berdarah,GEJALA_muntah,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001053,PENYAKIT_demam_berdarah,GEJALA_dinamisme,https://www.wikidata.org/wiki/Q30953,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001054,PENYAKIT_demam_berdarah,GEJALA_anoreksia,https://www.wikidata.org/wiki/Q30953,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001055,PENYAKIT_demam_berdarah,GEJALA_ruam_makulopapular,https://www.wikidata.org/wiki/Q30953,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001056,PENYAKIT_demam_berdarah,GEJALA_bradikardia,https://www.wikidata.org/wiki/Q30953,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001057,PENYAKIT_demam_berdarah,GEJALA_pendarahan,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001068,MIKROORGANISME_demam_tifoid,GEJALA_demam_terus_menerus,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001069,MIKROORGANISME_demam_tifoid,GEJALA_letargi,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001070,MIKROORGANISME_demam_tifoid,GEJALA_sakit_kepala,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001071,MIKROORGANISME_demam_tifoid,GEJALA_konstipasi,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001072,MIKROORGANISME_demam_tifoid,GEJALA_ruam,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001073,MIKROORGANISME_demam_tifoid,GEJALA_bradikardia,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001074,MIKROORGANISME_demam_tifoid,GEJALA_muka_pucat,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001075,MIKROORGANISME_demam_tifoid,GEJALA_pendarahan_gastrointestinal,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001077,MIKROORGANISME_demam_tifoid,GEJALA_perforasi_usus,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001078,MIKROORGANISME_demam_tifoid,GEJALA_insomnia,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001079,MIKROORGANISME_demam_tifoid,GEJALA_distensi_abdomen,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001081,MIKROORGANISME_demam_tifoid,GEJALA_kebingungan_kesadaran,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001082,MIKROORGANISME_demam_tifoid,GEJALA_delusi,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001083,MIKROORGANISME_demam_tifoid,GEJALA_hepatomegali,https://www.wikidata.org/wiki/Q83319,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001084,MIKROORGANISME_demam_tifoid,GEJALA_splenomegali,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001086,MIKROORGANISME_demam_tifoid,GEJALA_sujud,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001087,MIKROORGANISME_demam_tifoid,GEJALA_diare,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001088,MIKROORGANISME_demam_tifoid,GEJALA_leukopenia,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001100,PENYAKIT_kolera,GEJALA_diare,https://www.wikidata.org/wiki/Q9049250,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q9049250).
+REL_001101,PENYAKIT_kolera,GEJALA_muntah,https://www.wikidata.org/wiki/Q9049250,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q9049250).
+REL_001102,PENYAKIT_kolera,GEJALA_dehidrasi,http://canalsalut.gencat.cat/ca/salut-a-z/c/colera/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001103,PENYAKIT_kolera,GEJALA_hipovolemia,https://www.mayoclinic.org/es-es/diseases-conditions/cholera/symptoms-causes/syc-20355287,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001104,PENYAKIT_kolera,GEJALA_spasmofili,https://www.mayoclinic.org/es-es/diseases-conditions/cholera/symptoms-causes/syc-20355287,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001105,PENYAKIT_kolera,GEJALA_tidak_nyaman,https://minutosaudavel.com.br/colera/#sintomas,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001106,PENYAKIT_kolera,GEJALA_tekanan_darah_rendah,https://minutosaudavel.com.br/colera/#sintomas,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001107,PENYAKIT_kolera,GEJALA_oliguria,https://www.msdmanuals.com/es-es/professional/enfermedades-infecciosas/bacilos-gramnegativos/c%C3%B3lera,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001108,PENYAKIT_kolera,GEJALA_sianosis,https://www.msdmanuals.com/es-es/professional/enfermedades-infecciosas/bacilos-gramnegativos/c%C3%B3lera,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001109,PENYAKIT_kolera,GEJALA_dehidrasi_terminal,https://www.wikidata.org/wiki/Q12090,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001110,PENYAKIT_kolera,GEJALA_haus,https://www.cdc.gov/cholera/illness.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001111,PENYAKIT_kolera,GEJALA_kram,"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4154910/#:~:text=The%20first%20pandemic%20(1817%20%2D%201821,including%20Muscat%2C%20Tehran%20and%20Baghdad.",terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001130,MIKROORGANISME_campak,GEJALA_demam,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001131,MIKROORGANISME_campak,GEJALA_batuk,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001132,MIKROORGANISME_campak,GEJALA_pilek,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001133,MIKROORGANISME_campak,GEJALA_ruam_makulopapular,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001134,MIKROORGANISME_campak,GEJALA_limfadenopati,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001135,MIKROORGANISME_campak,GEJALA_anoreksia,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001136,MIKROORGANISME_campak,GEJALA_diare,https://www.wikidata.org/wiki/Q35693884,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q35693884).
+REL_001137,MIKROORGANISME_campak,GEJALA_bintik_koplik,https://www.wikidata.org/wiki/Q79793,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001138,MIKROORGANISME_campak,GEJALA_konjungtivitis,https://www.wikidata.org/wiki/Q79793,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001139,MIKROORGANISME_campak,GEJALA_triad_stimson,https://www.wikidata.org/wiki/Q79793,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001147,PENYAKIT_sindrom_rubella_kongenital,GEJALA_tuli,https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sindrome-da-rubeola-congenita,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001148,PENYAKIT_sindrom_rubella_kongenital,PENYAKIT_katarak,https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sindrome-da-rubeola-congenita,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001149,PENYAKIT_sindrom_rubella_kongenital,GEJALA_glaukoma,https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sindrome-da-rubeola-congenita,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001150,PENYAKIT_sindrom_rubella_kongenital,FAKTORRISIKO_diabetes_mellitus,https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sindrome-da-rubeola-congenita,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001152,PENYAKIT_hepatitis_c,GEJALA_mual,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001153,PENYAKIT_hepatitis_c,GEJALA_ikterus,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001154,PENYAKIT_hepatitis_c,GEJALA_muntah,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001155,PENYAKIT_hepatitis_c,GEJALA_letargi,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001156,PENYAKIT_hepatitis_c,GEJALA_sakit_perut,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001157,PENYAKIT_hepatitis_c,GEJALA_artralgia,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001158,PENYAKIT_hepatitis_c,GEJALA_anoreksia,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001159,PENYAKIT_hepatitis_c,GEJALA_asites,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001160,PENYAKIT_hepatitis_c,GEJALA_sirosis_hati,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001162,PENYAKIT_hepatitis_c,GEJALA_kanker,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001163,PENYAKIT_hepatitis_c,GEJALA_hepatitis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001164,PENYAKIT_hepatitis_c,GEJALA_hipertensi_portal,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001165,PENYAKIT_hepatitis_c,GEJALA_caput_medusa,https://www.wikidata.org/wiki/Q154869,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001172,PENYAKIT_endokarditis_bakterial_subakut,GEJALA_endokarditis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001173,MIKROORGANISME_penyakit_hansen,GEJALA_polineuropati,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001174,MIKROORGANISME_penyakit_hansen,GEJALA_hipoestesia,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001175,MIKROORGANISME_penyakit_hansen,GEJALA_depigmentasi,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001176,MIKROORGANISME_penyakit_hansen,GEJALA_parestesia,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001177,MIKROORGANISME_penyakit_hansen,GEJALA_atrofi_otot,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001178,MIKROORGANISME_penyakit_hansen,GEJALA_kontraktur,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001179,MIKROORGANISME_penyakit_hansen,GEJALA_mutilasi,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001180,MIKROORGANISME_penyakit_hansen,GEJALA_lagoftalmus,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001181,MIKROORGANISME_penyakit_hansen,GEJALA_keratitis,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001182,MIKROORGANISME_penyakit_hansen,GEJALA_perforasi_septum_hidung,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001184,MIKROORGANISME_penyakit_hansen,GEJALA_hidung_berdarah,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001185,MIKROORGANISME_penyakit_hansen,GEJALA_distrofi,https://www.wikidata.org/wiki/Q36956,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001191,MIKROORGANISME_batuk_rejan,GEJALA_pilek,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001192,MIKROORGANISME_batuk_rejan,GEJALA_demam,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001193,MIKROORGANISME_batuk_rejan,GEJALA_batuk,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001194,MIKROORGANISME_batuk_rejan,KONDISIMEDIS_apnea,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001195,MIKROORGANISME_batuk_rejan,GEJALA_letargi,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001196,MIKROORGANISME_batuk_rejan,GEJALA_muntah,https://www.wikidata.org/wiki/Q134859,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001199,PENYAKIT_dermatitis_atopik,GEJALA_respon_alergi,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001200,PENYAKIT_dermatitis_atopik,GEJALA_dermatitis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001201,PENYAKIT_psoriasis,GEJALA_gatal,https://w.wiki/Pprt,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001202,PENYAKIT_psoriasis,KONDISIMEDIS_artritis,https://w.wiki/Pprt,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001204,PENYAKIT_psoriasis,GEJALA_radang,https://w.wiki/Pprt,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001205,PENYAKIT_psoriasis,GEJALA_deskuamasi,https://w.wiki/Pprt,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001210,PENYAKIT_jerawat,GEJALA_wheal,https://www.mayoclinic.org/diseases-conditions/acne/symptoms-causes/syc-20368047,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001213,PENYAKIT_vitiligo,GEJALA_depigmentasi,https://www.wikidata.org/wiki/Q180152,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001216,PENYAKIT_kudis,GEJALA_ruam,https://www.wikidata.org/wiki/Q167178,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001217,PENYAKIT_kudis,GEJALA_gatal,https://www.wikidata.org/wiki/Q167178,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001218,PENYAKIT_kudis,GEJALA_demam,https://www.wikidata.org/wiki/Q167178,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001225,PENYAKIT_infeksi_saluran_kemih,GEJALA_hematuria,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001226,PENYAKIT_infeksi_saluran_kemih,GEJALA_demam,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001227,PENYAKIT_infeksi_saluran_kemih,GEJALA_disuria,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001228,PENYAKIT_infeksi_saluran_kemih,GEJALA_sakit_perut,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001229,PENYAKIT_infeksi_saluran_kemih,GEJALA_sering_buang_air_kecil,https://www.wikidata.org/wiki/Q180686,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q180686).
+REL_001231,PENYAKIT_glomerulonefritis,GEJALA_nefritis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001235,PENYAKIT_sindrom_felty,GEJALA_artritis_reumatoid,https://www.wikidata.org/wiki/Q1404470,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001237,PENYAKIT_sindrom_felty,GEJALA_splenomegali,https://www.wikidata.org/wiki/Q1404470,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001238,PENYAKIT_sindrom_felty,GEJALA_leukopenia,https://www.wikidata.org/wiki/Q1404470,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001239,PENYAKIT_sindrom_felty,GEJALA_demam_intermiten,https://www.wikidata.org/wiki/Q1404470,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001241,PENYAKIT_fibromyalgia,GEJALA_nyeri_kronis_yang_meluas,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001242,PENYAKIT_fibromyalgia,GEJALA_allodynia,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001243,PENYAKIT_fibromyalgia,GEJALA_letargi,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001244,PENYAKIT_fibromyalgia,GEJALA_gangguan_tidur,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001245,PENYAKIT_fibromyalgia,GEJALA_depresi,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001246,PENYAKIT_fibromyalgia,GEJALA_kegelisahan,https://www.wikidata.org/wiki/Q540571,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001253,PENYAKIT_tiroiditis_autoimun,GEJALA_nyeri_muskuloskeletal_sekunder_kronis,https://www.wikidata.org/wiki/Q187842,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001254,PENYAKIT_tiroiditis_autoimun,GEJALA_letargi,https://www.wikidata.org/wiki/Q187842,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001255,PENYAKIT_sindrom_sj_gren,GEJALA_xerostomia,https://www.wikidata.org/wiki/Q335555,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001256,PENYAKIT_sindrom_sj_gren,GEJALA_xeroftalmia,https://www.wikidata.org/wiki/Q335555,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001258,PENYAKIT_ankilosing_spodilitis,GEJALA_nyeri_muskuloskeletal_sekunder_kronis,https://www.wikidata.org/wiki/Q52849,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001259,PENYAKIT_hepatitis_autoimun,GEJALA_hepatitis,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001265,PENYAKIT_vaskulitis,GEJALA_radang,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Wikidata P780; Sumber tercantum di Wikidata (Q5282129).
+REL_001269,PENYAKIT_leukemia_mieloid_akut,GEJALA_letargi,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001270,PENYAKIT_leukemia_mieloid_akut,GEJALA_berat_badan_turun,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001271,PENYAKIT_leukemia_mieloid_akut,GEJALA_anoreksia,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001272,PENYAKIT_leukemia_mieloid_akut,GEJALA_anemia,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001273,PENYAKIT_leukemia_mieloid_akut,GEJALA_pendarahan,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001274,PENYAKIT_leukemia_mieloid_akut,GEJALA_splenomegali,https://www.wikidata.org/wiki/Q264118,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001278,PENYAKIT_polisitemia_vera,GEJALA_letargi,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001279,PENYAKIT_polisitemia_vera,GEJALA_gangguan_tidur,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001280,PENYAKIT_polisitemia_vera,GEJALA_gatal,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001281,PENYAKIT_polisitemia_vera,GEJALA_eritema_infektiosum,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001282,PENYAKIT_polisitemia_vera,GEJALA_jahitan_atas,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001283,PENYAKIT_polisitemia_vera,GEJALA_sakit_kepala,https://www.wikidata.org/wiki/Q948318,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001284,PENYAKIT_von_willebrand_disease,GEJALA_pendarahan,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001285,PENYAKIT_von_willebrand_disease,GEJALA_hidung_berdarah,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001286,PENYAKIT_von_willebrand_disease,GEJALA_pendarahan_dalam,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001287,PENYAKIT_von_willebrand_disease,GEJALA_penyakit_hemoragik,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001288,PENYAKIT_von_willebrand_disease,GEJALA_hematoma,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001289,PENYAKIT_von_willebrand_disease,GEJALA_hemarthrosis,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001290,PENYAKIT_von_willebrand_disease,GEJALA_pendarahan_gastrointestinal,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001291,PENYAKIT_von_willebrand_disease,GEJALA_hemorrhagia_cerebral,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001292,PENYAKIT_von_willebrand_disease,GEJALA_pendarahan_subarachnoid,https://www.wikidata.org/wiki/Q709360,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001294,PENYAKIT_katarak,GEJALA_gangguan_penglihatan,https://www.hopkinsmedicine.org/health/conditions-and-diseases/cataracts,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001295,PENYAKIT_katarak,GEJALA_silau,https://www.wikidata.org/wiki/Q127724,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001296,PENYAKIT_katarak,GEJALA_diplopia,https://www.hopkinsmedicine.org/health/conditions-and-diseases/cataracts,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001310,PENYAKIT_radang_telinga_tengah,GEJALA_otalgia,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001311,PENYAKIT_radang_telinga_tengah,GEJALA_demam,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001312,PENYAKIT_radang_telinga_tengah,GEJALA_iritabilitas,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001313,PENYAKIT_radang_telinga_tengah,GEJALA_sakit_kepala,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001314,PENYAKIT_radang_telinga_tengah,GEJALA_kepenuhan_telinga,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001315,PENYAKIT_radang_telinga_tengah,GEJALA_gangguan_pendengaran_konduktif,https://w.wiki/NPGn,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001317,PENYAKIT_sindrom_natalie,PENYAKIT_katarak,https://www.wikidata.org/wiki/Q18411792,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001318,PENYAKIT_sindrom_natalie,GEJALA_tuli,https://www.wikidata.org/wiki/Q18411792,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001319,PENYAKIT_sindrom_natalie,GEJALA_osteokondritis,https://www.wikidata.org/wiki/Q18411792,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001320,PENYAKIT_sindrom_natalie,GEJALA_atrofi_otot,https://www.wikidata.org/wiki/Q18411792,perlu_verifikasi,Wikidata P780; Wikidata (pernyataan tanpa referensi tambahan).
+REL_001321,ORGAN_kanker_payudara,GEJALA_benjolan_payudara,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001322,ORGAN_kanker_payudara,GEJALA_bengkak,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001323,ORGAN_kanker_payudara,GEJALA_iritasi,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001324,ORGAN_kanker_payudara,GEJALA_puting_sakit,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001325,ORGAN_kanker_payudara,GEJALA_nipple_discharge,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001326,ORGAN_kanker_payudara,GEJALA_nyeri_payudara,https://www.cdc.gov/breast-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001327,ORGAN_kanker_payudara,GEJALA_benjolan_di_dada,https://www.nhs.uk/conditions/breast-cancer-in-women/symptoms-of-breast-cancer-in-women/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001331,ORGAN_kanker_prostat,GEJALA_sering_buang_air_kecil,https://www.cdc.gov/prostate-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001332,ORGAN_kanker_prostat,GEJALA_nyeri_punggung,https://www.cdc.gov/prostate-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001334,ORGAN_kanker_prostat,GEJALA_odynorgasmia,https://www.cdc.gov/prostate-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001335,ORGAN_kanker_prostat,GEJALA_nyeri_panggul,https://www.cdc.gov/prostate-cancer/symptoms/index.html,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001336,ORGAN_kanker_prostat,GEJALA_disfungsi_ereksi,https://www.mayoclinic.org/diseases-conditions/prostate-cancer/symptoms-causes/syc-20353087,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001337,ORGAN_kanker_prostat,GEJALA_nyeri_tulang,https://www.mayoclinic.org/diseases-conditions/prostate-cancer/symptoms-causes/syc-20353087,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001338,ORGAN_kanker_prostat,GEJALA_berat_badan_turun,https://www.mayoclinic.org/diseases-conditions/prostate-cancer/symptoms-causes/syc-20353087,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001344,PENYAKIT_sindrom_ovarium_polikistik,GEJALA_ovarium_polikistik,https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001345,PENYAKIT_sindrom_ovarium_polikistik,GEJALA_hiperandrogenisme,https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001346,PENYAKIT_sindrom_ovarium_polikistik,GEJALA_anovulasi,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816269/,terverifikasi,Wikidata P780; Sumber yang dikutip di Wikidata.
+REL_001663,PENYAKIT_leukemia_mieloid_akut,GEJALA_demam,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001664,PENYAKIT_leukemia_mieloid_akut,GEJALA_sesak_napas,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001665,PENYAKIT_leukemia_mieloid_akut,GEJALA_mudah_memar_atau_berdarah,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001666,PENYAKIT_leukemia_mieloid_akut,GEJALA_petechiae_yaitu_titik_merah_kecil_di_bawah_kulit_hal_ini_disebabkan_oleh_pendara,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001667,PENYAKIT_leukemia_mieloid_akut,GEJALA_kelemahan_atau_perasaan_lelah,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001668,PENYAKIT_leukemia_mieloid_akut,GEJALA_penurunan_berat_badan_atau_hilangnya_nafsu_makan,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001669,PENYAKIT_leukemia_mieloid_akut,GEJALA_nyeri_tulang_atau_sendi_jika_sel_sel_abnormal_menumpuk_di_dekat_atau_di_dalam_tu,https://medlineplus.gov/acutemyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001685,PENYAKIT_sklerosis_lateral_amiotrofik,GEJALA_kram_atau_kram_otot,https://medlineplus.gov/amyotrophiclateralsclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001686,PENYAKIT_sklerosis_lateral_amiotrofik,GEJALA_otot_kaku_atau_lemah_di_leher_lengan_atau_kaki,https://medlineplus.gov/amyotrophiclateralsclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001687,PENYAKIT_sklerosis_lateral_amiotrofik,GEJALA_kesulitan_berjalan_berlari_atau_menulis,https://medlineplus.gov/amyotrophiclateralsclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001688,PENYAKIT_sklerosis_lateral_amiotrofik,GEJALA_ucapan_tidak_jelas,https://medlineplus.gov/amyotrophiclateralsclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001689,PENYAKIT_sklerosis_lateral_amiotrofik,GEJALA_kesulitan_mengunyah_atau_menelan,https://medlineplus.gov/amyotrophiclateralsclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001719,PENYAKIT_leukemia_mieloid_akut,GEJALA_merasa_sangat_lelah,https://medlineplus.gov/chronicmyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001720,PENYAKIT_leukemia_mieloid_akut,GEJALA_penurunan_berat_badan_tanpa_alasan_yang_diketahui,https://medlineplus.gov/chronicmyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001721,PENYAKIT_leukemia_mieloid_akut,GEJALA_keringat_malam_basah_kuyup,https://medlineplus.gov/chronicmyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001722,PENYAKIT_leukemia_mieloid_akut,GEJALA_nyeri_atau_rasa_penuh_di_bawah_tulang_rusuk_sebelah_kiri,https://medlineplus.gov/chronicmyeloidleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001736,PENYAKIT_penyakit_arteri_koroner,GEJALA_nyeri_dada_tekanan_sesak_atau_ketidaknyamanan_yang_mungkin_menyebar_ke_leher,https://medlineplus.gov/coronaryarterydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001737,PENYAKIT_penyakit_arteri_koroner,GEJALA_sesak_napas,https://medlineplus.gov/coronaryarterydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001738,PENYAKIT_penyakit_arteri_koroner,GEJALA_merasa_sangat_lelah,https://medlineplus.gov/coronaryarterydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001790,PENYAKIT_penyakit_arteri_koroner,GEJALA_kelelahan,https://medlineplus.gov/diabeticheartdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001791,PENYAKIT_penyakit_arteri_koroner,GEJALA_pusing_atau_pingsan,https://medlineplus.gov/diabeticheartdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001792,PENYAKIT_penyakit_arteri_koroner,GEJALA_masalah_aritmia_dengan_laju_atau_ritme_detak_jantung_anda,https://medlineplus.gov/diabeticheartdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001793,PENYAKIT_penyakit_arteri_koroner,GEJALA_kaki_dan_pergelangan_kaki_bengkak,https://medlineplus.gov/diabeticheartdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001794,PENYAKIT_penyakit_arteri_koroner,GEJALA_sakit_dada,https://medlineplus.gov/diabeticheartdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001831,PENYAKIT_penyakit_radang_pelvis,GEJALA_demam,https://medlineplus.gov/pelvicinflammatorydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001832,PENYAKIT_penyakit_radang_pelvis,GEJALA_keputihan_berbau_busuk,https://medlineplus.gov/pelvicinflammatorydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001833,PENYAKIT_penyakit_radang_pelvis,GEJALA_pendarahan_antar_periode,https://medlineplus.gov/pelvicinflammatorydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001834,PENYAKIT_penyakit_radang_pelvis,GEJALA_nyeri_atau_pendarahan_saat_berhubungan_seks,https://medlineplus.gov/pelvicinflammatorydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001835,PENYAKIT_penyakit_radang_pelvis,GEJALA_buang_air_kecil_yang_menyakitkan,https://medlineplus.gov/pelvicinflammatorydisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001857,PENYAKIT_sindrom_iritasi_usus,GEJALA_periode_menstruasi_yang_tidak_teratur_atau_terlewat,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001858,PENYAKIT_sindrom_iritasi_usus,GEJALA_terlalu_banyak_rambut_di_wajah_dada_perut_atau_paha,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001859,PENYAKIT_sindrom_iritasi_usus,GEJALA_obesitas_penambahan_berat_badan_atau_kesulitan_menurunkan_berat_badan,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001860,PENYAKIT_sindrom_iritasi_usus,GEJALA_jerawat_parah_yang_mungkin_sulit_diobati,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001861,PENYAKIT_sindrom_iritasi_usus,GEJALA_kulit_berminyak,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001862,PENYAKIT_sindrom_iritasi_usus,GEJALA_bercak_kulit_gelap_menebal_yang_disebut_acanthosis_nigricans,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001863,PENYAKIT_sindrom_iritasi_usus,GEJALA_infertilitas_pcos_adalah_salah_satu_penyebab_infertilitas_yang_paling_umum_tapi,https://medlineplus.gov/polycysticovarysyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001884,PENYAKIT_penyakit_sel_sabit_yang_berhubungan_dengan_anomali_hemoglobin_lainnya,GEJALA_pembengkakan_yang_menyakitkan_pada_tangan_dan_kaki,https://medlineplus.gov/sicklecelldisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001885,PENYAKIT_penyakit_sel_sabit_yang_berhubungan_dengan_anomali_hemoglobin_lainnya,GEJALA_kelelahan_atau_kerewelan_karena_anemia,https://medlineplus.gov/sicklecelldisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001886,PENYAKIT_penyakit_sel_sabit_yang_berhubungan_dengan_anomali_hemoglobin_lainnya,GEJALA_warna_kekuningan_pada_kulit_penyakit_kuning_atau_ikterus_pada_bagian_putih_mata,https://medlineplus.gov/sicklecelldisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001916,PENYAKIT_leukemia_mieloid_akut,GEJALA_demam_atau_keringat_malam,https://medlineplus.gov/acutelymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001917,PENYAKIT_leukemia_mieloid_akut,GEJALA_nyeri_pada_tulang_atau_perut,https://medlineplus.gov/acutelymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001918,PENYAKIT_leukemia_mieloid_akut,GEJALA_nyeri_atau_rasa_penuh_di_bawah_tulang_rusuk,https://medlineplus.gov/acutelymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001919,PENYAKIT_leukemia_mieloid_akut,GEJALA_pembengkakan_kelenjar_getah_bening_anda_mungkin_melihatnya_sebagai_benjolan_yang,https://medlineplus.gov/acutelymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001920,PENYAKIT_leukemia_mieloid_akut,GEJALA_telah_mengalami_banyak_infeksi,https://medlineplus.gov/acutelymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001942,PENYAKIT_penyakit_alzheimer,GEJALA_tersesat_di_tempat_yang_familiar,https://medlineplus.gov/alzheimersdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001943,PENYAKIT_penyakit_alzheimer,GEJALA_mengulangi_pertanyaan_yang_sama,https://medlineplus.gov/alzheimersdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001944,PENYAKIT_penyakit_alzheimer,GEJALA_tidak_mengenali_anggota_keluarga,https://medlineplus.gov/alzheimersdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001945,PENYAKIT_penyakit_alzheimer,GEJALA_mengalami_kesulitan_berbicara_membaca_atau_menulis,https://medlineplus.gov/alzheimersdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001946,PENYAKIT_penyakit_alzheimer,GEJALA_tidak_menjaga_diri_seperti_tidak_mandi_atau_makan_dengan_buruk,https://medlineplus.gov/alzheimersdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001979,PENYAKIT_ankilosing_spodilitis,GEJALA_nyeri_kaku_dan_radang_sendi,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001980,PENYAKIT_ankilosing_spodilitis,GEJALA_kesulitan_mengambil_napas_dalam_dalam_hal_ini_bisa_terjadi_jika_persendian,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001981,PENYAKIT_ankilosing_spodilitis,GEJALA_perubahan_penglihatan,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001982,PENYAKIT_ankilosing_spodilitis,GEJALA_kelelahan,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001983,PENYAKIT_ankilosing_spodilitis,GEJALA_kehilangan_nafsu_makan,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001984,PENYAKIT_ankilosing_spodilitis,GEJALA_penurunan_berat_badan,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001985,PENYAKIT_ankilosing_spodilitis,GEJALA_ruam_kulit_seperti_psoriasis,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_001986,PENYAKIT_ankilosing_spodilitis,GEJALA_sakit_perut_perut_dan_buang_air_besar_encer,https://medlineplus.gov/ankylosingspondylitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002007,PENYAKIT_anemia_aplastik,GEJALA_kelelahan,https://medlineplus.gov/aplasticanemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002008,PENYAKIT_anemia_aplastik,GEJALA_kelemahan,https://medlineplus.gov/aplasticanemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002009,PENYAKIT_anemia_aplastik,GEJALA_pusing,https://medlineplus.gov/aplasticanemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002010,PENYAKIT_anemia_aplastik,GEJALA_sesak_napas,https://medlineplus.gov/aplasticanemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002011,PENYAKIT_anemia_aplastik,GEJALA_mudah_memar_atau_berdarah,https://medlineplus.gov/aplasticanemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002034,PENYAKIT_fibrilasi_atrial,GEJALA_kelelahan_ekstrem_yang_merupakan_gejala_paling_umum,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002035,PENYAKIT_fibrilasi_atrial,GEJALA_jantung_berdebar_debar_perasaan_bahwa_jantung_anda_berdetak_kencang_berdebar_deb,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002036,PENYAKIT_fibrilasi_atrial,GEJALA_kesulitan_bernapas_terutama_saat_berbaring_atau_saat_berolahraga,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002037,PENYAKIT_fibrilasi_atrial,GEJALA_sakit_dada,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002038,PENYAKIT_fibrilasi_atrial,GEJALA_pusing_atau_pingsan,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002039,PENYAKIT_fibrilasi_atrial,GEJALA_tekanan_darah_rendah,https://medlineplus.gov/atrialfibrillation.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002098,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_benjolan_baru_atau_penebalan_di_dalam_atau_dekat_payudara_atau_di_ketiak,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002099,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_perubahan_ukuran_atau_bentuk_payudara,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002100,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_lesung_pipi_atau_kerutan_pada_kulit_payudara_ini_mungkin_terlihat_seperti_kulit,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002101,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_putingnya_berubah_ke_dalam_payudara,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002102,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_keluarnya_cairan_dari_puting_selain_asi_keputihannya_bisa_saja_terjadi_secara,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002103,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_kulit_bersisik_merah_atau_bengkak_di_area_puting_atau_payudara,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002104,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_nyeri_di_area_payudara_mana_pun,https://medlineplus.gov/breastcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002152,PENYAKIT_penyakit_seliak,GEJALA_kembung_terasa_penuh_atau_bengkak_di_perut_anda,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002153,PENYAKIT_penyakit_seliak,GEJALA_diare_kronis_jangka_panjang_atau_kotoran_berminyak_besar_dan_berbau_tidak_sedap,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002154,PENYAKIT_penyakit_seliak,GEJALA_sembelit,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002155,PENYAKIT_penyakit_seliak,GEJALA_intoleransi_laktosa_karena_kerusakan_usus_kecil,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002156,PENYAKIT_penyakit_seliak,GEJALA_mual_dan_muntah,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002157,PENYAKIT_penyakit_seliak,GEJALA_nyeri_di_perut_bagian_perut,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002158,PENYAKIT_penyakit_seliak,GEJALA_penurunan_berat_badan_pada_orang_dewasa_atau_penambahan_berat_badan_yang_tidak,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002159,PENYAKIT_penyakit_seliak,GEJALA_kelelahan,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002160,PENYAKIT_penyakit_seliak,GEJALA_depresi_dan_kecemasan,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002161,PENYAKIT_penyakit_seliak,GEJALA_iritabilitas_pada_anak_anak,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002162,PENYAKIT_penyakit_seliak,GEJALA_dermatitis_herpetiformis_ruam_gatal_disertai_lepuh_terutama_pada_orang_dewasa,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002163,PENYAKIT_penyakit_seliak,GEJALA_nyeri_tulang_atau_sendi,https://medlineplus.gov/celiacdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002196,PENYAKIT_kanker_usus_besar,GEJALA_pendarahan_vagina_yang_tidak_normal_bagi_anda_seperti_pendarahan_setelah_atau_di,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002197,PENYAKIT_kanker_usus_besar,GEJALA_cairan_keputihan_yang_encer_dan_berbau_menyengat_atau_mengandung_darah,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002198,PENYAKIT_kanker_usus_besar,GEJALA_nyeri_panggul_atau_nyeri_saat_berhubungan_seks,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002199,PENYAKIT_kanker_usus_besar,GEJALA_pendarahan_atau_keputihan_yang_tidak_biasa,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002200,PENYAKIT_kanker_usus_besar,GEJALA_buang_air_besar_yang_sulit_atau_nyeri_atau_keluar_darah_dari_rektum_saat_a,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002201,PENYAKIT_kanker_usus_besar,GEJALA_sulit_atau_nyeri_saat_buang_air_kecil_atau_ada_darah_pada_urin_anda,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002202,PENYAKIT_kanker_usus_besar,GEJALA_sakit_pinggang_yang_tumpul,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002203,PENYAKIT_kanker_usus_besar,GEJALA_kaki_bengkak,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002204,PENYAKIT_kanker_usus_besar,GEJALA_sakit_perut_bagian_perut,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002205,PENYAKIT_kanker_usus_besar,GEJALA_kelelahan,https://medlineplus.gov/cervicalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002245,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sering_batuk_atau_batuk_yang_mengeluarkan_banyak_lendir,https://medlineplus.gov/chronicbronchitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002246,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_mengi,https://medlineplus.gov/chronicbronchitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002247,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_suara_siulan_atau_melengking_saat_bernapas,https://medlineplus.gov/chronicbronchitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002248,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sesak_napas_terutama_saat_melakukan_aktivitas_fisik,https://medlineplus.gov/chronicbronchitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002249,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sesak_di_dadamu,https://medlineplus.gov/chronicbronchitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002262,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_pembengkakan_kelenjar_getah_bening_anda_mungkin_melihatnya_sebagai_benjolan_yang,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002263,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_kelemahan_atau_perasaan_lelah,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002264,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_nyeri_atau_rasa_penuh_di_bawah_tulang_rusuk,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002265,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_demam_dan_infeksi,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002266,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_mudah_memar_atau_berdarah,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002267,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_petechiae_yaitu_titik_merah_kecil_di_bawah_kulit_hal_ini_disebabkan_oleh_pendara,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002268,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_penurunan_berat_badan_tanpa_alasan_yang_diketahui,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002269,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_keringat_malam_basah_kuyup,https://medlineplus.gov/chroniclymphocyticleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002311,PENYAKIT_kanker_usus_besar,GEJALA_perubahan_kebiasaan_buang_air_besar_yang_berlangsung_lebih_dari_beberapa_hari,https://medlineplus.gov/colorectalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002312,PENYAKIT_kanker_usus_besar,GEJALA_darah_berwarna_merah_terang_atau_sangat_gelap_pada_tinja,https://medlineplus.gov/colorectalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002313,PENYAKIT_kanker_usus_besar,GEJALA_sering_sakit_gas_kembung_kenyang_atau_kram,https://medlineplus.gov/colorectalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002314,PENYAKIT_kanker_usus_besar,GEJALA_penurunan_berat_badan_tanpa_alasan_yang_diketahui,https://medlineplus.gov/colorectalcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002363,PENYAKIT_penyakit_crohn,GEJALA_kram_dan_nyeri_di_perut_anda,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002364,PENYAKIT_penyakit_crohn,GEJALA_penurunan_berat_badan,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002365,PENYAKIT_penyakit_crohn,GEJALA_anemia_suatu_kondisi_di_mana_anda_memiliki_sel_darah_merah_lebih_sedikit_dari,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002366,PENYAKIT_penyakit_crohn,GEJALA_mata_merah_atau_nyeri,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002367,PENYAKIT_penyakit_crohn,GEJALA_kelelahan,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002368,PENYAKIT_penyakit_crohn,GEJALA_demam,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002369,PENYAKIT_penyakit_crohn,GEJALA_nyeri_atau_nyeri_sendi,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002370,PENYAKIT_penyakit_crohn,GEJALA_mual_atau_kehilangan_nafsu_makan,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002371,PENYAKIT_penyakit_crohn,GEJALA_perubahan_kulit_yang_melibatkan_benjolan_merah_dan_lembut_di_bawah_kulit,https://medlineplus.gov/crohnsdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002411,PENYAKIT_sindrom_cushing,GEJALA_pertambahan_berat_badan_sebagian_besar_di_sekitar_perut_dan_tubuh_bagian_atas,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002412,PENYAKIT_sindrom_cushing,GEJALA_wajah_bulat,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002413,PENYAKIT_sindrom_cushing,GEJALA_lengan_dan_kaki_kurus,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002414,PENYAKIT_sindrom_cushing,GEJALA_kelebihan_lemak_di_pangkal_leher_atau_punuk_lemak_di_antara_bahu,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002415,PENYAKIT_sindrom_cushing,GEJALA_stretch_mark_lebar_berwarna_ungu_kebanyakan_di_perut_payudara_pinggul_dan_bawah,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002416,PENYAKIT_sindrom_cushing,GEJALA_kelelahan_parah_dan_kelemahan_otot,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002417,PENYAKIT_sindrom_cushing,GEJALA_tekanan_darah_tinggi,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002418,PENYAKIT_sindrom_cushing,GEJALA_glukosa_darah_tinggi,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002419,PENYAKIT_sindrom_cushing,GEJALA_mudah_memar,https://medlineplus.gov/cushingsyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002446,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_merasa_sangat_haus,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002447,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_merasa_sangat_lapar,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002448,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_buang_air_kecil_lebih_sering_termasuk_pada_malam_hari,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002449,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_mengalami_kelelahan,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002450,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_mengalami_penglihatan_kabur,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002451,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_kehilangan_rasa_pada_kaki_atau_kesemutan_pada_kaki_atau_tangan,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002452,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_mengalami_luka_yang_tidak_kunjung_sembuh,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002453,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_menurunkan_berat_badan_tanpa_berusaha,https://medlineplus.gov/diabetestype1.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002463,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_peningkatan_rasa_haus_dan_buang_air_kecil,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002464,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_meningkatnya_rasa_lapar,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002465,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_merasa_lelah,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002466,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_penglihatan_kabur,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002467,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_mati_rasa_atau_kesemutan_pada_kaki_atau_tangan,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002468,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_luka_yang_tidak_kunjung_sembuh,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002469,PENYAKIT_diabetes_melitus_tipe_1,GEJALA_penurunan_berat_badan_yang_tidak_dapat_dijelaskan,https://medlineplus.gov/diabetestype2.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002491,PENYAKIT_penyakit_arteri_koroner,GEJALA_nyeri_atau_ketidaknyamanan_di_dada_yang_mungkin_terasa_tumpul_dan_berat_atau_taj,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002492,PENYAKIT_penyakit_arteri_koroner,GEJALA_nyeri_di_leher_rahang_tenggorokan_perut_bagian_atas_atau_punggung,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002493,PENYAKIT_penyakit_arteri_koroner,GEJALA_mual_atau_muntah,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002494,PENYAKIT_penyakit_arteri_koroner,GEJALA_kelelahan_yang_tidak_biasa,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002495,PENYAKIT_penyakit_arteri_koroner,GEJALA_sesak_napas_terasa_seperti_tidak_mendapat_cukup_udara_saat_melakukan_aktivitas_f,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002496,PENYAKIT_penyakit_arteri_koroner,GEJALA_tekanan_atau_sesak_di_dada,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002497,PENYAKIT_penyakit_arteri_koroner,GEJALA_nyeri_di_punggung_atas_lengan_leher_rahang_atau_tenggorokan,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002498,PENYAKIT_penyakit_arteri_koroner,GEJALA_pusing,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002499,PENYAKIT_penyakit_arteri_koroner,GEJALA_gangguan_pencernaan_mulas_mual_atau_muntah,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002500,PENYAKIT_penyakit_arteri_koroner,GEJALA_sakit_perut,https://medlineplus.gov/heartdiseaseinwomen.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002544,PENYAKIT_congestive_heart_failure,GEJALA_merasa_sesak_napas_seperti_tidak_mendapat_cukup_udara_saat_melakukan_hal_seperti,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002545,PENYAKIT_congestive_heart_failure,GEJALA_kelelahan_atau_kelemahan_bahkan_setelah_istirahat,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002546,PENYAKIT_congestive_heart_failure,GEJALA_batuk,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002547,PENYAKIT_congestive_heart_failure,GEJALA_pembengkakan_dan_penambahan_berat_badan_akibat_cairan_di_pergelangan_kaki_tungka,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002548,PENYAKIT_congestive_heart_failure,GEJALA_kesulitan_tidur_ketika_berbaring,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002549,PENYAKIT_congestive_heart_failure,GEJALA_mual_dan_kehilangan_nafsu_makan,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002550,PENYAKIT_congestive_heart_failure,GEJALA_pembengkakan_di_pembuluh_darah_leher_anda,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002551,PENYAKIT_congestive_heart_failure,GEJALA_sering_ingin_buang_air_kecil,https://medlineplus.gov/heartfailure.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002604,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_kelenjar_getah_bening_yang_membengkak_tanpa_rasa_sakit_di_leher_ketiak_atau,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002605,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_demam_tanpa_alasan_yang_diketahui,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002606,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_keringat_malam_basah_kuyup_keringat_yang_sangat_deras_saat_tidur,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002607,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_penurunan_berat_badan_tanpa_alasan_yang_diketahui_dalam_6_bulan_terakhir,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002608,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_kulit_terasa_gatal_terutama_setelah_mandi_atau_minum_alkohol,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002609,PENYAKIT_limfoma_hodgkin_seluleritas_campuran,GEJALA_kelelahan,https://medlineplus.gov/hodgkinlymphoma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002674,PENYAKIT_degenerasi_makula_terkait_usia,GEJALA_penglihatan_sentral_kabur,https://medlineplus.gov/maculardegeneration.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002675,PENYAKIT_degenerasi_makula_terkait_usia,GEJALA_garis_lurus_yang_terlihat_bergelombang_atau_bengkok,https://medlineplus.gov/maculardegeneration.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002676,PENYAKIT_degenerasi_makula_terkait_usia,GEJALA_titik_kosong_atau_gelap_di_tengah_penglihatan_anda,https://medlineplus.gov/maculardegeneration.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002677,PENYAKIT_degenerasi_makula_terkait_usia,GEJALA_warna_yang_terlihat_kurang_cerah,https://medlineplus.gov/maculardegeneration.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002678,PENYAKIT_degenerasi_makula_terkait_usia,GEJALA_kesulitan_melihat_dalam_cahaya_redup,https://medlineplus.gov/maculardegeneration.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002721,PENYAKIT_sklerosis_multipel,GEJALA_penglihatan_kabur_atau_ganda_atau_nyeri_mata_sering_kali_disebabkan_oleh_neuriti,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002722,PENYAKIT_sklerosis_multipel,GEJALA_masalah_dengan_kontrol_kandung_kemih,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002723,PENYAKIT_sklerosis_multipel,GEJALA_kelemahan_otot,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002724,PENYAKIT_sklerosis_multipel,GEJALA_kekakuan_atau_kejang_otot,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002725,PENYAKIT_sklerosis_multipel,GEJALA_masalah_dengan_koordinasi_berjalan_atau_keseimbangan,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002726,PENYAKIT_sklerosis_multipel,GEJALA_mati_rasa_kesemutan_atau_perasaan_kesemutan,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002727,PENYAKIT_sklerosis_multipel,GEJALA_masalah_berpikir_atau_ingatan,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002728,PENYAKIT_sklerosis_multipel,GEJALA_kelelahan,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002729,PENYAKIT_sklerosis_multipel,GEJALA_pusing_atau_vertigo,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002730,PENYAKIT_sklerosis_multipel,GEJALA_perubahan_suasana_hati,https://medlineplus.gov/multiplesclerosis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002768,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_tidak_dapat_melakukan_aktivitas_yang_biasa_anda_lakukan_sebelum_sakit,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002769,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_pem_malaise_pasca_aktivitas_yang_berarti_gejala_anda_semakin_memburuk,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002770,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_masalah_tidur,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002771,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_masalah_dengan_pemikiran_dan_ingatan,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002772,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_memburuknya_gejala_saat_berdiri_atau_duduk_tegak_ini_disebut_ortostatik,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002773,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_nyeri_termasuk_nyeri_otot_nyeri_sendi_dan_sakit_kepala,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002774,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sakit_tenggorokan,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002775,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_kelenjar_getah_bening_yang_lunak_di_leher_atau_ketiak,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002776,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_masalah_pencernaan_seperti_sindrom_iritasi_usus_besar,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002777,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_menggigil_dan_berkeringat_di_malam_hari,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002778,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_alergi_dan_kepekaan_terhadap_makanan_bau_bahan_kimia_cahaya_atau_kebisingan,https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002795,PENYAKIT_myastenia_gravis,GEJALA_kelemahan_otot_mata,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002796,PENYAKIT_myastenia_gravis,GEJALA_terkulainya_salah_satu_atau_kedua_kelopak_mata,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002797,PENYAKIT_myastenia_gravis,GEJALA_penglihatan_kabur_atau_ganda,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002798,PENYAKIT_myastenia_gravis,GEJALA_perubahan_ekspresi_wajah,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002799,PENYAKIT_myastenia_gravis,GEJALA_kesulitan_menelan,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002800,PENYAKIT_myastenia_gravis,GEJALA_sesak_napas,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002801,PENYAKIT_myastenia_gravis,GEJALA_masalah_bicara,https://medlineplus.gov/myastheniagravis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002883,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_iritabilitas,https://medlineplus.gov/primaryovarianinsufficiency.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002930,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_sesak_napas,https://medlineplus.gov/pulmonaryhypertension.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_002931,PENYAKIT_hipertensi_paru_tromboemboli_kronis,GEJALA_kelelahan,https://medlineplus.gov/pulmonaryhypertension.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003072,PENYAKIT_serangan_jantung,GEJALA_kesulitan_menelan,https://medlineplus.gov/acuteflaccidmyelitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003073,PENYAKIT_serangan_jantung,GEJALA_ucapan_tidak_jelas,https://medlineplus.gov/acuteflaccidmyelitis.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003110,PENYAKIT_anemia_defisiensi_besi,GEJALA_mengi,https://medlineplus.gov/alpha1antitrypsindeficiency.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003111,PENYAKIT_anemia_defisiensi_besi,GEJALA_sakit_dada,https://medlineplus.gov/alpha1antitrypsindeficiency.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003112,PENYAKIT_anemia_defisiensi_besi,GEJALA_kelelahan,https://medlineplus.gov/alpha1antitrypsindeficiency.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003113,PENYAKIT_anemia_defisiensi_besi,GEJALA_menurunkan_berat_badan_tanpa_berusaha,https://medlineplus.gov/alpha1antitrypsindeficiency.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003176,PENYAKIT_asma_akibat_kerja,GEJALA_sesak_napas,https://medlineplus.gov/asthma.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003192,PENYAKIT_asma_akibat_kerja,GEJALA_merasa_lelah,https://medlineplus.gov/asthmainchildren.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003321,PENYAKIT_kanker_usus_besar,GEJALA_kesulitan_menelan,https://medlineplus.gov/cancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003432,PENYAKIT_penyakit_arteri_koroner,GEJALA_demam,https://medlineplus.gov/chagasdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003433,PENYAKIT_penyakit_arteri_koroner,GEJALA_sakit_kepala,https://medlineplus.gov/chagasdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003434,PENYAKIT_penyakit_arteri_koroner,GEJALA_kehilangan_nafsu_makan,https://medlineplus.gov/chagasdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003435,PENYAKIT_penyakit_arteri_koroner,GEJALA_diare,https://medlineplus.gov/chagasdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003436,PENYAKIT_penyakit_arteri_koroner,GEJALA_muntah,https://medlineplus.gov/chagasdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003468,PENYAKIT_leukemia_mieloid_akut,GEJALA_merasa_lelah,https://medlineplus.gov/childhoodleukemia.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003526,PENYAKIT_demam_berdarah,GEJALA_mual_dan_muntah,https://medlineplus.gov/dengue.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003538,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_merasa_sangat_haus,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003539,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_merasa_sangat_lapar,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003540,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_buang_air_kecil_lebih_sering_termasuk_pada_malam_hari,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003541,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_kelelahan,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003542,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_penglihatan_kabur,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003543,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_mati_rasa_atau_kesemutan_pada_kaki_atau_tangan,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003544,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_luka_yang_tidak_kunjung_sembuh,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003545,PENYAKIT_diabetes_melitus_tipe_2,GEJALA_menurunkan_berat_badan_tanpa_berusaha,https://medlineplus.gov/diabetes.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003775,PENYAKIT_penyakit_arteri_koroner,GEJALA_batuk,https://medlineplus.gov/fifthdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003776,PENYAKIT_penyakit_arteri_koroner,GEJALA_sakit_tenggorokan,https://medlineplus.gov/fifthdisease.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003902,PENYAKIT_sindrom_kanker_payudara_dan_ovarium_herediter_brca2,GEJALA_kesulitan_menelan,https://medlineplus.gov/headandneckcancer.html,terverifikasi,Bagian artikel MedlinePlus: gejala.
+REL_003952,PENYAKIT_congestive_heart_failure,GEJALA_sesak_napas,https://medlineplus.gov/heartattack.html,terverifikasi,Bagian artikel MedlinePlus: gejala.

@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"4511","name":"folic acid","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

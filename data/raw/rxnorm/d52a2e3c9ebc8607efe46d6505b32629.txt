@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"32937","name":"paroxetine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

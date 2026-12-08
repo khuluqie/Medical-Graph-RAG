@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"191831","name":"infliximab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

@@ -1,0 +1,110 @@
+{
+  "nama_dataset": "Knowledge Graph Kesehatan dan Penyakit (Bahasa Indonesia)",
+  "versi": "1.0.0",
+  "tanggal_generasi": "2026-11-23",
+  "tujuan": "Eksperimen Graph Database dan Graph RAG dengan jalur multi-hop.",
+  "bahasa_tampilan": "id",
+  "ketenangan_data": "Seluruh fakta medis berasal dari sumber nyata; tidak ada fakta sintetis.",
+  "sumber_utama": [
+    {
+      "nama": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "peran": "Label/deskripsi Bahasa Indonesia, pernyataan medis, dan referensi."
+    },
+    {
+      "nama": "MedlinePlus (National Library of Medicine, NIH)",
+      "url": "https://medlineplus.gov/",
+      "peran": "Dokumen kesehatan, gejala, penyebab, faktor risiko, pengobatan, pencegahan."
+    },
+    {
+      "nama": "RxNorm (National Library of Medicine, NIH)",
+      "url": "https://www.nlm.nih.gov/research/umls/rxnorm/",
+      "peran": "Nama obat, bahan aktif, dan hubungan obat–zat aktif."
+    },
+    {
+      "nama": "Google Translate (endpoint publik)",
+      "url": "https://translate.google.com/",
+      "peran": "Terjemahan label/deskripsi bila Wikidata tidak menyediakan Bahasa Indonesia."
+    }
+  ],
+  "target": {
+    "node_pengetahuan_minimum": 1500,
+    "relasi_minimum": 4000,
+    "dokumen": [
+      150,
+      250
+    ],
+    "potongan": [
+      500,
+      1000
+    ],
+    "pertanyaan": [
+      150,
+      200
+    ]
+  },
+  "aktual": {
+    "node_pengetahuan": 1869,
+    "node_semua": 2754,
+    "relasi": 4020,
+    "dokumen": 160,
+    "potongan": 545,
+    "pertanyaan": 180
+  },
+  "distribusi_node": {
+    "DokumenMedis": 160,
+    "FaktorRisiko": 183,
+    "Gejala": 350,
+    "Komplikasi": 24,
+    "KondisiMedis": 100,
+    "Mikroorganisme": 114,
+    "Obat": 200,
+    "Organ": 96,
+    "PemeriksaanMedis": 120,
+    "Pencegahan": 90,
+    "Pengobatan": 150,
+    "Penyakit": 128,
+    "Penyebab": 150,
+    "Pertanyaan": 180,
+    "PotonganDokumen": 545,
+    "SistemTubuh": 14,
+    "ZatAktif": 150
+  },
+  "distribusi_relasi": {
+    "DICEGAH_DENGAN": 97,
+    "DIDIAGNOSIS_DENGAN": 195,
+    "DIDOKUMENTASIKAN_DALAM": 195,
+    "DIOBATI_DENGAN": 262,
+    "DIOLEH_MIKROORGANISME": 110,
+    "DIPICU_OLEH": 215,
+    "DISEBABKAN_OLEH": 163,
+    "DOKUMEN_MENDESKRIPSIKAN_ENTITAS": 391,
+    "FAKTORRISIKO_TERKAIT_KONDISI": 0,
+    "GEJALA_PADA_ORGAN": 20,
+    "KOMPLIKASI_PADA_ORGAN": 6,
+    "MEMILIKI_GEJALA": 522,
+    "MEMILIKI_POTONGAN": 545,
+    "MENYEBABKAN_KOMPLIKASI": 28,
+    "MERUPAKAN_SUBKELAS_DARI": 198,
+    "OBAT_MENGANDUNG_ZAT_AKTIF": 200,
+    "ORGAN_DALAM_SISTEM": 85,
+    "PENYAKIT_MENGGUNAKAN_OBAT": 3,
+    "PENYAKIT_PADA_SISTEM": 138,
+    "PERTANYAAN_MENGGUNAKAN_DOKUMEN": 0,
+    "POTONGAN_MENYEBUTKAN_ENTITAS": 495,
+    "TERKAIT_KONDISI_MEDIS": 152
+  },
+  "statistik_koleksi": {
+    "topik_tersedia": 1017,
+    "dokumen_diambil": 160,
+    "bahan_aktif_rxnorm": 190,
+    "obat_rxnorm": 302,
+    "entri_terjemahan": 2647
+  },
+  "status_validasi": "perlu_perhatian",
+  "batasan": [
+    "Wikidata tidak selalu memiliki label Bahasa Indonesia; fallback diterjemahkan, sedangkan status verifikasi tetap mengikuti keberadaan referensi pernyataan.",
+    "Beberapa relasi anatomi berasal dari kecocokan istilah dan diberi status perlu_verifikasi.",
+    "Pertanyaan evaluasi dibangun dari graph; pertanyaan tanpa jawaban sengaja disertakan untuk menguji penolakan jawaban."
+  ]
+}

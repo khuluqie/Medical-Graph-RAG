@@ -1,0 +1,7 @@
+id_relasi,id_sumber,id_target,sumber_referensi,tingkat_verifikasi,catatan
+REL_000461,KOMPLIKASI_gagal_jantung,ORGAN_jantung,https://www.wikidata.org/wiki/Q181754,perlu_verifikasi,Lokasi anatomi komplikasi menurut Wikidata P927.
+REL_000796,GEJALA_pneumonia_virus,ORGAN_paru_paru_manusia,https://www.wikidata.org/wiki/Q5282129,terverifikasi,Lokasi anatomi komplikasi menurut Wikidata P927.
+REL_000826,KOMPLIKASI_gesekan_gesekan_pleura,ORGAN_pleura,https://www.wikidata.org/wiki/Q7204734,perlu_verifikasi,Lokasi anatomi komplikasi menurut Wikidata P927.
+REL_001262,GEJALA_sirosis_hati,ORGAN_hati,https://www.wikidata.org/wiki/Q147778,perlu_verifikasi,Lokasi anatomi komplikasi menurut Wikidata P927.
+REL_001354,KOMPLIKASI_serangan_jantung,ORGAN_jantung,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.
+REL_001355,KOMPLIKASI_hati_pala,ORGAN_hati,https://medlineplus.gov/healthtopics.html,perlu_verifikasi,Kecocokan istilah anatomi pada label; perlu verifikasi manual.

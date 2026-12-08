@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"224905","name":"trastuzumab","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

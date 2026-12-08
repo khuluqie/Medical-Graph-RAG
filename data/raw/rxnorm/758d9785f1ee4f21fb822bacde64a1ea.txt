@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"2231","name":"cephalexin","synonym":"cefalexin","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

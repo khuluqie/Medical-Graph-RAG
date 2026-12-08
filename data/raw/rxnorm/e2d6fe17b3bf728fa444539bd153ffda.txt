@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"620","name":"amantadine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

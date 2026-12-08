@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"183379","name":"rivastigmine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}

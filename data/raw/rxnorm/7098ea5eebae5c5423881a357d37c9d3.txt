@@ -1,0 +1,1 @@
+{"properties":{"rxcui":"28439","name":"lamotrigine","synonym":"","tty":"IN","language":"ENG","suppress":"N","umlscui":""}}
