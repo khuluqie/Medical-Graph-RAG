@@ -1526,7 +1526,7 @@ Legenda: [x] terverifikasi buktinya, [~] sebagian/terblokir, [ ] belum.
 - [x] Fase 7 — API /api/v1: health, status, chat, graph node detail (+ error format standar)
 - [x] Fase 8 — Frontend React+TS+Cytoscape (graph kiri/kanan, chat, responsive, fallback tabel)
 - [x] Fase 9 — Evaluasi retrieval 180 pertanyaan (reports/evaluation_20261208: error 0, hit@1-entity 0.9939)
-- [~] Fase 9 — Evaluasi generation (butuh model LLM aktif)
+- [x] Fase 9 — Evaluasi generation dengan LLM (laporan utama reports/evaluation_llm_full: 180/180 soal, 0 error, hit@1 0,9939, no_answer_correctness 1,0; subset answerable 20/20 & no-answer 16/16)
 - [x] Dokumentasi: README.md, docs/{database-discovery,architecture,setup,api,evaluation,implementation-status}.md, .env.example, .gitignore
 
 Bukti tiap butir: lihat docs/implementation-status.md.

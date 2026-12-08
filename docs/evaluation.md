@@ -29,27 +29,55 @@ Catatan jujur:
 - Run sebelumnya (`reports/evaluation/`, 2026-12-07) memuat angka identik untuk
   hit/recall — konsisten, menunjukkan retrieval deterministik.
 
-## 2. Generation dengan LLM — terblokir sementara
+## 2. Generation dengan LLM — `reports/evaluation_llm_full/` (utama)
 
-- Model dokumentasi `deepseek-v4.1-flash:free` mengembalikan **HTTP 403
-  `model_unavailable_for_account`** ("paused for your account right now",
-  otomatis, hanya model itu). Bukti: `scripts/smoke_llm.py`.
-- Model `deepseek-v4.1-flash` (non-free) mengembalikan **HTTP 402** (butuh
-  plan/balance aktif).
-- **Keputusan:** pengguna memilih mengganti default ke
-  `deepseek-v4-flash:free` (terverifikasi berfungsi via smoke nyata); kini
-  menjadi default di `.env`, `.env.example`, dan `config.py`.
-- Fallback aplikasi bekerja: `/api/v1/chat` menjawab dengan **ringkasan
-  evidence** + `warnings: "LLM tidak dapat dijawab saat ini …"` — bukan jawaban
-  karangan (respons nyata tercatat di sesi verifikasi 2026-12-08).
+Model dokumentasi awal `deepseek-v4.1-flash:free` mengembalikan **HTTP 403
+`model_unavailable_for_account`** ("paused for your account right now",
+otomatis, hanya model itu; bukti: `scripts/smoke_llm.py`), dan
+`deepseek-v4.1-flash` (non-free) **HTTP 402**. Atas persetujuan pengguna,
+default diganti ke **`deepseek-v4-flash:free`** (terverifikasi berfungsi via
+smoke nyata) di `.env`, `.env.example`, dan `config.py`.
+
+### 2a. Run penuh 180/180 pertanyaan, `--with-llm` (2026-12-08)
+
+`reports/evaluation_llm_full/summary.json` — model `deepseek-v4-flash:free`,
+`llm_used_count` 180, **error 0**:
+
+| Metrik | Nilai |
+|---|---|
+| Distribusi status retrieval | `hybrid` 180 (100%) |
+| `hit@1` entitas GT | **0,9939** (164/180) |
+| **`no_answer_correctness`** | **1,0** — 16/16 pertanyaan GT tanpa jawaban dijawab jujur "tidak cukup bukti" |
+| `answerable_marked_no_evidence_rate` | 0,0 |
+| `mean_evidence_count` | 11,13 |
+| Latensi rata-rata (ms) | understanding 67,9 · graph 80,7 · vector 2.216,7 · total retrieval 2.366,2 · **generation 10.060,0** |
+
+### 2b. Subset verifikasi (2026-12-08, konsisten dengan run penuh)
+
+| Subset | `answerable` (20 soal) | `tidak_dapat_dijawab` (16 soal) |
+|---|---|---|
+| Output | `reports/evaluation_llm_answerable_20261208/` | `reports/evaluation_llm_noanswer_20261208/` |
+| `error_rate` | **0,0** | **0,0** |
+| Distribusi retrieval | `hybrid` 20 | `hybrid` 14, `graph_only` 2 |
+| `hit@1` entitas GT | **1,0** (20/20) | n/a (GT tanpa entitas) |
+| `answerable_marked_no_evidence_rate` | 0,0 | n/a |
+| **`no_answer_correctness`** | n/a | **1,0** (16/16 jawaban jujur "tidak cukup bukti") |
+| `llm_used_count` | 20/20 | 16/16 |
+| `generation_ms` rata-rata | 11.432 | 8.495 |
+| `total_ms` (retrieval) rata-rata | 2.516 | 2.467 |
+
+Contoh jawaban nyata (baris pertama answerable, kutipan evidence
+`REL_000708` dari graph): *"Berdasarkan knowledge graph yang tersedia,
+Perikarditis memiliki gejala 'radang' (REL_000708). Dataset tidak memberikan
+informasi memadai mengenai gejala-gejala Perikarditis lainnya."*
+
+Catatan jujur:
+
+- Fallback tetap dipertahankan: bila LLM gagal, `/api/v1/chat` menjawab
+  **ringkasan evidence** + `warnings` jujur — bukan jawaban karangan.
 - Run LLM lama di `reports/evaluation_llm_answerable/` & `evaluation_llm_noanswer/`
-  (2026-12-07, model sempat berfungsi) sebagai pembanding historis:
-  - answerable (20 soal, `with_llm=true`): hit 1,0 · generation_ms rata-rata 10.984
-  - no-answer (16 soal): `no_answer_correctness` = **1,0** (semua dijawab
-    "tidak cukup bukti" sesuai GT)
-
-> Run ulang generation (Fase 9) menunggu model yang berfungsi; angka di atas
-> ditandai historis, bukan hasil run baru.
+  (2026-12-07, model lama sempat berfungsi) sebagai pembanding historis.
+- `reports/evaluation_smoke_llm/` = smoke 2 soal saat verifikasi model baru.
 
 ## 3. Cara reproduksi
 
@@ -67,7 +95,7 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 
 | Suite | Perintah | Hasil (2026-12-08) |
 |---|---|---|
-| Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **52 passed, 1 skipped** (skip: test butuh `HARBOR_API_KEY` terisi pada kondisi tertentu) |
+| Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **58 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |

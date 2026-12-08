@@ -1,0 +1,29 @@
+{
+  "total": 16,
+  "retrieval_status_distribution": {
+    "hybrid": 14,
+    "graph_only": 2
+  },
+  "error_count": 0,
+  "error_rate": 0.0,
+  "hit_at_k_entity": null,
+  "entity_hit_n": 0,
+  "mean_entity_recall": null,
+  "no_answer_correctness": 1.0,
+  "answerable_marked_no_evidence_rate": null,
+  "mean_evidence_count": 10.5625,
+  "mean_graph_nodes": 47.75,
+  "mean_graph_edges": 43.375,
+  "mean_vector_score_max": 0.7289507005895887,
+  "latency_mean_ms": {
+    "understanding_ms": 225.3125,
+    "graph_ms": 72.75,
+    "vector_ms": 2168.5,
+    "total_ms": 2467.4375,
+    "generation_ms": 8494.6875
+  },
+  "with_llm": true,
+  "llm_used_count": 16,
+  "dataset": "../data/processed/pertanyaan.csv",
+  "generated_at": "2026-12-08T12:10:03+0700"
+}

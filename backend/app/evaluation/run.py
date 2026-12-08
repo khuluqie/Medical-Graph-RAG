@@ -177,6 +177,23 @@ def summarize(results: list[dict], with_llm: bool) -> dict:
     return summary
 
 
+def select_rows(rows: list[dict], *, start: int = 0, limit: int = 0,
+                status: str | None = None) -> list[dict]:
+    """Pilih subset baris evaluasi.
+
+    Urutan penting: filter `status` dulu, baru `start`/`limit` — supaya
+    `--status ... --limit N` mengambil N baris dari subset tersebut, bukan
+    membatasi dataset penuh lalu menyaring (yang bisa menghasilkan 0 baris).
+    """
+    if status:
+        rows = [r for r in rows
+                if (r.get("status_dapat_dijawab") or "").strip() == status]
+    rows = rows[start:]
+    if limit > 0:
+        rows = rows[:limit]
+    return rows
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Evaluasi retrieval/generation pada dataset pertanyaan")
@@ -205,12 +222,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"DATASET ERROR: {exc}", file=sys.stderr)
         return 2
 
-    rows = rows[args.start:]
-    if args.limit > 0:
-        rows = rows[:args.limit]
-    if args.status:
-        rows = [r for r in rows
-                if (r.get("status_dapat_dijawab") or "").strip() == args.status]
+    rows = select_rows(rows, start=args.start, limit=args.limit,
+                       status=args.status)
     if not rows:
         print("Tidak ada baris setelah filter.", file=sys.stderr)
         return 2
