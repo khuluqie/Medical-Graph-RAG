@@ -98,6 +98,6 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 | Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **81 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
-| Migrasi `SEARCH` (regresi skor) | `python -m app.evaluation.run ... --limit 10 --out ../reports/evaluation_search_migration` | 10/10 hit, skor identik dengan baseline `evaluation_20261208`, 0 error, tanpa warning deprecation |
+| Migrasi `SEARCH` (regresi skor) | `python -m app.evaluation.run ... --out ../reports/evaluation_search_migration` (10 soal) lalu **penuh**: `--out ../reports/evaluation_search_full_20261208` (180 soal) + `python scripts/compare_eval_runs.py reports/evaluation_20261208 reports/evaluation_search_full_20261208` | Subset: 10/10 hit, 0 error. **Penuh: PARITY PENUH** — hit 0,9939 identik, `mean_vector_score_max` identik (0,791659164428711), **0 status berubah, 0 skor berubah** pada 180 pertanyaan, 0 error, tanpa warning deprecation |
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |
 | Smoke LLM | `python scripts/smoke_llm.py` | 403 model paused (lihat bagian 2) |

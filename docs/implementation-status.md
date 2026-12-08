@@ -83,9 +83,14 @@ dan 3 unit test baru di `backend/tests/test_health.py`.
    `retrieval/vector_retriever.py` dan smoke test
    `ingestion/generate_embeddings.py`). Nama index divalidasi sebagai
    identifier; `VECTOR_MIN_SCORE` kini difilter di sisi aplikasi. Verifikasi:
-   10/10 skor vektor identik dengan baseline `evaluation_20261208`, 0 error,
-   tanpa warning deprecation; 21 unit test baru
-   (`backend/tests/test_vector_search.py`).
+   - subset 10 soal: 10/10 hit, skor identik, 0 error
+     (`reports/evaluation_search_migration`);
+   - **penuh 180 soal: PARITY PENUH** vs baseline `evaluation_20261208` —
+     0 metrik berubah, 0 status berubah, 0 skor berubah
+     (`reports/evaluation_search_full_20261208`, skrip
+     `scripts/compare_eval_runs.py`);
+   - 21 unit test baru (`backend/tests/test_vector_search.py`);
+   - log backend baru: **0 warning deprecation**.
 5. **Bug CLI evaluasi diperbaiki** (2026-12-08): `--limit` diterapkan sebelum
    filter `--status` sehingga subset bisa 0 baris; kini logika terpusat di
    `select_rows()` (status → start → limit) dengan 6 unit test baru
