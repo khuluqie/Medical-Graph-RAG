@@ -1378,27 +1378,34 @@ Definition of Done:
 
 Produk dianggap selesai jika seluruh kriteria berikut terpenuhi:
 
-- [ ] Aplikasi berjalan lokal dengan instruksi setup yang jelas.
-- [ ] Backend terhubung ke Neo4j Desktop yang sudah ada.
-- [ ] Database existing tidak dihapus atau diimport ulang tanpa izin.
-- [ ] Schema aktual terdokumentasi.
-- [ ] Chunk bawaan digunakan sebagai baseline.
-- [ ] Ollama embedding berfungsi dengan model yang terkonfigurasi.
-- [ ] Vector index Neo4j berstatus ONLINE.
-- [ ] Vector retrieval dapat menemukan chunk relevan.
-- [ ] Graph retrieval dapat menemukan node dan relationship relevan.
-- [ ] Hybrid retrieval menggabungkan kedua jenis evidence.
-- [ ] LLM provider dapat dikonfigurasi tanpa mengubah retrieval pipeline.
-- [ ] Jawaban dibatasi oleh evidence dan memiliki no-answer behavior.
-- [ ] Sumber dokumen ditampilkan jika metadata tersedia.
-- [ ] Graph visualization menampilkan subgraph hasil retrieval.
-- [ ] Node dan edge berasal dari Neo4j, bukan karangan LLM.
-- [ ] Frontend mendukung loading, error, empty, dan responsive states.
-- [ ] Evaluasi dataset dapat dijalankan dan hasilnya disimpan.
-- [ ] Test suite utama lulus.
-- [ ] README, setup guide, API docs, dan architecture docs tersedia.
-- [ ] Tidak ada secret di repository.
-- [ ] Tidak ada fitur utama yang hanya berupa mock/demo.
+- [x] Aplikasi berjalan lokal dengan instruksi setup yang jelas.
+- [x] Backend terhubung ke Neo4j Desktop yang sudah ada.
+- [x] Database existing tidak dihapus atau diimport ulang tanpa izin.
+- [x] Schema aktual terdokumentasi.
+- [x] Chunk bawaan digunakan sebagai baseline.
+- [x] Ollama embedding berfungsi dengan model yang terkonfigurasi.
+- [x] Vector index Neo4j berstatus ONLINE.
+- [x] Vector retrieval dapat menemukan chunk relevan.
+- [x] Graph retrieval dapat menemukan node dan relationship relevan.
+- [x] Hybrid retrieval menggabungkan kedua jenis evidence.
+- [x] LLM provider dapat dikonfigurasi tanpa mengubah retrieval pipeline.
+- [x] Jawaban dibatasi oleh evidence dan memiliki no-answer behavior.
+- [x] Sumber dokumen ditampilkan jika metadata tersedia.
+- [x] Graph visualization menampilkan subgraph hasil retrieval.
+- [x] Node dan edge berasal dari Neo4j, bukan karangan LLM.
+- [x] Frontend mendukung loading, error, empty, dan responsive states.
+- [x] Evaluasi dataset dapat dijalankan dan hasilnya disimpan.
+- [x] Test suite utama lulus.
+- [x] README, setup guide, API docs, dan architecture docs tersedia.
+- [x] Tidak ada secret di repository.
+- [x] Tidak ada fitur utama yang hanya berupa mock/demo.
+
+Bukti ringkas (diverifikasi 2026-12-08): `python -m pytest backend/tests tests -q`
+→ 81 passed, 1 skipped; `cd frontend; npm test` → 8 passed;
+`GET /api/v1/health` → `neo4j connected / ollama available / llm configured`;
+evaluasi `reports/evaluation_llm_full/summary.json` (180/180 soal, 0 error,
+`no_answer_correctness` 1,0); `.env` di-`.gitignore` (`.env.example` hanya
+placeholder); dokumen: `README.md`, `docs/{setup,api,architecture,evaluation,implementation-status}.md`.
 
 ---
 

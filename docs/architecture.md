@@ -56,7 +56,7 @@ data, dan keputusan desain. Semua fakta database mengacu ke
      lalu `document_of_entity` (`DIDOKUMENTASIKAN_DALAM`);
    - semua `chunk_id`, `document_id`, `url` berasal dari baris query.
 4. **Vector retrieval** (`retrieval/vector_retriever.py`)
-   - embed pertanyaan via Ollama `bge-m3` → `db.index.vector.queryNodes`;
+   - embed pertanyaan via Ollama `bge-m3` → klausa Cypher 25 `SEARCH` (`database/vector_search.py`, pengganti `db.index.vector.queryNodes` yang deprecated);
    - skor = cosine aktual dari index;
    - status jujur: `ok | embedding_unavailable | index_missing | no_results | error`.
 5. **Fusion** (`retrieval/hybrid_retriever.py`)

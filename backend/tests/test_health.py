@@ -26,15 +26,38 @@ def _set_neo4j_health(client: TestClient, value: str, monkeypatch):
     monkeypatch.setattr(client.app.state.neo4j, "health", lambda: value)
 
 
-def test_health_ok_when_neo4j_connected(client, monkeypatch):
+def test_health_degraded_when_ollama_down(client, monkeypatch):
+    """PRD 14.1: Neo4j terhubung tapi Ollama mati → `degraded`, bukan `ok`."""
     _set_neo4j_health(client, "connected", monkeypatch)
     r = client.get("/api/v1/health")
     assert r.status_code == 200
     body = r.json()
-    assert body["status"] == "ok"
+    assert body["status"] == "degraded"
     assert body["services"]["neo4j"] == "connected"
     assert body["services"]["ollama"] == "unavailable"
     assert body["services"]["llm"] in ("configured", "not_configured")
+
+
+def test_health_ok_when_everything_healthy(client, monkeypatch):
+    _set_neo4j_health(client, "connected", monkeypatch)
+    monkeypatch.setattr(health_module, "_ollama_health",
+                        lambda request: "available")
+    monkeypatch.setattr(health_module, "_llm_health",
+                        lambda request: "configured")
+    body = client.get("/api/v1/health").json()
+    assert body["status"] == "ok"
+    assert body["services"] == {
+        "neo4j": "connected", "ollama": "available", "llm": "configured"}
+
+
+def test_health_degraded_when_llm_not_configured(client, monkeypatch):
+    _set_neo4j_health(client, "connected", monkeypatch)
+    monkeypatch.setattr(health_module, "_ollama_health",
+                        lambda request: "available")
+    monkeypatch.setattr(health_module, "_llm_health",
+                        lambda request: "not_configured")
+    body = client.get("/api/v1/health").json()
+    assert body["status"] == "degraded"
 
 
 def test_health_degraded_when_neo4j_down(client, monkeypatch):
@@ -46,6 +69,10 @@ def test_health_degraded_when_neo4j_down(client, monkeypatch):
 
 def test_health_alias_without_prefix(client, monkeypatch):
     _set_neo4j_health(client, "connected", monkeypatch)
+    monkeypatch.setattr(health_module, "_ollama_health",
+                        lambda request: "available")
+    monkeypatch.setattr(health_module, "_llm_health",
+                        lambda request: "configured")
     r = client.get("/health")
     assert r.status_code == 200
     assert r.json()["status"] == "ok"

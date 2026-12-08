@@ -95,8 +95,9 @@ python -m app.evaluation.run --dataset "..\data\processed\pertanyaan.csv" `
 
 | Suite | Perintah | Hasil (2026-12-08) |
 |---|---|---|
-| Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **58 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
+| Backend (unit + API + guard read-only) | `python -m pytest backend/tests tests -q` | **81 passed, 1 skipped** (skip: test adapter yang sengaja di-skip bila `HARBOR_API_KEY` terisi) |
 | Frontend (vitest) | `cd frontend; npm test` | **8 passed** |
 | Build frontend | `cd frontend; npm run build` | sukses (tsc + vite) |
+| Migrasi `SEARCH` (regresi skor) | `python -m app.evaluation.run ... --limit 10 --out ../reports/evaluation_search_migration` | 10/10 hit, skor identik dengan baseline `evaluation_20261208`, 0 error, tanpa warning deprecation |
 | Smoke retrieval | `python scripts/smoke_retrieval.py` | entitas/graph/vector nyata dari Neo4j |
 | Smoke LLM | `python scripts/smoke_llm.py` | 403 model paused (lihat bagian 2) |

@@ -39,6 +39,33 @@ juga ada di `PRD.md` bagian akhir). Bukti = file nyata di repo / laporan di
   `no_answer_correctness` 1,0 — plus subset answerable 20/20 & no-answer 16/16
   — `docs/evaluation.md`.
 
+## Acceptance test end-to-end (PRD Bab 21) — 2026-12-08
+
+| Test | Hasil | Bukti |
+|---|---|---|
+| **A — Pertanyaan faktual** | ✅ | Chat "Apa gejala demam berdarah?": entity resolver menemukan node penyakit, graph mengambil relasi `MEMILIKI_GEJALA`, vector mengambil chunk MedlinePlus, jawaban menyebut gejala didukung, graph + source list terisi |
+| **B — Multi-hop** | ✅ | Chat "Pengobatan ... Perikarditis ...": `hops_run=2`, **26 node berada di jarak 2 hop** dari seed (BFS tak-arah sesuai desain), 39 node/26 edge; jawaban mengutip `REL_000712`/`REL_000713` dari graph. Catatan: jalur GT CSV `Penyakit->Pengobatan->Obat` tidak terealisasi di DB (Anakinra/Kolkisina berlabel `Pengobatan`, langsung dari Penyakit) — retrieval mengembalikan edge nyata, bukan memaksa jalur karangan |
+| **C — Pertanyaan tidak tersedia** | ✅ | 16/16 pertanyaan GT `tidak_dapat_dijawab` dijawab jujur (`no_answer_correctness` 1,0 di `reports/evaluation_llm_full`); mode tanpa jalur → `no_evidence` + `insufficient_evidence=true` |
+| **D — Dependency failure** | ✅ | Instansi backend terpisah (port 8001) dengan `OLLAMA_BASE_URL` mati: `GET /health` → **`degraded`** (bukan `ok`), chat → `graph_only` + warning "Ollama tidak tersedia — vector retrieval dilewati", jawaban tetap dari graph; **tidak pernah mengklaim hybrid** |
+
+## Frontend live (2026-12-08)
+
+- Vite dev server berjalan di `http://localhost:5173` (PID proses vite):
+  `index.html` & `/src/main.tsx` → HTTP 200.
+- Proxy `/api` → `127.0.0.1:8000` (vite.config.ts) teruji:
+  `/api/v1/health` via proxy → 200 `ok`;
+  `/api/v1/graph/node/PENYAKIT_demam_berdarah` via proxy → 200 (30 relasi).
+- `npm test` → 8 passed; `npm run build` (tsc + Vite) sukses.
+
+## Perubahan perilaku health (diselaraskan dengan PRD 14.1)
+
+`GET /api/v1/health` sebelumnya mengembalikan `ok` selama Neo4j terhubung
+walau Ollama/LLM rusak — bertentangan dengan PRD 14.1 ("jangan `ok` bila
+dependency wajib tidak tersedia") dan `docs/api.md`. Kini: `ok` hanya bila
+`neo4j=connected` + `ollama=available` + `llm=configured`; selain itu
+`degraded` (Neo4j terhubung) atau `error`. Diverifikasi lewat Test D di atas
+dan 3 unit test baru di `backend/tests/test_health.py`.
+
 ## Terblokir / tertunda (jujur)
 
 1. **Model LLM** — `deepseek-v4.1-flash:free` (pilihan awal PRD) dipause
@@ -50,9 +77,15 @@ juga ada di `PRD.md` bagian akhir). Bukti = file nyata di repo / laporan di
 3. **Neo4j harus dijalankan manual** (Neo4j Desktop 2 / `neo4j.bat console`
    dengan `JAVA_HOME` Zulu 21 — lihat `docs/setup.md`). Setelah restart mesin,
    service tidak otomatis menyala.
-4. **Deprecation warning**: `db.index.vector.queryNodes` (dipakai vector
-   retriever) deprecated di Neo4j 2026.09 — mengganti ke `SEARCH` adalah
-   perubahan kode yang belum dilakukan (belum menggangu fungsi).
+4. **Deprecation `db.index.vector.queryNodes` — selesai** (2026-12-08):
+   vector query dimigrasi ke klausa Cypher 25 `SEARCH`
+   (`backend/app/database/vector_search.py`; dipakai
+   `retrieval/vector_retriever.py` dan smoke test
+   `ingestion/generate_embeddings.py`). Nama index divalidasi sebagai
+   identifier; `VECTOR_MIN_SCORE` kini difilter di sisi aplikasi. Verifikasi:
+   10/10 skor vektor identik dengan baseline `evaluation_20261208`, 0 error,
+   tanpa warning deprecation; 21 unit test baru
+   (`backend/tests/test_vector_search.py`).
 5. **Bug CLI evaluasi diperbaiki** (2026-12-08): `--limit` diterapkan sebelum
    filter `--status` sehingga subset bisa 0 baris; kini logika terpusat di
    `select_rows()` (status → start → limit) dengan 6 unit test baru

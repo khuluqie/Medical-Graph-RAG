@@ -14,18 +14,14 @@ from dataclasses import dataclass, field
 
 from ..config import Settings
 from ..database.neo4j_connection import Neo4jConnection
+from ..database.vector_search import build_chunk_search_query
 from ..embeddings.base import EmbeddingError, EmbeddingProvider
 
 logger = logging.getLogger(__name__)
 
-# Query terparameterisasi — $index, $topK, $embedding, $min_score.
-_QUERY_NODES_CYPHER = """
-CALL db.index.vector.queryNodes($index, $topK, $embedding)
-YIELD node, score
-WHERE score >= $min_score
-RETURN node.id_node AS chunk_id, node.isi AS text, node.id_dokumen AS document_id,
-       node.url_sumber AS url, score AS score
-"""
+# Query dibangun via klausa Cypher 25 `SEARCH` (pengganti `db.index.vector.queryNodes`
+# yang deprecated di Neo4j 2026.04). Nama index divalidasi sebagai identifier;
+# skor minimum difilter di bawah, di sisi aplikasi.
 
 _DOC_META_CYPHER = """
 MATCH (p:PotonganDokumen)<-[:MEMILIKI_POTONGAN]-(d:DokumenMedis)
@@ -69,24 +65,30 @@ class VectorRetriever:
             return VectorResult(status="error", detail=type(exc).__name__)
 
         min_score = self._settings.vector_min_score
-        params = {
-            "index": self._settings.vector_index_name,
-            "topK": max(1, self._settings.vector_top_k),
-            "embedding": embedding,
-            "min_score": float(min_score) if min_score is not None else -1.0,
-        }
+        params = {"embedding": embedding}
         try:
-            rows = self._conn.run_read(_QUERY_NODES_CYPHER, params)
+            query = build_chunk_search_query(
+                self._settings.vector_index_name,
+                limit=max(1, self._settings.vector_top_k))
+            rows = self._conn.run_read(query, params)
         except Exception as exc:  # noqa: BLE001
             msg = str(exc).lower()
-            if ("no such vector schema index" in msg
-                    or "not found" in msg
+            if ("indexnotfound" in msg
+                    or "does not exist" in msg
+                    or "no such vector schema index" in msg
                     or "unknown index" in msg
                     or "there is no matching index" in msg):
                 return VectorResult(status="index_missing",
-                                    detail=f"Vector index '{params['index']}' tidak ada")
+                                    detail=f"Vector index '{self._settings.vector_index_name}' tidak ada")
             logger.exception("Vector query gagal")
             return VectorResult(status="error", detail=type(exc).__name__)
+
+        # Skor minimum disaring di sini — klausa `SEARCH` tidak menerima
+        # predikat WHERE pada kolom skor.
+        if min_score is not None:
+            rows = [r for r in rows
+                    if r.get("score") is not None
+                    and float(r["score"]) >= float(min_score)]
 
         if not rows:
             return VectorResult(status="no_results")

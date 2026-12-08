@@ -134,4 +134,4 @@ curl.exe -X POST http://127.0.0.1:8000/api/v1/chat `
 | Neo4j mati setelah restart Windows | Instance tidak auto-start. Jalankan Neo4j Desktop 2, atau `neo4j.bat console` (dengan `JAVA_HOME` di atas); tunggu port 7687/7474 terbuka |
 | PowerShell 5.1: `Unexpected token '?'` | PowerShell lama tidak mendukung ternary `? :` — pakai `if/else` biasa di skrip |
 | Model di `.env` tidak berlaku | Variabel environment proses (mis. `LLM_MODEL`) **menimpa** `.env`. Periksa `$env:LLM_MODEL` / `$env:HARBOR_API_KEY` — nilai lama dari sesi sebelumnya bisa bertahan dan menggantikan isi `.env` |
-| Warning `db.index.vector.queryNodes is deprecated` | Neo4j 2026.09 menandai API vector lama deprecated (pengganti: `SEARCH`). Fungsi tetap jalan; migrasi belum dilakukan |
+| Warning `db.index.vector.queryNodes is deprecated` | Sudah diperbaiki (2026-12-08): vector query dimigrasi ke klausa Cypher 25 `SEARCH` (`backend/app/database/vector_search.py`). Bila warning muncul lagi, server kemungkinan versi lama atau ada jalur kode lama yang belum ter-deploy |

@@ -28,6 +28,7 @@ if __package__ in (None, ""):  # dijalankan langsung: python scripts/...
 
 from app.config import get_settings  # noqa: E402
 from app.database.neo4j_connection import Neo4jConnection  # noqa: E402
+from app.database.vector_search import build_verify_search_query  # noqa: E402
 from app.embeddings.base import EmbeddingError  # noqa: E402
 from app.embeddings.ollama_embedder import OllamaEmbedder  # noqa: E402
 
@@ -57,11 +58,8 @@ SET p.embedding = $embedding
 RETURN p.id_node AS id
 """
 
-VERIFY_CYPHER = """
-CALL db.index.vector.queryNodes($index, 3, $embedding)
-YIELD node, score
-RETURN node.id_node AS chunk_id, score, left(node.isi, 60) AS preview
-"""
+# Smoke test query dibangun lewat klausa Cypher 25 `SEARCH` (pengganti
+# db.index.vector.queryNodes yang deprecated) — lihat vector_search.py.
 
 
 def cmd_status(conn: Neo4jConnection, embedder: OllamaEmbedder, dim: int) -> int:
@@ -154,7 +152,7 @@ def cmd_create_index(conn: Neo4jConnection, name: str, dim: int) -> int:
 
 def cmd_verify(conn: Neo4jConnection, embedder: OllamaEmbedder, name: str) -> int:
     vec = embedder.embed_one("gejala demam berdarah")
-    rows = conn.run_read(VERIFY_CYPHER, {"index": name, "embedding": vec})
+    rows = conn.run_read(build_verify_search_query(name), {"embedding": vec})
     if not rows:
         print("Tidak ada hasil vector search — GAGAL.")
         return 6

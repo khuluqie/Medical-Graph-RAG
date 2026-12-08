@@ -47,9 +47,15 @@ def health(request: Request) -> dict:
         "ollama": _ollama_health(request),
         "llm": _llm_health(request),
     }
-    # Status overall: ok hanya bila dependency wajib (Neo4j) sehat.
+    # PRD 14.1: jangan mengembalikan `ok` bila dependency wajib untuk
+    # request tertentu tidak tersedia. Neo4j = wajib mutlak; Ollama (vector)
+    # dan LLM (generation) wajib untuk chat penuh → bila salah satu tidak
+    # sehat saat Neo4j terhubung, status = `degraded` (bukan `ok`).
     if services["neo4j"] == "connected":
-        overall = "ok"
+        overall = ("ok"
+                   if services["ollama"] == "available"
+                   and services["llm"] == "configured"
+                   else "degraded")
     elif services["neo4j"] in ("not_configured", "unavailable"):
         overall = "degraded"
     else:
